@@ -101,7 +101,7 @@ class LibraryBrowseViewModel extends ChangeNotifier {
   // are only wanted for the focused one, and resolveTmdbId fetches that id on
   // its own behind a cache, so the grid doesn't carry ProviderIds.
   static const _browseFields =
-      'PrimaryImageAspectRatio,SortName,OriginalTitle,Type,IsFolder,UserData,CommunityRating,OfficialRating,RunTimeTicks,ProductionYear,ImageTags,BackdropImageTags,ParentBackdropItemId,ParentBackdropImageTags,ParentThumbItemId,ParentThumbImageTag,SeriesId,SeriesPrimaryImageTag,Album,AlbumId,AlbumArtist,Artists,Genres,Studios';
+      'PrimaryImageAspectRatio,SortName,OriginalTitle,Type,IsFolder,UserData,CommunityRating,CriticRating,OfficialRating,RunTimeTicks,ProductionYear,ImageTags,BackdropImageTags,ParentBackdropItemId,ParentBackdropImageTags,ParentThumbItemId,ParentThumbImageTag,SeriesId,SeriesPrimaryImageTag,Album,AlbumId,AlbumArtist,Artists,Genres,Studios';
   // A merged browse folds copies on the provider ids, orders the servers' pages
   // by the dates the sort reads and searches the original titles.
   static const _mergedBrowseFields =
@@ -371,6 +371,8 @@ class LibraryBrowseViewModel extends ChangeNotifier {
 
   /// A merged browse shows each item from its own server.
   ImageApi imageApiFor(AggregatedItem item) => _clientFor(item).imageApi;
+
+  MediaServerClient clientFor(AggregatedItem item) => _clientFor(item);
 
   MediaServerClient _clientFor(AggregatedItem item) =>
       _mergedSources
@@ -2426,6 +2428,8 @@ class LibraryBrowseViewModel extends ChangeNotifier {
     final selected = _selectedCategoryTab ?? categories.keys.first;
     return categories[selected] ?? categories.values.first;
   }
+
+  bool get isMovieLibrary => _collectionType == 'movies';
 
   bool get isSeriesLibrary =>
       _collectionType == 'tvshows' ||

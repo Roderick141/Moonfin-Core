@@ -11,6 +11,7 @@ import 'package:moonfin/data/services/media_server_client_factory.dart';
 import 'package:moonfin/data/services/plugin_sync_service.dart';
 import 'package:moonfin/data/services/row_data_source.dart';
 import 'package:moonfin/l10n/app_localizations.dart';
+import 'package:moonfin/preference/movie_list_preferences.dart';
 import 'package:moonfin/preference/preference_constants.dart'
     show
         BookLibraryStyle,
@@ -301,6 +302,26 @@ void main() {
           await _crawlAndLeave(
             tester,
             themeId,
+            const LibraryBrowseScreen(libraryId: 'lib-1'),
+          );
+        });
+      }
+    }
+
+    for (final style in LibraryStyle.values) {
+      for (final summary in MovieListSummary.values) {
+        testWidgets('${style.name} as a list, summary ${summary.name}', (
+          tester,
+        ) async {
+          await prefs.set(UserPreferences.libraryStyle, style);
+          await prefs.set(
+            MovieListPreferences.layout('lib-1'),
+            LibraryLayout.list,
+          );
+          await prefs.set(MovieListPreferences.summary, summary);
+          await _crawlAndLeave(
+            tester,
+            ThemeRegistry.builtInIds.first,
             const LibraryBrowseScreen(libraryId: 'lib-1'),
           );
         });
