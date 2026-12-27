@@ -137,11 +137,11 @@ final class CarPlayBridge: NSObject {
       guard !templates.isEmpty else {
         // Show a single tab whose empty state explains the fix. signInStateChanged
         // rebuilds once the user signs in on the phone.
-        let placeholder = CPListTemplate(title: "Moonfin", sections: [])
+        let placeholder = CPListTemplate(title: "Media M8", sections: [])
         placeholder.tabImage = UIImage(systemName: "music.note")
-        placeholder.tabTitle = "Moonfin"
+        placeholder.tabTitle = "Media M8"
         placeholder.emptyViewTitleVariants = [
-          message?.title ?? "Open Moonfin on your iPhone to sign in"
+          message?.title ?? "Open Media M8 on your iPhone to sign in"
         ]
         let tabBar = CPTabBarTemplate(templates: [placeholder])
         interfaceController.setRootTemplate(tabBar, animated: false) { _, _ in }

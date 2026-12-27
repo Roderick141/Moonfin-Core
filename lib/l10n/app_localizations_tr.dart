@@ -10,7 +10,7 @@ class AppLocalizationsTr extends AppLocalizations {
   AppLocalizationsTr([String locale = 'tr']) : super(locale);
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'Media M8';
 
   @override
   String get animeMarkerFiller => 'Filtre';
@@ -244,7 +244,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String appVersionFooter(String version) {
-    return 'Moonfin sürümü $version';
+    return 'Media M8 sürümü $version';
   }
 
   @override
@@ -296,7 +296,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get secureStorageUnavailableMessage =>
-      'Moonfin sistem anahtarlığınıza erişemedi. Giriş işlemine devam edilebilir, ancak anahtarlık kilidi açılana kadar güvenli jeton depolama özelliği kullanılamayabilir.';
+      'Media M8 sistem anahtarlığınıza erişemedi. Giriş işlemine devam edilebilir, ancak anahtarlık kilidi açılana kadar güvenli jeton depolama özelliği kullanılamayabilir.';
 
   @override
   String get ok => 'Tamam';
@@ -587,10 +587,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get recommendationSystemSubtitle =>
-      'Yerel kütüphane algoritması olan Moonfin Önerileri\'ni, medya sunucunuzdan gelen Sunucu Önerileri\'ni veya çevrimiçi TMDb Benzerlik Ölçütleri\'ni kullanın. Not: Çevrimiçi öneriler Seerr entegrasyonu gerektirir.';
+      'Yerel kütüphane algoritması olan Media M8 Önerileri\'ni, medya sunucunuzdan gelen Sunucu Önerileri\'ni veya çevrimiçi TMDb Benzerlik Ölçütleri\'ni kullanın. Not: Çevrimiçi öneriler Seerr entegrasyonu gerektirir.';
 
   @override
-  String get recommendationSystemMoonfin => 'Moonfin Önerileri';
+  String get recommendationSystemMoonfin => 'Media M8 Önerileri';
 
   @override
   String get recommendationSystemJellyfin => 'Sunucu Önerileri';
@@ -607,7 +607,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get recommendationsApplyParentalRatingCapSubtitle =>
-      'Moonfin Önerileri\'ni hedef medyanın ebeveyn yaş sınırına göre kısıtla';
+      'Media M8 Önerileri\'ni hedef medyanın ebeveyn yaş sınırına göre kısıtla';
 
   @override
   String get interfaceStyle => 'Arayüz Tarzı';
@@ -657,7 +657,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get appIconAndroidCloses =>
-      'Simgeyi değiştirmek için Moonfin kapanacak. Uygulamayı yeni simgesinden yeniden açın.';
+      'Simgeyi değiştirmek için Media M8 kapanacak. Uygulamayı yeni simgesinden yeniden açın.';
 
   @override
   String get interfaceStyleAutomatic => 'Otomatik';
@@ -673,7 +673,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get interfaceLayoutSubtitle =>
-      'Bu cihaz için algılanan düzen yanlış okunduğunda geçersiz kılın. Değişikliklerin etkili olması için Moonfin\'i yeniden başlatın.';
+      'Bu cihaz için algılanan düzen yanlış okunduğunda geçersiz kılın. Değişikliklerin etkili olması için Media M8\'i yeniden başlatın.';
 
   @override
   String get interfaceLayoutAutomatic => 'Otomatik';
@@ -758,14 +758,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get customThemeSubtitle =>
-      'Özel temalar, Moonfin genelindeki görsel ögeleri değiştirir. Tarzınıza uygun seçeneklerden birini belirleyin.';
+      'Özel temalar, Media M8 genelindeki görsel ögeleri değiştirir. Tarzınıza uygun seçeneklerden birini belirleyin.';
 
   @override
   String get keyboardStyle => 'Klavye Stili';
 
   @override
   String get keyboardStyleDescription =>
-      'Sistem, TV\'nizin kendi klavyesini kullanır. Klasik, özgün Moonfin klavyesidir. Cam, daha büyük tuşlara sahip buzlu bir paneldir. Sabit, ekranın alt kısmını kaplar ve yazdıklarınızı tuşların üstünde gösterir.';
+      'Sistem, TV\'nizin kendi klavyesini kullanır. Klasik, özgün Media M8 klavyesidir. Cam, daha büyük tuşlara sahip buzlu bir paneldir. Sabit, ekranın alt kısmını kaplar ve yazdıklarınızı tuşların üstünde gösterir.';
 
   @override
   String get keyboardStyleNative => 'Sistem';
@@ -799,10 +799,10 @@ class AppLocalizationsTr extends AppLocalizations {
       'Bağlı bir oyun kolunun odaklanmayı değiştirmesine ve öğeleri seçmesine izin ver';
 
   @override
-  String get themeMoonfin => 'Moonfin';
+  String get themeMoonfin => 'Media M8';
 
   @override
-  String get themeMoonfinSubtitle => 'Orijinal, sade Moonfin varsayılanı.';
+  String get themeMoonfinSubtitle => 'Orijinal, sade Media M8 varsayılanı.';
 
   @override
   String get themeNeonPulse => 'Neon Pulse';
@@ -898,7 +898,7 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get exitApp => 'Moonfin\'den çıkılsın mı?';
+  String get exitApp => 'Media M8\'den çıkılsın mı?';
 
   @override
   String get exitAppConfirmation => 'Çıkmak istediğinizden emin misiniz?';
@@ -2113,7 +2113,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get shuffleAllMusic => 'Tüm müzikleri karıştır';
 
   @override
-  String get carSignInPrompt => 'Moonfin\'e telefon üzerinden giriş yap';
+  String get carSignInPrompt => 'Media M8\'e telefon üzerinden giriş yap';
 
   @override
   String get carServerUnreachable => 'Sunucuya erişilemiyor';
@@ -2441,7 +2441,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get shortcutToggleFullscreen => 'Tam ekranı aç yada kapat';
 
   @override
-  String get shortcutQuit => 'Moonfin\'den çık';
+  String get shortcutQuit => 'Media M8\'den çık';
 
   @override
   String get shortcutPlayPause => 'Oynat veya duraklat';
@@ -2613,7 +2613,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get bookReadingUnavailableMessage =>
-      'Okumak için Moonfin\'i telefonda, tablette veya bilgisayarda açın. Sesli kitaplar burada yine de oynatılır.';
+      'Okumak için Media M8\'i telefonda, tablette veya bilgisayarda açın. Sesli kitaplar burada yine de oynatılır.';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -2961,13 +2961,13 @@ class AppLocalizationsTr extends AppLocalizations {
   }
 
   @override
-  String get playerLoadingStream => 'Loading Stream...';
+  String get playerLoadingStream => 'Akış yükleniyor...';
 
   @override
-  String get playerStoppingPrevious => 'Stopping previous playback...';
+  String get playerStoppingPrevious => 'Önceki oynatma durduruluyor...';
 
   @override
-  String get playerRestoringPosition => 'Restoring position...';
+  String get playerRestoringPosition => 'Konum geri yükleniyor...';
 
   @override
   String get failedToLoadRecordings => 'Kayıtlar yüklenemedi';
@@ -3476,7 +3476,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get loadingAnimationDescription =>
-      'Moonfin genelinde kullanılan yükleme animasyonlarını özelleştir';
+      'Media M8 genelinde kullanılan yükleme animasyonlarını özelleştir';
 
   @override
   String get loadingAnimationConfiguration => 'Yüklenme Animasyonu Ayarları';
@@ -3485,7 +3485,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get loadingAnimationImage => 'Resim';
 
   @override
-  String get loadingAnimationImageMoonfinLogo => 'Moonfin Logo';
+  String get loadingAnimationImageMoonfinLogo => 'Media M8 Logo';
 
   @override
   String get loadingAnimationImageSpinner => 'Yükleme çarkı';
@@ -3497,7 +3497,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get loadingAnimationImageMoonPhases => 'Ay Evreleri';
 
   @override
-  String get loadingAnimationImageMoonfinPhases => 'Moonfin Evreleri';
+  String get loadingAnimationImageMoonfinPhases => 'Media M8 Evreleri';
 
   @override
   String get loadingAnimationImageNeonfinPhases => 'Neonfin Evreleri';
@@ -4675,7 +4675,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get notSetMpvConf =>
-      'Ayarlanmadı. Moonfin, uygulama/veri klasörlerinde varsayılan bir mpv.conf dosyasını deneyecektir.';
+      'Ayarlanmadı. Media M8, uygulama/veri klasörlerinde varsayılan bir mpv.conf dosyasını deneyecektir.';
 
   @override
   String get selectMpvConf => 'mpv.conf\'u seçin';
@@ -4975,7 +4975,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get downloadLocationLimitedByAndroid =>
-      'Android, Moonfin uygulamasının yalnızca kendi sahip olduğu klasörlere yazmasına izin veriyor ve bu cihazda çıkarılabilir depolama alanı yok. İndirmelerin diğer uygulamaların erişebileceği bir yere kaydedilmesi için yukarıdaki \'İndirilenler klasörüne kaydet\' seçeneğini açın.';
+      'Android, Media M8 uygulamasının yalnızca kendi sahip olduğu klasörlere yazmasına izin veriyor ve bu cihazda çıkarılabilir depolama alanı yok. İndirmelerin diğer uygulamaların erişebileceği bir yere kaydedilmesi için yukarıdaki \'İndirilenler klasörüne kaydet\' seçeneğini açın.';
 
   @override
   String get saveToDownloadsFolder => 'İndirilenler Klasörüne Kaydet';
@@ -5309,7 +5309,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get libraryVisibilityDescription =>
-      'Kitaplık başına ana sayfa görünürlüğünü değiştirin. Değişikliklerin etkili olması için Moonfin yeniden başlatın.';
+      'Kitaplık başına ana sayfa görünürlüğünü değiştirin. Değişikliklerin etkili olması için Media M8 yeniden başlatın.';
 
   @override
   String get showInNavigation => 'Menüde Göster';
@@ -5378,7 +5378,7 @@ class AppLocalizationsTr extends AppLocalizations {
       'İlk satırın üst yarısını medya çubuğunun altında gösterir';
 
   @override
-  String get mediaBarModeMoonfin => 'Moonfin';
+  String get mediaBarModeMoonfin => 'Media M8';
 
   @override
   String get mediaBarModeMakd => 'MakD';
@@ -5802,11 +5802,11 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get sleepAfterIdleDescriptionAndroid =>
-      'Bu süre boyunca hiçbir tuşa basılmazsa Moonfin kapanır; böylece TV\'nizin kendi ekran koruyucusu ve uyku zamanlayıcısı devreye girebilir. Duraklatılmış içerik önce durdurulur, böylece kaldığınız yer korunur.';
+      'Bu süre boyunca hiçbir tuşa basılmazsa Media M8 kapanır; böylece TV\'nizin kendi ekran koruyucusu ve uyku zamanlayıcısı devreye girebilir. Duraklatılmış içerik önce durdurulur, böylece kaldığınız yer korunur.';
 
   @override
   String get sleepAfterIdleDescriptionAppleTv =>
-      'Bu süre boyunca hiçbir tuşa basılmazsa ekran, Apple TV\'nizin kendi ekran koruyucusuna ve uyku ayarına devredilir. Moonfin açık kalır, böylece kaldığınız yerden devam edersiniz.';
+      'Bu süre boyunca hiçbir tuşa basılmazsa ekran, Apple TV\'nizin kendi ekran koruyucusuna ve uyku ayarına devredilir. Media M8 açık kalır, böylece kaldığınız yerden devam edersiniz.';
 
   @override
   String get maxAgeRating => 'Maksimum Yaş Derecelendirmesi';
@@ -5852,7 +5852,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get screensaverBackdropBlack => 'Siyah';
 
   @override
-  String get screensaverBackdropMoonfin => 'Moonfin';
+  String get screensaverBackdropMoonfin => 'Media M8';
 
   @override
   String get screensaverBackdropCalm => 'Sakin';
@@ -5867,7 +5867,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get screensaverAdditionalComponent => 'Ek Bileşen';
 
   @override
-  String get screensaverComponentMoonfinLogo => 'Moonfin Logo';
+  String get screensaverComponentMoonfinLogo => 'Media M8 Logo';
 
   @override
   String get screensaverComponentRunner => 'Kayan Yazı';
@@ -6611,7 +6611,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get cancelRequest4k => '4K İsteğini İptal Et';
 
   @override
-  String get playInMoonfin => 'Moonfin\'da oynat';
+  String get playInMoonfin => 'Media M8\'da oynat';
 
   @override
   String get requestedByLabel => 'Talep Eden';
@@ -6676,7 +6676,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get removeFailedRequestError => 'İstek kaldırılamadı. Tekrar deneyin.';
 
   @override
-  String get itemNotFoundInLibrary => 'Öğe Moonfin kitaplığınızda bulunamadı';
+  String get itemNotFoundInLibrary => 'Öğe Media M8 kitaplığınızda bulunamadı';
 
   @override
   String get errorSearchingLibrary => 'Kitaplık aranırken hata oluştu';
@@ -8775,7 +8775,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get adminServerRebootMessage =>
-      'Sunucu yeniden başlatılıyor, lütfen Moonfin\'i yeniden başlatın';
+      'Sunucu yeniden başlatılıyor, lütfen Media M8\'i yeniden başlatın';
 
   @override
   String get adminActiveSessions => 'Aktif Oturumlar';
@@ -12703,7 +12703,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      'Kitaplık başına ana sayfa görünürlüğünü değiştirin. Değişikliklerin etkili olması için Moonfin yeniden başlatın.';
+      'Kitaplık başına ana sayfa görünürlüğünü değiştirin. Değişikliklerin etkili olması için Media M8 yeniden başlatın.';
 
   @override
   String get settingsMediaBarAndLocalPreviews =>
@@ -13386,7 +13386,8 @@ class AppLocalizationsTr extends AppLocalizations {
   String get themeEditor => 'Tema Editörü';
 
   @override
-  String get themeEditorSubtitle => 'Moonfin Tema Editörünü tarayıcınızda açın';
+  String get themeEditorSubtitle =>
+      'Media M8 Tema Editörünü tarayıcınızda açın';
 
   @override
   String get homeScreen => 'Ana Sayfa';
@@ -13610,10 +13611,10 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get sinceYouWatchedSourceDescription =>
-      'Öneri kaynağını seçin (Moonfin Önerileri özel yerel algoritması, medya sunucunuzdan gelen Sunucu Önerileri veya TMDb\'nin benzerlik ölçütleri. Not: Çevrimiçi öneriler Seerr entegrasyonu gerektirir).';
+      'Öneri kaynağını seçin (Media M8 Önerileri özel yerel algoritması, medya sunucunuzdan gelen Sunucu Önerileri veya TMDb\'nin benzerlik ölçütleri. Not: Çevrimiçi öneriler Seerr entegrasyonu gerektirir).';
 
   @override
-  String get sinceYouWatchedSourceLocal => 'Moonfin Önerileri';
+  String get sinceYouWatchedSourceLocal => 'Media M8 Önerileri';
 
   @override
   String get sinceYouWatchedSourceServer => 'Sunucu Önerileri';
@@ -13927,7 +13928,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get hdrToneMappingDescription =>
-      'Bunu ekranınızın tepe parlaklığına ayarlayın; böylece daha yüksek parlaklıkta masterlanmış HDR10 içerikler, ekran yerine Moonfin\'de bu parlaklığa göre ton eşlemeden geçirilir. tvOS 26 veya macOS 26 gerektirir. Dolby Vision ve HDR10+ her zamanki gibi oynatılır. Apple TV\'de Dolby Digital Plus içindeki Dolby Atmos standart surround olarak çalınır.';
+      'Bunu ekranınızın tepe parlaklığına ayarlayın; böylece daha yüksek parlaklıkta masterlanmış HDR10 içerikler, ekran yerine Media M8\'de bu parlaklığa göre ton eşlemeden geçirilir. tvOS 26 veya macOS 26 gerektirir. Dolby Vision ve HDR10+ her zamanki gibi oynatılır. Apple TV\'de Dolby Digital Plus içindeki Dolby Atmos standart surround olarak çalınır.';
 
   @override
   String get binauralHeadphones => 'Kulaklıklar için binaural ses';
@@ -13975,7 +13976,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get cadenceTipSlowdownHint =>
-      'Ya da Moonfin\'de Oynatma > Kalite ve Kod Çözme altındaki 60 Hz TV\'de Akıcı 24 fps seçeneğini açın.';
+      'Ya da Media M8\'de Oynatma > Kalite ve Kod Çözme altındaki 60 Hz TV\'de Akıcı 24 fps seçeneğini açın.';
 
   @override
   String get useExternalPlayer => 'Her Zaman Harici Oynatıcı Kullan';
@@ -14059,7 +14060,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get webDiagnostics => 'Web Tanılama';
 
   @override
-  String get webDiagnosticsTitle => 'Moonfin Web Tanılama';
+  String get webDiagnosticsTitle => 'Media M8 Web Tanılama';
 
   @override
   String get webDiagnosticsIntro =>
@@ -14075,11 +14076,11 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFailureBody =>
-      'Moonfin, bir HTTPS sayfasının HTTP sunucu URL\'sini çağırmaya çalıştığını tespit etti. Tarayıcılar, bu isteği henüz sunucunuza ulaşmadan engeller.';
+      'Media M8, bir HTTPS sayfasının HTTP sunucu URL\'sini çağırmaya çalıştığını tespit etti. Tarayıcılar, bu isteği henüz sunucunuza ulaşmadan engeller.';
 
   @override
   String get webDiagnosticsCorsFailureBody =>
-      'Moonfin, genellikle medya sunucusundaki eksik CORS veya ön kontrol (preflight) üst bilgilerinden kaynaklanan, tarayıcı düzeyinde bir istek hatası tespit etti.';
+      'Media M8, genellikle medya sunucusundaki eksik CORS veya ön kontrol (preflight) üst bilgilerinden kaynaklanan, tarayıcı düzeyinde bir istek hatası tespit etti.';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -14128,7 +14129,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFix =>
-      'Çözüm: Medya sunucunuzu veya vekil sunucu (proxy) uç noktanızı HTTPS üzerinden sunun ya da Moonfin\'i yalnızca güvenilir yerel ağlarda HTTP üzerinden yükleyin.';
+      'Çözüm: Medya sunucunuzu veya vekil sunucu (proxy) uç noktanızı HTTPS üzerinden sunun ya da Media M8\'i yalnızca güvenilir yerel ağlarda HTTP üzerinden yükleyin.';
 
   @override
   String get webDiagnosticsNoMixedContentDetected =>
@@ -14447,7 +14448,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get watchPartyPasteHint =>
-      'Buraya davet bağlantısı yapıştırmak da işe yarar. Telefonda bağlantı, Moonfin\'i doğrudan partiye açar.';
+      'Buraya davet bağlantısı yapıştırmak da işe yarar. Telefonda bağlantı, Media M8\'i doğrudan partiye açar.';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -14503,7 +14504,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get watchPartyInviteHint =>
-      'Herhangi bir sohbete yapıştırın. Bu sunucuda, Moonfin\'de Aç düğmesi olan bir sayfa açılır.';
+      'Herhangi bir sohbete yapıştırın. Bu sunucuda, Media M8\'de Aç düğmesi olan bir sayfa açılır.';
 
   @override
   String get watchPartySendInvite => 'Daveti gönderin';
@@ -16307,7 +16308,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get impellerRenderingSubtitle =>
-      'Impeller, daha akıcı animasyonlar ve daha az takılma sağlayan Flutter\'ın modern GPU işleme motorudur. Bazı TV kutularında (TV Box) ve eski grafik işlemcilerde (GPU) ekran bozulmalarına veya siyah ekrana neden olabilir; bu gibi durumlarla karşılaşırsanız özelliği Kapatın. Otomatik seçeneği, cihazınız için en iyi varsayılanı belirler. Değişiklikleri uygulamak için Moonfin\'i yeniden başlatın.';
+      'Impeller, daha akıcı animasyonlar ve daha az takılma sağlayan Flutter\'ın modern GPU işleme motorudur. Bazı TV kutularında (TV Box) ve eski grafik işlemcilerde (GPU) ekran bozulmalarına veya siyah ekrana neden olabilir; bu gibi durumlarla karşılaşırsanız özelliği Kapatın. Otomatik seçeneği, cihazınız için en iyi varsayılanı belirler. Değişiklikleri uygulamak için Media M8\'i yeniden başlatın.';
 
   @override
   String get impellerAuto => 'Otomatik';
@@ -16323,7 +16324,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get impellerRestartMessage =>
-      'İşleme motorunu değiştirmek için Moonfin\'in yeniden başlatılması gerekiyor. Değişiklikleri uygulamak için uygulamayı şimdi kapatın ve ardından tekrar açın.';
+      'İşleme motorunu değiştirmek için Media M8\'in yeniden başlatılması gerekiyor. Değişiklikleri uygulamak için uygulamayı şimdi kapatın ve ardından tekrar açın.';
 
   @override
   String get impellerCloseNow => 'Uygulamayı Şimdi Kapat';
@@ -17042,11 +17043,11 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get setupMoonbaseHint =>
-      'Moonfin\'in daha fazla özelliğinin kilidini açan ücretsiz bir sunucu eklentisi';
+      'Media M8\'in daha fazla özelliğinin kilidini açan ücretsiz bir sunucu eklentisi';
 
   @override
   String get setupMoonbaseIntro =>
-      'Moonbase ücretsizdir ve sunucunuzda çalışır. Moonbase ile Moonfin şunları kazanır:';
+      'Moonbase ücretsizdir ve sunucunuzda çalışır. Moonbase ile Media M8 şunları kazanır:';
 
   @override
   String get setupMoonbaseAskAdmin =>
@@ -17196,14 +17197,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get autoDownloadTranscodedForegroundNote =>
-      'Dönüştürülmüş kaliteler yalnızca Moonfin açıkken iner. Özgün kalite arka planda da iner.';
+      'Dönüştürülmüş kaliteler yalnızca Media M8 açıkken iner. Özgün kalite arka planda da iner.';
 
   @override
   String get autoDownloadTranscodedRunningNote =>
       'Dönüştürülmüş indirmeler kesintiden sonra devam edemez ve baştan başlar. Özgün kalite devam edebilir.';
 
   @override
-  String get autoDownloadForegroundOnly => 'Yalnızca Moonfin açıkken indirir';
+  String get autoDownloadForegroundOnly => 'Yalnızca Media M8 açıkken indirir';
 
   @override
   String get autoDownloadQualityTitle => 'Otomatik indirme kalitesi';
@@ -17226,7 +17227,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get smartDownloadsEnableDescription =>
-      'Herhangi bir cihazda bir bölümü bitirdiğinizde Moonfin sonrakileri indirir. İndirdiği bölümler izlendikten sonra silinir.';
+      'Herhangi bir cihazda bir bölümü bitirdiğinizde Media M8 sonrakileri indirir. İndirdiği bölümler izlendikten sonra silinir.';
 
   @override
   String get smartDownloadsKeepReady => 'İndirilmiş Tutulacak Bölümler';
@@ -17314,15 +17315,15 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get autoDownloadBackgroundRefreshSubtitle =>
-      'Moonfin kapalıyken sistemin yeni bölümleri düzenli olarak kontrol etmesine izin verin';
+      'Media M8 kapalıyken sistemin yeni bölümleri düzenli olarak kontrol etmesine izin verin';
 
   @override
   String get autoDownloadBackgroundRefreshDenied =>
-      'Moonfin için Arka Planda Uygulama Yenileme devre dışı. iOS Ayarları\'ndan etkinleştirin.';
+      'Media M8 için Arka Planda Uygulama Yenileme devre dışı. iOS Ayarları\'ndan etkinleştirin.';
 
   @override
   String get autoDownloadBackgroundRestrictedAndroid =>
-      'Moonfin için arka plan kullanımı Android Ayarları\'nda kısıtlanmış.';
+      'Media M8 için arka plan kullanımı Android Ayarları\'nda kısıtlanmış.';
 
   @override
   String get autoDownloadCheckNow => 'Şimdi Kontrol Et';
@@ -17533,13 +17534,13 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get topShelfDescription =>
-      'Moonfin simgesi seçildiğinde Apple TV ana ekranının simgenin üstünde ne gösterdiği. Bu ayar bu cihazda kalır.';
+      'Media M8 simgesi seçildiğinde Apple TV ana ekranının simgenin üstünde ne gösterdiği. Bu ayar bu cihazda kalır.';
 
   @override
   String get topShelfLatestMedia => 'Son eklenen medya';
 
   @override
-  String get topShelfAppBanner => 'Moonfin afişi';
+  String get topShelfAppBanner => 'Media M8 afişi';
 
   @override
   String get keepVideoClearOfDynamicIsland =>
@@ -18431,7 +18432,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return 'Bu adres, $serverName sunucusunun Jellyfin uyumlu hizmetidir. Moonfin, Silo\'nun kendi özellikleriyle $address adresinden Silo\'ya doğrudan bağlanabilir.';
+    return 'Bu adres, $serverName sunucusunun Jellyfin uyumlu hizmetidir. Media M8, Silo\'nun kendi özellikleriyle $address adresinden Silo\'ya doğrudan bağlanabilir.';
   }
 
   @override
@@ -18442,11 +18443,11 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      'Bu Silo sunucusu Moonfin\'in daha yeni bir sürümünü gerektiriyor. Kullanmak için Moonfin\'i güncelleyin.';
+      'Bu Silo sunucusu Media M8\'in daha yeni bir sürümünü gerektiriyor. Kullanmak için Media M8\'i güncelleyin.';
 
   @override
   String get siloServerUpdateRequired =>
-      'Bu Silo sunucusu Moonfin\'in bu sürümü için çok eski. Kullanmak için Silo\'yu güncelleyin.';
+      'Bu Silo sunucusu Media M8\'in bu sürümü için çok eski. Kullanmak için Silo\'yu güncelleyin.';
 
   @override
   String get siloTooManyAttempts =>
@@ -18494,7 +18495,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get siloPlaybackUpdateRequired =>
-      'Bu Silo sunucusu oynatma için Moonfin\'in daha yeni bir sürümünü gerektiriyor.';
+      'Bu Silo sunucusu oynatma için Media M8\'in daha yeni bir sürümünü gerektiriyor.';
 
   @override
   String get siloPlaybackEndedOnServer =>
@@ -18588,7 +18589,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get rommUnlinkNote =>
-      'Bağlantıyı kaldırmak, Moonfin\'in RomM anahtarınızı kullanmasını durdurur. Anahtar, oradaki API belirteçlerinizden kaldırana kadar RomM\'de kalır.';
+      'Bağlantıyı kaldırmak, Media M8\'in RomM anahtarınızı kullanmasını durdurur. Anahtar, oradaki API belirteçlerinizden kaldırana kadar RomM\'de kalır.';
 
   @override
   String get rommUnlink => 'Bağlantıyı kaldır';
@@ -18602,7 +18603,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get rommUnreachable =>
-      'Moonfin RomM\'e ulaşamadı. Biraz sonra tekrar deneyin.';
+      'Media M8 RomM\'e ulaşamadı. Biraz sonra tekrar deneyin.';
 
   @override
   String get rommNotAvailable => 'Bu sunucuda RomM kütüphanesi yok.';
@@ -19003,7 +19004,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get calendarProblemNeedsSeerr =>
-      'Takvimin yüklenebilmesi için bir yöneticinin Moonfin\'de Seerr\'e giriş yapması gerekiyor.';
+      'Takvimin yüklenebilmesi için bir yöneticinin Media M8\'de Seerr\'e giriş yapması gerekiyor.';
 
   @override
   String get calendarProblemNotConfigured =>
@@ -19538,10 +19539,10 @@ class AppLocalizationsTr extends AppLocalizations {
       'Başka bir cihazda izlerken sistem medya kontrollerini göster';
 
   @override
-  String get remoteActivityWatching => 'Moonfin üzerinden izleniyor';
+  String get remoteActivityWatching => 'Media M8 üzerinden izleniyor';
 
   @override
-  String get remoteActivityListening => 'Moonfin üzerinden dinleniyor';
+  String get remoteActivityListening => 'Media M8 üzerinden dinleniyor';
 
   @override
   String get clickpadSeeking => 'Clickpad ile İleri/Geri Sarmaya İzin Ver';
@@ -20451,128 +20452,129 @@ class AppLocalizationsTr extends AppLocalizations {
   String get favoriteSongsRow => 'Favori Şarkılar';
 
   @override
-  String get imdbListsTitle => 'IMDb Lists';
+  String get imdbListsTitle => 'IMDb Listeleri';
 
   @override
-  String get imdbListsSubtitle => 'Sort the IMDb chart rows.';
+  String get imdbListsSubtitle => 'IMDb liste satırlarını sıralayın.';
 
   @override
-  String get tmdbListsTitle => 'TMDB Lists';
+  String get tmdbListsTitle => 'TMDB Listeleri';
 
   @override
-  String get tmdbListsSubtitle => 'Sort the TMDB chart rows.';
+  String get tmdbListsSubtitle => 'TMDB liste satırlarını sıralayın.';
 
   @override
   String get tmdbListsNeedsKey =>
-      'TMDB API key must be configured in Moonbase settings to use this feature.';
+      'Bu özelliği kullanmak için Moonbase ayarlarında bir TMDB API anahtarı yapılandırılmalıdır.';
 
   @override
-  String get seerrRowsTitle => 'Seerr Rows';
+  String get seerrRowsTitle => 'Seerr Satırları';
 
   @override
-  String get seerrRowsSubtitle => 'Configure Seerr Discovery Rows.';
+  String get seerrRowsSubtitle => 'Seerr keşif satırlarını yapılandırın.';
 
   @override
-  String get customRowsTitle => 'Custom Rows';
+  String get customRowsTitle => 'Özel Satırlar';
 
   @override
   String get customRowsSubtitle =>
-      'ADVANCED: Configure customized home rows from a variety of sources.';
+      'GELİŞMİŞ: Çeşitli kaynaklardan özelleştirilmiş ana sayfa satırları yapılandırın.';
 
   @override
-  String get mediaTypeBadgesTitle => 'Media type badges';
+  String get mediaTypeBadgesTitle => 'Medya türü rozetleri';
 
   @override
   String get mediaTypeBadgesSubtitle =>
-      'Show MOVIE / SERIES labels on external home-row cards';
+      'Harici ana sayfa satırlarındaki kartlarda FİLM / DİZİ etiketlerini göster';
 
   @override
-  String get refreshCustomRowsTitle => 'Refresh Custom Rows';
+  String get refreshCustomRowsTitle => 'Özel Satırları Yenile';
 
   @override
   String get refreshCustomRowsSubtitle =>
-      'Force a full update of the custom row caches.';
+      'Özel satır önbelleklerini tamamen yeniden güncelleyin.';
 
   @override
-  String get refreshCustomRowsProgressTitle => 'Refreshing Custom Rows';
+  String get refreshCustomRowsProgressTitle => 'Özel Satırlar Yenileniyor';
 
   @override
   String get refreshCustomRowsProgressBody =>
-      'Refreshing your custom rows and updating their caches...';
+      'Özel satırlarınız yenileniyor ve önbellekleri güncelleniyor...';
 
   @override
-  String get refreshCustomRowsDone => 'Refreshed your custom rows.';
+  String get refreshCustomRowsDone => 'Özel satırlarınız yenilendi.';
 
   @override
   String refreshCustomRowsFailed(String detail) {
-    return 'Failed to refresh custom rows: $detail';
+    return 'Özel satırlar yenilenemedi: $detail';
   }
 
   @override
-  String get rewatchRowTitle => 'Rewatch';
+  String get rewatchRowTitle => 'Yeniden İzle';
 
   @override
-  String get displayRewatchRow => 'Display Rewatch Row';
+  String get displayRewatchRow => 'Tekrar İzle Satırını Göster';
 
   @override
-  String get displayRewatchRowSubtitle => 'Show Rewatch row in Home Sections';
+  String get displayRewatchRowSubtitle =>
+      'Ana sayfa bölümlerinde Tekrar İzle satırını göster';
 
   @override
   String get rewatchSortDescription =>
-      'Choose sorting method for completed items';
+      'Tamamlanan öğeler için sıralama yöntemini seçin';
 
   @override
-  String get rewatchSortRecentlyWatched => 'Recently Watched';
+  String get rewatchSortRecentlyWatched => 'Son İzlenenler';
 
   @override
-  String get rewatchSortRandom => 'Random';
+  String get rewatchSortRandom => 'Rastgele';
 
   @override
-  String get rewatchIncludeMovies => 'Include Movies';
+  String get rewatchIncludeMovies => 'Filmleri Dahil Et';
 
   @override
   String get rewatchIncludeMoviesSubtitle =>
-      'Show watched movies in the rewatch row';
+      'İzlenen filmleri Tekrar İzle satırında göster';
 
   @override
-  String get rewatchIncludeShows => 'Include Shows';
+  String get rewatchIncludeShows => 'Dizileri Dahil Et';
 
   @override
   String get rewatchIncludeShowsSubtitle =>
-      'Show watched TV shows in the rewatch row';
+      'İzlenen dizileri Tekrar İzle satırında göster';
 
   @override
-  String get rewatchIncludeCollections => 'Include Collections';
+  String get rewatchIncludeCollections => 'Koleksiyonları Dahil Et';
 
   @override
   String get rewatchIncludeCollectionsSubtitle =>
-      'Show watched collections in the rewatch row';
+      'İzlenen koleksiyonları Tekrar İzle satırında göster';
 
   @override
-  String get homeRowKindCollections => 'Collections row';
+  String get homeRowKindCollections => 'Koleksiyon satırı';
 
   @override
   String homeRowKindCollectionsFrom(String server) {
-    return 'Collections row from $server';
+    return '$server sunucusundan koleksiyon satırı';
   }
 
   @override
-  String get homeRowKindGenres => 'Genres row';
+  String get homeRowKindGenres => 'Tür satırı';
 
   @override
-  String get homeRowKindPlaylists => 'Playlists row';
+  String get homeRowKindPlaylists => 'Oynatma listesi satırı';
 
   @override
-  String get homeRowKindAudio => 'Audio row';
+  String get homeRowKindAudio => 'Ses satırı';
 
   @override
   String get stillWatchingPromptDescription =>
-      'Prompt to Continue Watching after X consecutive episodes.';
+      'Art arda X bölümden sonra izlemeye devam etmek isteyip istemediğiniz sorulur.';
 
   @override
-  String get audioRedetectTitle => 'Re-detect & apply recommended';
+  String get audioRedetectTitle => 'Yeniden algıla ve önerileni uygula';
 
   @override
   String get audioRedetectSubtitle =>
-      'Re-run audio detection and reset to the recommended settings.';
+      'Ses algılamayı yeniden çalıştırın ve önerilen ayarlara sıfırlayın.';
 }

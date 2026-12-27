@@ -301,7 +301,7 @@ function New-InnoScript {
   }
 
   $iss = @"
-#define MyAppName "Moonfin"
+#define MyAppName "Media M8"
 #define MyAppVersion "$AppVersion"
 #define MyAppPublisher "Moonfin"
 #define MyAppExeName "moonfin.exe"

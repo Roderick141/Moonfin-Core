@@ -9,7 +9,7 @@ private final class SecondaryWindowViewController: UIViewController {
     super.viewDidLoad()
     view.backgroundColor = .systemBackground
     let label = UILabel()
-    label.text = "Moonfin is already open in another window"
+    label.text = "Media M8 is already open in another window"
     label.textColor = .secondaryLabel
     label.font = .preferredFont(forTextStyle: .body)
     label.numberOfLines = 0

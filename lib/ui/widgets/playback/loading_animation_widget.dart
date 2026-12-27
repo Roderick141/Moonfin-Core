@@ -306,7 +306,10 @@ class _MoonfinLogoAnimationState extends State<MoonfinLogoAnimation>
         );
       },
       child: SvgPicture.asset(
-        'assets/icons/moonfin_logo.svg',
+        // The glow turns to mush at small sizes.
+        widget.size >= 96
+            ? 'assets/icons/moonfin_logo_glow.svg'
+            : 'assets/icons/moonfin_logo.svg',
         width: widget.size,
         height: widget.size,
       ),

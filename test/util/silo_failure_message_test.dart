@@ -99,8 +99,8 @@ void main() {
         expect(failure, isA<SiloUpdateRequired>());
         expect(
           failure!.message(l10n),
-          'This Silo server needs a newer version of Moonfin. '
-          'Update Moonfin to use it.',
+          'This Silo server needs a newer version of Media M8. '
+          'Update Media M8 to use it.',
         );
       }
     });
@@ -123,7 +123,7 @@ void main() {
 
     expect(
       failure.message(l10n),
-      'This Silo server is too old for this version of Moonfin. '
+      'This Silo server is too old for this version of Media M8. '
       'Update Silo to use it.',
     );
   });

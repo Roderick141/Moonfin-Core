@@ -15,7 +15,7 @@
 	<key>CFBundleInfoDictionaryVersion</key>
 	<string>6.0</string>
 	<key>CFBundleName</key>
-	<string>Moonfin</string>
+	<string>Media M8</string>
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
@@ -112,19 +112,19 @@
 	<key>UIApplicationSupportsIndirectInputEvents</key>
 	<true/>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Moonfin uses your local network to find your media servers and the devices you can cast to.</string>
+	<string>Media M8 uses your local network to find your media servers and the devices you can cast to.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Moonfin needs microphone access for voice search.</string>
+	<string>Media M8 needs microphone access for voice search.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
-	<string>Moonfin only uses photos you pick yourself, like artwork you upload for your media.</string>
+	<string>Media M8 only uses photos you pick yourself, like artwork you upload for your media.</string>
 	<key>NSCameraUsageDescription</key>
-	<string>Moonfin never uses your camera. iOS asks for this text because of a photo picker library Moonfin includes.</string>
+	<string>Media M8 never uses your camera. iOS asks for this text because of a photo picker library Media M8 includes.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Moonfin never uses your location. iOS asks for this text because of a photo picker library Moonfin includes.</string>
+	<string>Media M8 never uses your location. iOS asks for this text because of a photo picker library Media M8 includes.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-	<string>Moonfin never uses your location. iOS asks for this text because of a photo picker library Moonfin includes.</string>
+	<string>Media M8 never uses your location. iOS asks for this text because of a photo picker library Media M8 includes.</string>
 	<key>NSSpeechRecognitionUsageDescription</key>
-	<string>Moonfin needs speech recognition access for voice search.</string>
+	<string>Media M8 needs speech recognition access for voice search.</string>
 	<key>NSBonjourServices</key>
 	<array>
 		<string>_jellyfin._tcp</string>

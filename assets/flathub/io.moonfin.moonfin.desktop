@@ -1,6 +1,6 @@
 [Desktop Entry]
 Type=Application
-Name=Moonfin
+Name=Media M8
 Exec=moonfin %U
 Icon=io.moonfin.moonfin
 Categories=AudioVideo;Video;

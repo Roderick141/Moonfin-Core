@@ -17,7 +17,7 @@ private extension MoonfinWidgetSection {
 
     var summary: LocalizedStringResource {
         switch self {
-        case .continueWatching: "Resume a movie or episode in Moonfin."
+        case .continueWatching: "Resume a movie or episode in Media M8."
         case .nextUp: "See the next episodes in your shows."
         case .recentlyAdded: "See the latest movies and shows in your library."
         case .favorites: "Open the shows and movies you saved."
@@ -64,7 +64,7 @@ enum MoonfinWidgetFeed: String, AppEnum {
 }
 
 struct MoonfinWidgetConfiguration: WidgetConfigurationIntent {
-    static let title: LocalizedStringResource = "Moonfin Widget"
+    static let title: LocalizedStringResource = "Media M8 Widget"
 
     @Parameter(title: "Type", default: .galleryDefault)
     var feed: MoonfinWidgetFeed
@@ -435,11 +435,11 @@ private struct MoonfinHomeWidgetView: View {
         VStack(alignment: .leading, spacing: 5) {
             header()
             Spacer(minLength: 3)
-            Text(entry.hasSnapshot ? section.emptyTitle : "Open Moonfin to sync")
+            Text(entry.hasSnapshot ? section.emptyTitle : "Open Media M8 to sync")
                 .font(.subheadline.weight(.semibold))
                 .lineLimit(2)
             if entry.hasSnapshot {
-                Text("Open Moonfin")
+                Text("Open Media M8")
                     .font(.caption)
                     .foregroundStyle(accent)
             }
@@ -470,7 +470,7 @@ private struct MoonfinLockWidgetView: View {
                         AccessoryWidgetBackground()
                         Image(systemName: "play.fill").font(.headline)
                     }
-                    .accessibilityLabel(Text("Open Moonfin"))
+                    .accessibilityLabel(Text("Open Media M8"))
                 }
             case .accessoryInline:
                 if let item {
@@ -480,11 +480,11 @@ private struct MoonfinLockWidgetView: View {
                         Label(item.title, systemImage: "play.fill")
                     }
                 } else {
-                    Label("Open Moonfin", systemImage: "play.fill")
+                    Label("Open Media M8", systemImage: "play.fill")
                 }
             default:
                 VStack(alignment: .leading, spacing: 3) {
-                    Text(item?.title ?? String(localized: "Open Moonfin"))
+                    Text(item?.title ?? String(localized: "Open Media M8"))
                         .font(.headline)
                         .lineLimit(1)
                     if let detail = item?.detail {
