@@ -1,12 +1,12 @@
 {
-    "name": "Moonfin",
-    "short_name": "Moonfin",
+    "name": "Media M8",
+    "short_name": "Media M8",
     "start_url": ".",
     "display": "standalone",
     "display_override": ["standalone", "window-controls-overlay"],
     "background_color": "#101010",
     "theme_color": "#00A4DC",
-    "description": "Moonfin web client for self-hosted media servers",
+    "description": "Media M8 web client for self-hosted media servers",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "categories": ["entertainment", "video", "music"],
@@ -39,13 +39,13 @@
             "src": "screenshots/moonfin-home.png",
             "sizes": "512x512",
             "type": "image/png",
-            "label": "Moonfin home"
+            "label": "Media M8 home"
         },
         {
             "src": "screenshots/moonfin-library.png",
             "sizes": "512x512",
             "type": "image/png",
-            "label": "Moonfin library"
+            "label": "Media M8 library"
         }
     ]
 }

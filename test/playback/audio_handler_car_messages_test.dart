@@ -14,7 +14,7 @@ import 'package:playback_core/playback_core.dart';
 // copy of itself. Anywhere else it's a playable row. The root also sets the
 // error state for hosts that show it.
 
-const _signInTitle = 'Sign in to Moonfin on your phone';
+const _signInTitle = 'Sign in to Media M8 on your phone';
 const _offlineTitle = "Can't reach your server";
 
 class _FakeBrowse implements MediaBrowseService {

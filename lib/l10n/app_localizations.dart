@@ -134,8 +134,7 @@ abstract class AppLocalizations {
   /// delegates.
   ///
   /// Returns a list of localizations delegates containing this delegate along with
-  /// GlobalMaterialLocalizations.delegate, GlobalCupertinoLocalizations.delegate,
-  /// and GlobalWidgetsLocalizations.delegate.
+  /// GlobalMaterialLocalizations.delegates.
   ///
   /// Additional delegates can be added by appending to this list in
   /// MaterialApp. This list does not have to be used at all if a custom list
@@ -143,9 +142,7 @@ abstract class AppLocalizations {
   static const List<LocalizationsDelegate<dynamic>> localizationsDelegates =
       <LocalizationsDelegate<dynamic>>[
         delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
+        ...GlobalMaterialLocalizations.delegates,
       ];
 
   /// A list of this localizations delegate's supported locales.
@@ -223,7 +220,7 @@ abstract class AppLocalizations {
   /// The application title
   ///
   /// In en, this message translates to:
-  /// **'Moonfin'**
+  /// **'Media M8'**
   String get appTitle;
 
   /// Badge on an anime episode that is filler, meaning it is not adapted from the source manga
@@ -619,7 +616,7 @@ abstract class AppLocalizations {
   /// App version shown in footer
   ///
   /// In en, this message translates to:
-  /// **'Moonfin version {version}'**
+  /// **'Media M8 version {version}'**
   String appVersionFooter(String version);
 
   /// Section heading for previously saved servers
@@ -715,7 +712,7 @@ abstract class AppLocalizations {
   /// Explanation when secure storage is not available
   ///
   /// In en, this message translates to:
-  /// **'Moonfin could not access your system keyring. Login can continue, but secure token storage may be unavailable until the keyring is unlocked.'**
+  /// **'Media M8 could not access your system keyring. Login can continue, but secure token storage may be unavailable until the keyring is unlocked.'**
   String get secureStorageUnavailableMessage;
 
   /// Generic OK button label
@@ -1039,13 +1036,13 @@ abstract class AppLocalizations {
   /// Explanation under the recommendation system setting
   ///
   /// In en, this message translates to:
-  /// **'Use the Moonfin Recommends local-library algorithm, Server Recommends from your media server, or the online TMDb\'s Similarity Metrics. Note: Online recommendations require Seerr integration.'**
+  /// **'Use the Media M8 Recommends local-library algorithm, Server Recommends from your media server, or the online TMDb\'s Similarity Metrics. Note: Online recommendations require Seerr integration.'**
   String get recommendationSystemSubtitle;
 
   /// Recommendation system option: Moonfin Recommends
   ///
   /// In en, this message translates to:
-  /// **'Moonfin Recommends'**
+  /// **'Media M8 Recommends'**
   String get recommendationSystemMoonfin;
 
   /// Recommendation system option: Server Recommends
@@ -1075,7 +1072,7 @@ abstract class AppLocalizations {
   /// Explanation under the parental rating cap setting toggle
   ///
   /// In en, this message translates to:
-  /// **'Limit Moonfin Recommends suggestions by parental rating of target media'**
+  /// **'Limit Media M8 Recommends suggestions by parental rating of target media'**
   String get recommendationsApplyParentalRatingCapSubtitle;
 
   /// Label for the Automatic/Apple/Material interface style setting
@@ -1171,7 +1168,7 @@ abstract class AppLocalizations {
   /// Shown on Android before the app icon changes, because Android closes the app to switch its launcher icon
   ///
   /// In en, this message translates to:
-  /// **'Moonfin will close to change its icon. Open it again from the new icon.'**
+  /// **'Media M8 will close to change its icon. Open it again from the new icon.'**
   String get appIconAndroidCloses;
 
   /// Interface style option: follow the platform
@@ -1201,7 +1198,7 @@ abstract class AppLocalizations {
   /// Subtitle for the interface layout setting
   ///
   /// In en, this message translates to:
-  /// **'Override the detected layout when this device is read wrong. Restart Moonfin for changes to take effect.'**
+  /// **'Override the detected layout when this device is read wrong. Restart Media M8 for changes to take effect.'**
   String get interfaceLayoutSubtitle;
 
   /// Interface layout option: detect from the device
@@ -1357,7 +1354,7 @@ abstract class AppLocalizations {
   /// Description under custom themes section
   ///
   /// In en, this message translates to:
-  /// **'Custom themes alter visual elements across Moonfin. Choose one of these options to suit your style.'**
+  /// **'Custom themes alter visual elements across Media M8. Choose one of these options to suit your style.'**
   String get customThemeSubtitle;
 
   /// Label for the setting that picks how the on-screen keyboard looks, or whether the TV's own keyboard is used
@@ -1369,7 +1366,7 @@ abstract class AppLocalizations {
   /// Explanation under the keyboard style setting
   ///
   /// In en, this message translates to:
-  /// **'Native uses your TV\'s own keyboard. Classic is the original Moonfin keyboard. Glass is a frosted panel with larger keys. Docked fills the bottom of the screen and shows what you type above the keys.'**
+  /// **'Native uses your TV\'s own keyboard. Classic is the original Media M8 keyboard. Glass is a frosted panel with larger keys. Docked fills the bottom of the screen and shows what you type above the keys.'**
   String get keyboardStyleDescription;
 
   /// Keyboard style option: the TV or device's own system keyboard
@@ -1435,13 +1432,13 @@ abstract class AppLocalizations {
   /// Display name for the Moonfin theme
   ///
   /// In en, this message translates to:
-  /// **'Moonfin'**
+  /// **'Media M8'**
   String get themeMoonfin;
 
   /// Preview description for the Moonfin theme
   ///
   /// In en, this message translates to:
-  /// **'The original clean Moonfin default.'**
+  /// **'The original clean Media M8 default.'**
   String get themeMoonfinSubtitle;
 
   /// Display name for the Neon Pulse theme
@@ -1609,7 +1606,7 @@ abstract class AppLocalizations {
   /// Title of exit confirmation dialog
   ///
   /// In en, this message translates to:
-  /// **'Exit Moonfin?'**
+  /// **'Exit Media M8?'**
   String get exitApp;
 
   /// Body text of exit confirmation dialog
@@ -3691,7 +3688,7 @@ abstract class AppLocalizations {
   /// Shown in the car when no account is signed in
   ///
   /// In en, this message translates to:
-  /// **'Sign in to Moonfin on your phone'**
+  /// **'Sign in to Media M8 on your phone'**
   String get carSignInPrompt;
 
   /// Shown in the car when the media server can't be reached
@@ -4255,7 +4252,7 @@ abstract class AppLocalizations {
   /// What Ctrl+Q does on desktop
   ///
   /// In en, this message translates to:
-  /// **'Quit Moonfin'**
+  /// **'Quit Media M8'**
   String get shortcutQuit;
 
   /// Player shortcut action
@@ -4579,7 +4576,7 @@ abstract class AppLocalizations {
   /// Body of the dialog shown on Apple TV when the user tries to open a book or comic
   ///
   /// In en, this message translates to:
-  /// **'Open it in Moonfin on a phone, tablet or computer to read it. Audiobooks still play here.'**
+  /// **'Open it in Media M8 on a phone, tablet or computer to read it. Audiobooks still play here.'**
   String get bookReadingUnavailableMessage;
 
   /// Fallback message for unsupported document format
@@ -6049,7 +6046,7 @@ abstract class AppLocalizations {
   /// Description for loading animation customization settings
   ///
   /// In en, this message translates to:
-  /// **'Customize the loading animations used throughout Moonfin'**
+  /// **'Customize the loading animations used throughout Media M8'**
   String get loadingAnimationDescription;
 
   /// Subtitle header for loading animation settings
@@ -6067,7 +6064,7 @@ abstract class AppLocalizations {
   /// Loading animation image option: Moonfin Logo
   ///
   /// In en, this message translates to:
-  /// **'Moonfin Logo'**
+  /// **'Media M8 Logo'**
   String get loadingAnimationImageMoonfinLogo;
 
   /// Loading animation image option: Spinner
@@ -6091,7 +6088,7 @@ abstract class AppLocalizations {
   /// Loading animation image option: Moonfin Phases in brand gradient
   ///
   /// In en, this message translates to:
-  /// **'Moonfin Phases'**
+  /// **'Media M8 Phases'**
   String get loadingAnimationImageMoonfinPhases;
 
   /// Loading animation image option: Neonfin Phases in neon colors
@@ -8233,7 +8230,7 @@ abstract class AppLocalizations {
   /// Description when no custom mpv.conf is set
   ///
   /// In en, this message translates to:
-  /// **'Not set. Moonfin will try a default mpv.conf in app/data folders.'**
+  /// **'Not set. Media M8 will try a default mpv.conf in app/data folders.'**
   String get notSetMpvConf;
 
   /// Dialog title for selecting mpv.conf
@@ -8761,7 +8758,7 @@ abstract class AppLocalizations {
   /// Note shown when the only download location Android allows is the default one
   ///
   /// In en, this message translates to:
-  /// **'Android only lets Moonfin write to the folders it owns, and this device has no removable storage. Turn on Save to Downloads folder above to keep downloads somewhere other apps can reach.'**
+  /// **'Android only lets Media M8 write to the folders it owns, and this device has no removable storage. Turn on Save to Downloads folder above to keep downloads somewhere other apps can reach.'**
   String get downloadLocationLimitedByAndroid;
 
   /// Setting for saving to downloads folder
@@ -9325,7 +9322,7 @@ abstract class AppLocalizations {
   /// Explanation shown on the library visibility settings screen
   ///
   /// In en, this message translates to:
-  /// **'Toggle home page visibility per library. Restart Moonfin for changes to take effect.'**
+  /// **'Toggle home page visibility per library. Restart Media M8 for changes to take effect.'**
   String get libraryVisibilityDescription;
 
   /// Toggle for showing library in navigation
@@ -9451,7 +9448,7 @@ abstract class AppLocalizations {
   /// Media bar style option: Moonfin
   ///
   /// In en, this message translates to:
-  /// **'Moonfin'**
+  /// **'Media M8'**
   String get mediaBarModeMoonfin;
 
   /// Media bar style option: MakD
@@ -10231,13 +10228,13 @@ abstract class AppLocalizations {
   /// Description under the Let TV Sleep After setting on Android TV, where the app closes
   ///
   /// In en, this message translates to:
-  /// **'Close Moonfin after this long without a button press so your TV\'s own screensaver and sleep timer can take over. Anything paused is stopped first, so it keeps its resume point.'**
+  /// **'Close Media M8 after this long without a button press so your TV\'s own screensaver and sleep timer can take over. Anything paused is stopped first, so it keeps its resume point.'**
   String get sleepAfterIdleDescriptionAndroid;
 
   /// Description under the Let TV Sleep After setting on Apple TV, where the app stays open
   ///
   /// In en, this message translates to:
-  /// **'After this long without a button press, hand the screen back to your Apple TV\'s own screensaver and sleep setting. Moonfin stays open, so you pick up right where you left off.'**
+  /// **'After this long without a button press, hand the screen back to your Apple TV\'s own screensaver and sleep setting. Media M8 stays open, so you pick up right where you left off.'**
   String get sleepAfterIdleDescriptionAppleTv;
 
   /// Setting for max age rating
@@ -10321,7 +10318,7 @@ abstract class AppLocalizations {
   /// Screensaver backdrop: Moonfin
   ///
   /// In en, this message translates to:
-  /// **'Moonfin'**
+  /// **'Media M8'**
   String get screensaverBackdropMoonfin;
 
   /// Screensaver backdrop: Calm
@@ -10351,7 +10348,7 @@ abstract class AppLocalizations {
   /// Screensaver component: Moonfin Logo
   ///
   /// In en, this message translates to:
-  /// **'Moonfin Logo'**
+  /// **'Media M8 Logo'**
   String get screensaverComponentMoonfinLogo;
 
   /// Screensaver component: Runner
@@ -11545,7 +11542,7 @@ abstract class AppLocalizations {
   /// Button to play available media in Moonfin
   ///
   /// In en, this message translates to:
-  /// **'Play in Moonfin'**
+  /// **'Play in Media M8'**
   String get playInMoonfin;
 
   /// Label above the name of whoever requested media, where the name sits on its own line
@@ -11653,7 +11650,7 @@ abstract class AppLocalizations {
   /// Snackbar when Seerr item cannot be found in Jellyfin
   ///
   /// In en, this message translates to:
-  /// **'Item not found in your Moonfin library'**
+  /// **'Item not found in your Media M8 library'**
   String get itemNotFoundInLibrary;
 
   /// Snackbar when library search fails
@@ -15307,7 +15304,7 @@ abstract class AppLocalizations {
   /// No description provided for @adminServerRebootMessage.
   ///
   /// In en, this message translates to:
-  /// **'Server reboot in progress, please restart Moonfin'**
+  /// **'Server reboot in progress, please restart Media M8'**
   String get adminServerRebootMessage;
 
   /// No description provided for @adminActiveSessions.
@@ -22147,7 +22144,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsLibraryVisibilitySubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Toggle home page visibility per library. Restart Moonfin for changes to take effect.'**
+  /// **'Toggle home page visibility per library. Restart Media M8 for changes to take effect.'**
   String get settingsLibraryVisibilitySubtitle;
 
   /// No description provided for @settingsMediaBarAndLocalPreviews.
@@ -23305,7 +23302,7 @@ abstract class AppLocalizations {
   /// No description provided for @themeEditorSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Open the Moonfin Theme Editor in your browser'**
+  /// **'Open the Media M8 Theme Editor in your browser'**
   String get themeEditorSubtitle;
 
   /// No description provided for @homeScreen.
@@ -23683,13 +23680,13 @@ abstract class AppLocalizations {
   /// No description provided for @sinceYouWatchedSourceDescription.
   ///
   /// In en, this message translates to:
-  /// **'Choose recommendation source (Moonfin Recommends custom local algorithm, Server Recommends from your media server, or TMDb\'s similarity metrics. Note: Online recommendations require Seerr integration).'**
+  /// **'Choose recommendation source (Media M8 Recommends custom local algorithm, Server Recommends from your media server, or TMDb\'s similarity metrics. Note: Online recommendations require Seerr integration).'**
   String get sinceYouWatchedSourceDescription;
 
   /// No description provided for @sinceYouWatchedSourceLocal.
   ///
   /// In en, this message translates to:
-  /// **'Moonfin Recommends'**
+  /// **'Media M8 Recommends'**
   String get sinceYouWatchedSourceLocal;
 
   /// No description provided for @sinceYouWatchedSourceServer.
@@ -24247,7 +24244,7 @@ abstract class AppLocalizations {
   /// Description for the HDR tone mapping setting. HDR10, HDR10+, Dolby Vision, Dolby Atmos and Dolby Digital Plus are product names
   ///
   /// In en, this message translates to:
-  /// **'Set this to your screen\'s peak brightness, and HDR10 titles mastered brighter get tone mapped to it in Moonfin instead of by the screen. Needs tvOS or macOS 26. Dolby Vision and HDR10+ play as usual. On Apple TV, Dolby Atmos in Dolby Digital Plus plays as plain surround.'**
+  /// **'Set this to your screen\'s peak brightness, and HDR10 titles mastered brighter get tone mapped to it in Media M8 instead of by the screen. Needs tvOS or macOS 26. Dolby Vision and HDR10+ play as usual. On Apple TV, Dolby Atmos in Dolby Digital Plus plays as plain surround.'**
   String get hdrToneMappingDescription;
 
   /// iPhone, iPad and Apple TV audio setting that renders surround sound as 3D stereo for headphones
@@ -24331,7 +24328,7 @@ abstract class AppLocalizations {
   /// No description provided for @cadenceTipSlowdownHint.
   ///
   /// In en, this message translates to:
-  /// **'Or turn on Smooth 24 fps on a 60 Hz TV in Moonfin under Playback > Quality & Decoding.'**
+  /// **'Or turn on Smooth 24 fps on a 60 Hz TV in Media M8 under Playback > Quality & Decoding.'**
   String get cadenceTipSlowdownHint;
 
   /// No description provided for @useExternalPlayer.
@@ -24475,7 +24472,7 @@ abstract class AppLocalizations {
   /// No description provided for @webDiagnosticsTitle.
   ///
   /// In en, this message translates to:
-  /// **'Moonfin Web Diagnostics'**
+  /// **'Media M8 Web Diagnostics'**
   String get webDiagnosticsTitle;
 
   /// No description provided for @webDiagnosticsIntro.
@@ -24499,13 +24496,13 @@ abstract class AppLocalizations {
   /// No description provided for @webDiagnosticsMixedContentFailureBody.
   ///
   /// In en, this message translates to:
-  /// **'Moonfin detected an HTTPS page trying to call an HTTP server URL. Browsers block this request before it reaches your server.'**
+  /// **'Media M8 detected an HTTPS page trying to call an HTTP server URL. Browsers block this request before it reaches your server.'**
   String get webDiagnosticsMixedContentFailureBody;
 
   /// No description provided for @webDiagnosticsCorsFailureBody.
   ///
   /// In en, this message translates to:
-  /// **'Moonfin detected a browser-level request failure that is commonly caused by missing CORS or preflight headers on the media server.'**
+  /// **'Media M8 detected a browser-level request failure that is commonly caused by missing CORS or preflight headers on the media server.'**
   String get webDiagnosticsCorsFailureBody;
 
   /// Target URL shown in diagnostics summary
@@ -24589,7 +24586,7 @@ abstract class AppLocalizations {
   /// No description provided for @webDiagnosticsMixedContentFix.
   ///
   /// In en, this message translates to:
-  /// **'Fix: serve your media server or proxy endpoint via HTTPS, or load Moonfin over HTTP on trusted local networks only.'**
+  /// **'Fix: serve your media server or proxy endpoint via HTTPS, or load Media M8 over HTTP on trusted local networks only.'**
   String get webDiagnosticsMixedContentFix;
 
   /// No description provided for @webDiagnosticsNoMixedContentDetected.
@@ -25123,7 +25120,7 @@ abstract class AppLocalizations {
   /// Hint under the room code field on the Watch Parties screen
   ///
   /// In en, this message translates to:
-  /// **'Pasting an invite link here works too. On a phone, the link opens Moonfin straight into the party.'**
+  /// **'Pasting an invite link here works too. On a phone, the link opens Media M8 straight into the party.'**
   String get watchPartyPasteHint;
 
   /// How many people are in a room, on room cards
@@ -25207,7 +25204,7 @@ abstract class AppLocalizations {
   /// Hint under Copy invite link in the lobby
   ///
   /// In en, this message translates to:
-  /// **'Paste it in any chat. It opens a page on this server with an Open in Moonfin button.'**
+  /// **'Paste it in any chat. It opens a page on this server with an Open in Media M8 button.'**
   String get watchPartyInviteHint;
 
   /// TV lobby heading over the invite QR code
@@ -28165,7 +28162,7 @@ abstract class AppLocalizations {
   /// Explanatory description under the rendering engine setting.
   ///
   /// In en, this message translates to:
-  /// **'Impeller is Flutter\'s modern GPU renderer for smoother animations and less stutter. On some TV boxes and older GPUs it can cause glitches or black video; switch it Off if you see those. Automatic picks the best default for your device. Restart Moonfin to apply.'**
+  /// **'Impeller is Flutter\'s modern GPU renderer for smoother animations and less stutter. On some TV boxes and older GPUs it can cause glitches or black video; switch it Off if you see those. Automatic picks the best default for your device. Restart Media M8 to apply.'**
   String get impellerRenderingSubtitle;
 
   /// No description provided for @impellerAuto.
@@ -28195,7 +28192,7 @@ abstract class AppLocalizations {
   /// Body of the dialog shown after changing the rendering engine.
   ///
   /// In en, this message translates to:
-  /// **'Moonfin needs to restart to change the rendering engine. Close the app now, then reopen it to apply.'**
+  /// **'Media M8 needs to restart to change the rendering engine. Close the app now, then reopen it to apply.'**
   String get impellerRestartMessage;
 
   /// Button that closes the app so the new rendering engine takes effect on next launch.
@@ -29455,13 +29452,13 @@ abstract class AppLocalizations {
   /// Line under the Moonbase row on the last setup wizard step
   ///
   /// In en, this message translates to:
-  /// **'A free server plugin that unlocks more of Moonfin'**
+  /// **'A free server plugin that unlocks more of Media M8'**
   String get setupMoonbaseHint;
 
   /// First line of the Moonbase dialog, followed by a list of features
   ///
   /// In en, this message translates to:
-  /// **'Moonbase is free and runs on your server. With it, Moonfin gets:'**
+  /// **'Moonbase is free and runs on your server. With it, Media M8 gets:'**
   String get setupMoonbaseIntro;
 
   /// Moonbase dialog line for users who aren't a server admin, above a QR code or link to the install steps
@@ -29695,7 +29692,7 @@ abstract class AppLocalizations {
   /// Shown under transcoded options when choosing the quality of an auto-download subscription
   ///
   /// In en, this message translates to:
-  /// **'Transcoded qualities only download while Moonfin is open. Original quality also downloads in the background.'**
+  /// **'Transcoded qualities only download while Media M8 is open. Original quality also downloads in the background.'**
   String get autoDownloadTranscodedForegroundNote;
 
   /// Shown under a running transcoded download that a subscription queued
@@ -29707,7 +29704,7 @@ abstract class AppLocalizations {
   /// Short note next to a followed series in a transcoded quality
   ///
   /// In en, this message translates to:
-  /// **'Downloads only while Moonfin is open'**
+  /// **'Downloads only while Media M8 is open'**
   String get autoDownloadForegroundOnly;
 
   /// Title of the quality sheet when it is opened to create an auto-download subscription
@@ -29743,7 +29740,7 @@ abstract class AppLocalizations {
   /// Explains the smart downloads switch, including that watched episodes are deleted
   ///
   /// In en, this message translates to:
-  /// **'When you finish an episode on any device, Moonfin downloads the next ones. Episodes it downloads are deleted once watched.'**
+  /// **'When you finish an episode on any device, Media M8 downloads the next ones. Episodes it downloads are deleted once watched.'**
   String get smartDownloadsEnableDescription;
 
   /// Setting for how many unwatched episodes of a series stay downloaded after one is watched
@@ -29887,19 +29884,19 @@ abstract class AppLocalizations {
   /// Explains the background refresh setting
   ///
   /// In en, this message translates to:
-  /// **'Allow the system to check for new episodes periodically while Moonfin is closed'**
+  /// **'Allow the system to check for new episodes periodically while Media M8 is closed'**
   String get autoDownloadBackgroundRefreshSubtitle;
 
   /// Shown when iOS forbids background refresh for the app
   ///
   /// In en, this message translates to:
-  /// **'Background App Refresh is disabled for Moonfin. Enable it in iOS Settings.'**
+  /// **'Background App Refresh is disabled for Media M8. Enable it in iOS Settings.'**
   String get autoDownloadBackgroundRefreshDenied;
 
   /// Shown when Android restricts the app from running in the background
   ///
   /// In en, this message translates to:
-  /// **'Background usage is restricted for Moonfin in Android Settings.'**
+  /// **'Background usage is restricted for Media M8 in Android Settings.'**
   String get autoDownloadBackgroundRestrictedAndroid;
 
   /// Button that runs a subscription check immediately
@@ -30185,7 +30182,7 @@ abstract class AppLocalizations {
   /// Apple TV settings subtitle for the Top Shelf option
   ///
   /// In en, this message translates to:
-  /// **'What the Apple TV home screen shows above the Moonfin icon when it is selected. This setting stays on this device.'**
+  /// **'What the Apple TV home screen shows above the Media M8 icon when it is selected. This setting stays on this device.'**
   String get topShelfDescription;
 
   /// Top Shelf option that shows a carousel of the newest items from the home screen's Latest rows
@@ -30197,7 +30194,7 @@ abstract class AppLocalizations {
   /// Top Shelf option that shows only the static Moonfin logo banner, nothing from the library
   ///
   /// In en, this message translates to:
-  /// **'Moonfin banner'**
+  /// **'Media M8 banner'**
   String get topShelfAppBanner;
 
   /// iPhone playback setting that holds the picture back from the camera housing in landscape
@@ -31665,7 +31662,7 @@ abstract class AppLocalizations {
   /// Body of the dialog offering to add a Silo server natively instead of through its Jellyfin-compatible service
   ///
   /// In en, this message translates to:
-  /// **'This address is the Jellyfin-compatible service of {serverName}. Moonfin can connect to Silo directly at {address}, with Silo\'s own features.'**
+  /// **'This address is the Jellyfin-compatible service of {serverName}. Media M8 can connect to Silo directly at {address}, with Silo\'s own features.'**
   String siloNativeOfferMessage(String serverName, String address);
 
   /// Button: add the Silo server through its native API
@@ -31683,13 +31680,13 @@ abstract class AppLocalizations {
   /// Shown when a Silo server no longer speaks the API this version of Moonfin uses (its API is newer)
   ///
   /// In en, this message translates to:
-  /// **'This Silo server needs a newer version of Moonfin. Update Moonfin to use it.'**
+  /// **'This Silo server needs a newer version of Media M8. Update Media M8 to use it.'**
   String get siloAppUpdateRequired;
 
   /// Shown when a Silo server's API is older than the one this version of Moonfin uses
   ///
   /// In en, this message translates to:
-  /// **'This Silo server is too old for this version of Moonfin. Update Silo to use it.'**
+  /// **'This Silo server is too old for this version of Media M8. Update Silo to use it.'**
   String get siloServerUpdateRequired;
 
   /// Shown when Silo refuses a request because of too many attempts (HTTP 429) without saying how long to wait
@@ -31737,7 +31734,7 @@ abstract class AppLocalizations {
   /// Player message: the Silo server no longer speaks the playback protocol this version of Moonfin uses
   ///
   /// In en, this message translates to:
-  /// **'This Silo server needs a newer version of Moonfin to play.'**
+  /// **'This Silo server needs a newer version of Media M8 to play.'**
   String get siloPlaybackUpdateRequired;
 
   /// Player message: an administrator ended this playback session on the Silo server
@@ -31875,7 +31872,7 @@ abstract class AppLocalizations {
   /// Explains what Unlink does on the RomM account screen
   ///
   /// In en, this message translates to:
-  /// **'Unlinking stops Moonfin from using your RomM key. The key stays in RomM until you remove it from your API tokens there.'**
+  /// **'Unlinking stops Media M8 from using your RomM key. The key stays in RomM until you remove it from your API tokens there.'**
   String get rommUnlinkNote;
 
   /// Button that unlinks the user's RomM account
@@ -31899,7 +31896,7 @@ abstract class AppLocalizations {
   /// Error when the server couldn't reach RomM while linking
   ///
   /// In en, this message translates to:
-  /// **'Moonfin couldn\'t reach RomM. Try again in a moment.'**
+  /// **'Media M8 couldn\'t reach RomM. Try again in a moment.'**
   String get rommUnreachable;
 
   /// Shown on the RomM account screen when the server has no RomM library
@@ -32513,7 +32510,7 @@ abstract class AppLocalizations {
   /// Calendar message when the server can't reach Sonarr and Radarr yet
   ///
   /// In en, this message translates to:
-  /// **'An admin needs to sign in to Seerr in Moonfin before the calendar can load.'**
+  /// **'An admin needs to sign in to Seerr in Media M8 before the calendar can load.'**
   String get calendarProblemNeedsSeerr;
 
   /// Calendar message when the server has no Sonarr or Radarr
@@ -33437,13 +33434,13 @@ abstract class AppLocalizations {
   /// Line in the Android media notification that mirrors a video another device on the same account is playing. Moonfin is the app name
   ///
   /// In en, this message translates to:
-  /// **'Watching on Moonfin'**
+  /// **'Watching on Media M8'**
   String get remoteActivityWatching;
 
   /// Line in the Android media notification that mirrors music or an audiobook another device on the same account is playing. Moonfin is the app name
   ///
   /// In en, this message translates to:
-  /// **'Listening on Moonfin'**
+  /// **'Listening on Media M8'**
   String get remoteActivityListening;
 
   /// Apple TV video playback setting label for when clicks and swipes on the Siri Remote clickpad may jump through the video

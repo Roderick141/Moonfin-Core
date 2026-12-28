@@ -10,7 +10,7 @@ class AppLocalizationsZh extends AppLocalizations {
   AppLocalizationsZh([String locale = 'zh']) : super(locale);
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'Media M8';
 
   @override
   String get animeMarkerFiller => '原创剧情';
@@ -240,7 +240,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String appVersionFooter(String version) {
-    return 'Moonfin 版本 $version';
+    return 'Media M8 版本 $version';
   }
 
   @override
@@ -292,7 +292,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get secureStorageUnavailableMessage =>
-      'Moonfin 无法访问系统密钥环。仍可继续登录，但在密钥环解锁前，安全令牌存储可能不可用。';
+      'Media M8 无法访问系统密钥环。仍可继续登录，但在密钥环解锁前，安全令牌存储可能不可用。';
 
   @override
   String get ok => '确定';
@@ -305,7 +305,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get detailScreenStyleSubtitle =>
-      'Moonfin 是经典布局；Modern 是自适应影院风布局。Spotlight 是一种以主视觉区优先、带有弹出式内容卡片的布局。Nouveau 是一种全屏布局，各个版块沿页面自上而下堆叠。Minimalist 是有封面图、一个播放按钮和各集列表。';
+      'Media M8 是经典布局；Modern 是自适应影院风布局。Spotlight 是一种以主视觉区优先、带有弹出式内容卡片的布局。Nouveau 是一种全屏布局，各个版块沿页面自上而下堆叠。Minimalist 是有封面图、一个播放按钮和各集列表。';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -313,7 +313,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get detailScreenStyleMoonfin => 'Moonfin';
+  String get detailScreenStyleMoonfin => 'Media M8';
 
   @override
   String get detailScreenStyleModern => '现代';
@@ -581,10 +581,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get recommendationSystemSubtitle =>
-      '使用 Moonfin Recommends 本地媒体库算法、Jellyfin Recommends 服务器引擎，或在线 TMDb 的相似度指标。注意：在线推荐需要集成 Seerr。';
+      '使用 Media M8 Recommends 本地媒体库算法、Jellyfin Recommends 服务器引擎，或在线 TMDb 的相似度指标。注意：在线推荐需要集成 Seerr。';
 
   @override
-  String get recommendationSystemMoonfin => 'Moonfin 智能推荐';
+  String get recommendationSystemMoonfin => 'Media M8 智能推荐';
 
   @override
   String get recommendationSystemJellyfin => '服务器推荐';
@@ -600,7 +600,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get recommendationsApplyParentalRatingCapSubtitle =>
-      '按目标媒体的家长分级限制 Moonfin 推荐内容';
+      '按目标媒体的家长分级限制 Media M8 推荐内容';
 
   @override
   String get interfaceStyle => '界面风格';
@@ -650,7 +650,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get appIconAndroidCloses =>
-      'Moonfin will close to change its icon. Open it again from the new icon.';
+      'Media M8 will close to change its icon. Open it again from the new icon.';
 
   @override
   String get interfaceStyleAutomatic => '自动模式';
@@ -665,7 +665,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get interfaceLayout => '界面布局';
 
   @override
-  String get interfaceLayoutSubtitle => '当此设备识别错误时覆盖检测到的布局。重启 Moonfin 使更改生效。';
+  String get interfaceLayoutSubtitle => '当此设备识别错误时覆盖检测到的布局。重启 Media M8 使更改生效。';
 
   @override
   String get interfaceLayoutAutomatic => '自动';
@@ -741,26 +741,26 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settingsAppearanceThemeSubtitle =>
-      '可在 Moonfin 与 Neon Pulse 之间切换，无需重启应用。';
+      '可在 Media M8 与 Neon Pulse 之间切换，无需重启应用。';
 
   @override
   String get customThemeTitle => '自定义主题';
 
   @override
-  String get customThemeSubtitle => '自定义主题可更改 Moonfin 全部视觉元素，从中挑选一款贴合你的使用风格。';
+  String get customThemeSubtitle => '自定义主题可更改 Media M8 全部视觉元素，从中挑选一款贴合你的使用风格。';
 
   @override
   String get keyboardStyle => '键盘样式';
 
   @override
   String get keyboardStyleDescription =>
-      '原生使用电视自带的键盘。经典是 Moonfin 原有的键盘。玻璃是带更大按键的磨砂面板。停靠式占据屏幕底部，并在按键上方显示你输入的内容。';
+      '原生使用电视自带的键盘。经典是 Media M8 原有的键盘。玻璃是带更大按键的磨砂面板。停靠式占据屏幕底部，并在按键上方显示你输入的内容。';
 
   @override
   String get keyboardStyleNative => '原生';
 
   @override
-  String get keyboardStyleClassic => 'Moonfin';
+  String get keyboardStyleClassic => 'Media M8';
 
   @override
   String get keyboardStyleGlass => '玻璃';
@@ -787,10 +787,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get gamepadNavigationDescription => '允许已连接游戏手柄移动焦点并选择项目';
 
   @override
-  String get themeMoonfin => 'Moonfin';
+  String get themeMoonfin => 'Media M8';
 
   @override
-  String get themeMoonfinSubtitle => '原版简洁清爽的 Moonfin 默认界面。';
+  String get themeMoonfinSubtitle => '原版简洁清爽的 Media M8 默认界面。';
 
   @override
   String get themeNeonPulse => 'Neon Pulse';
@@ -876,7 +876,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get exitApp => '退出 Moonfin？';
+  String get exitApp => '退出 Media M8？';
 
   @override
   String get exitAppConfirmation => '确定要退出吗？';
@@ -2068,7 +2068,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get shuffleAllMusic => '随机播放所有音乐';
 
   @override
-  String get carSignInPrompt => '在手机上登录 Moonfin';
+  String get carSignInPrompt => '在手机上登录 Media M8';
 
   @override
   String get carServerUnreachable => '无法连接到服务器';
@@ -2390,7 +2390,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get shortcutToggleFullscreen => '开启或关闭全屏';
 
   @override
-  String get shortcutQuit => '退出 Moonfin';
+  String get shortcutQuit => '退出 Media M8';
 
   @override
   String get shortcutPlayPause => '播放或暂停';
@@ -2558,7 +2558,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get bookReadingUnavailableMessage =>
-      '请在手机、平板电脑或电脑上的 Moonfin 中打开阅读。有声读物仍可在此播放。';
+      '请在手机、平板电脑或电脑上的 Media M8 中打开阅读。有声读物仍可在此播放。';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -3404,7 +3404,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get loadingAnimation => '加载动画';
 
   @override
-  String get loadingAnimationDescription => '自定义 Moonfin 各处使用的加载动画';
+  String get loadingAnimationDescription => '自定义 Media M8 各处使用的加载动画';
 
   @override
   String get loadingAnimationConfiguration => '加载动画配置';
@@ -3413,7 +3413,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get loadingAnimationImage => '图像';
 
   @override
-  String get loadingAnimationImageMoonfinLogo => 'Moonfin 徽标';
+  String get loadingAnimationImageMoonfinLogo => 'Media M8 徽标';
 
   @override
   String get loadingAnimationImageSpinner => '旋转环';
@@ -3425,7 +3425,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get loadingAnimationImageMoonPhases => '月相';
 
   @override
-  String get loadingAnimationImageMoonfinPhases => 'Moonfin 月相';
+  String get loadingAnimationImageMoonfinPhases => 'Media M8 月相';
 
   @override
   String get loadingAnimationImageNeonfinPhases => '霓虹月相';
@@ -4543,7 +4543,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get customMpvConfPath => '自定义 mpv.conf 路径';
 
   @override
-  String get notSetMpvConf => '未设置。Moonfin 将尝试使用应用/数据文件夹中的默认 mpv.conf。';
+  String get notSetMpvConf => '未设置。Media M8 将尝试使用应用/数据文件夹中的默认 mpv.conf。';
 
   @override
   String get selectMpvConf => '选择 mpv.conf';
@@ -4830,7 +4830,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get downloadLocationLimitedByAndroid =>
-      'Android 系统只允许 Moonfin 写入其拥有的文件夹，而此设备没有可移动存储设备。请启用上方的“保存到下载文件夹”选项，将下载内容保存到其他应用可以访问的位置。';
+      'Android 系统只允许 Media M8 写入其拥有的文件夹，而此设备没有可移动存储设备。请启用上方的“保存到下载文件夹”选项，将下载内容保存到其他应用可以访问的位置。';
 
   @override
   String get saveToDownloadsFolder => '保存到下载文件夹';
@@ -5042,7 +5042,7 @@ class AppLocalizationsZh extends AppLocalizations {
       '经典为带图标按钮的原始头部。现代在搜索框下方添加带标签的排序、分组和筛选按钮组。停靠将控件保留在屏幕底部的栏中。';
 
   @override
-  String get libraryStyleClassic => 'Moonfin';
+  String get libraryStyleClassic => 'Media M8';
 
   @override
   String get libraryStyleModern => '现代';
@@ -5058,7 +5058,7 @@ class AppLocalizationsZh extends AppLocalizations {
       '经典为精选作品下方的原始书架。阅览室以大卡片突出你正在阅读的图书。书店以网格形式浏览整个媒体库。';
 
   @override
-  String get bookLibraryStyleClassic => 'Moonfin';
+  String get bookLibraryStyleClassic => 'Media M8';
 
   @override
   String get bookLibraryStyleReadingRoom => '阅览室';
@@ -5074,7 +5074,7 @@ class AppLocalizationsZh extends AppLocalizations {
       '经典为“快速继续”卡片下方的原始列表。快捷访问以你最近的专辑和播放列表网格开始。沉浸以你正在聆听的专辑为主。';
 
   @override
-  String get musicLibraryStyleClassic => 'Moonfin';
+  String get musicLibraryStyleClassic => 'Media M8';
 
   @override
   String get musicLibraryStyleQuickAccess => '快捷访问';
@@ -5150,7 +5150,8 @@ class AppLocalizationsZh extends AppLocalizations {
   String get libraryVisibility => '媒体库可见性';
 
   @override
-  String get libraryVisibilityDescription => '切换每个媒体库的主页可见性。重启 Moonfin 以使更改生效。';
+  String get libraryVisibilityDescription =>
+      '切换每个媒体库的主页可见性。重启 Media M8 以使更改生效。';
 
   @override
   String get showInNavigation => '在导航中显示';
@@ -5216,7 +5217,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get peekHomeRowsDescription => '在媒体栏底部显示第一行栏目的上半部分';
 
   @override
-  String get mediaBarModeMoonfin => 'Moonfin';
+  String get mediaBarModeMoonfin => 'Media M8';
 
   @override
   String get mediaBarModeMakd => 'MakD';
@@ -5618,11 +5619,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get sleepAfterIdleDescriptionAndroid =>
-      '在无按键操作达到此时间后关闭 Moonfin，以便电视自带的屏幕保护程序和睡眠定时器接管。暂停的内容会先停止，从而保留续播进度。';
+      '在无按键操作达到此时间后关闭 Media M8，以便电视自带的屏幕保护程序和睡眠定时器接管。暂停的内容会先停止，从而保留续播进度。';
 
   @override
   String get sleepAfterIdleDescriptionAppleTv =>
-      '在无按键操作达到此时间后，将屏幕交还给 Apple TV 自带的屏幕保护程序和睡眠设置。Moonfin 保持运行，因此你可以从上次的位置继续观看。';
+      '在无按键操作达到此时间后，将屏幕交还给 Apple TV 自带的屏幕保护程序和睡眠设置。Media M8 保持运行，因此你可以从上次的位置继续观看。';
 
   @override
   String get maxAgeRating => '最高年龄分级';
@@ -5666,7 +5667,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get screensaverBackdropBlack => '纯黑';
 
   @override
-  String get screensaverBackdropMoonfin => 'Moonfin';
+  String get screensaverBackdropMoonfin => 'Media M8';
 
   @override
   String get screensaverBackdropCalm => '静谧';
@@ -5681,7 +5682,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get screensaverAdditionalComponent => '附加组件';
 
   @override
-  String get screensaverComponentMoonfinLogo => 'Moonfin 徽标';
+  String get screensaverComponentMoonfinLogo => 'Media M8 徽标';
 
   @override
   String get screensaverComponentRunner => '奔跑者';
@@ -6392,7 +6393,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get cancelRequest4k => '取消 4K 版本请求';
 
   @override
-  String get playInMoonfin => '在 Moonfin 中播放';
+  String get playInMoonfin => '在 Media M8 中播放';
 
   @override
   String get requestedByLabel => '请求者';
@@ -6458,7 +6459,7 @@ class AppLocalizationsZh extends AppLocalizations {
       'Couldn\'t remove the request. Try again.';
 
   @override
-  String get itemNotFoundInLibrary => '在你的 Moonfin 媒体库中未找到此媒体项';
+  String get itemNotFoundInLibrary => '在你的 Media M8 媒体库中未找到此媒体项';
 
   @override
   String get errorSearchingLibrary => '搜索媒体库时出错';
@@ -8417,7 +8418,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get adminServerRebootInProgress => '服务器正在重启';
 
   @override
-  String get adminServerRebootMessage => '服务器正在重启，请重启 Moonfin';
+  String get adminServerRebootMessage => '服务器正在重启，请重启 Media M8';
 
   @override
   String get adminActiveSessions => '活跃会话';
@@ -12181,7 +12182,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      '切换每个媒体库的主页可见性。重启 Moonfin 以使更改生效。';
+      '切换每个媒体库的主页可见性。重启 Media M8 以使更改生效。';
 
   @override
   String get settingsMediaBarAndLocalPreviews => '媒体栏和本地预览';
@@ -12817,7 +12818,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get themeEditor => '主题编辑器';
 
   @override
-  String get themeEditorSubtitle => '在浏览器中打开 Moonfin 主题编辑器';
+  String get themeEditorSubtitle => '在浏览器中打开 Media M8 主题编辑器';
 
   @override
   String get homeScreen => '主屏幕';
@@ -13026,10 +13027,10 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get sinceYouWatchedSourceDescription =>
-      '选择推荐来源（Moonfin Recommends 为本地媒体库算法，Server Recommends 来自媒体服务器，TMDb 使用在线相似度指标。注意：在线推荐需要集成 Seerr）。';
+      '选择推荐来源（Media M8 Recommends 为本地媒体库算法，Server Recommends 来自媒体服务器，TMDb 使用在线相似度指标。注意：在线推荐需要集成 Seerr）。';
 
   @override
-  String get sinceYouWatchedSourceLocal => 'Moonfin 智能推荐';
+  String get sinceYouWatchedSourceLocal => 'Media M8 智能推荐';
 
   @override
   String get sinceYouWatchedSourceServer => '服务器推荐';
@@ -13317,7 +13318,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get hdrToneMappingDescription =>
-      'Set this to your screen\'s peak brightness, and HDR10 titles mastered brighter get tone mapped to it in Moonfin instead of by the screen. Needs tvOS or macOS 26. Dolby Vision and HDR10+ play as usual. On Apple TV, Dolby Atmos in Dolby Digital Plus plays as plain surround.';
+      'Set this to your screen\'s peak brightness, and HDR10 titles mastered brighter get tone mapped to it in Media M8 instead of by the screen. Needs tvOS or macOS 26. Dolby Vision and HDR10+ play as usual. On Apple TV, Dolby Atmos in Dolby Digital Plus plays as plain surround.';
 
   @override
   String get binauralHeadphones => 'Binaural audio for headphones';
@@ -13365,7 +13366,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get cadenceTipSlowdownHint =>
-      '或在 Moonfin 的“播放”>“画质与解码”下开启“在 60 Hz 电视上流畅播放 24 fps”。';
+      '或在 Media M8 的“播放”>“画质与解码”下开启“在 60 Hz 电视上流畅播放 24 fps”。';
 
   @override
   String get useExternalPlayer => '始终使用外部播放器';
@@ -13445,7 +13446,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get webDiagnostics => 'Web 诊断';
 
   @override
-  String get webDiagnosticsTitle => 'Moonfin Web 诊断';
+  String get webDiagnosticsTitle => 'Media M8 Web 诊断';
 
   @override
   String get webDiagnosticsIntro => '使用此页面可以诊断浏览器连接问题（CORS、混合内容和发现设置）。';
@@ -13458,11 +13459,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFailureBody =>
-      'Moonfin 检测到一个 HTTPS 页面试图调用 HTTP 服务器 URL。浏览器会在请求到达你的服务器之前阻止该请求。';
+      'Media M8 检测到一个 HTTPS 页面试图调用 HTTP 服务器 URL。浏览器会在请求到达你的服务器之前阻止该请求。';
 
   @override
   String get webDiagnosticsCorsFailureBody =>
-      'Moonfin 检测到浏览器请求失败，常见原因是媒体服务器缺少 CORS 或预检请求标头。';
+      'Media M8 检测到浏览器请求失败，常见原因是媒体服务器缺少 CORS 或预检请求标头。';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -13510,7 +13511,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get webDiagnosticsMixedContentFix =>
-      '修复：通过 HTTPS 为你的媒体服务器或代理端点提供服务，或仅在受信任的本地网络上通过 HTTP 加载 Moonfin。';
+      '修复：通过 HTTPS 为你的媒体服务器或代理端点提供服务，或仅在受信任的本地网络上通过 HTTP 加载 Media M8。';
 
   @override
   String get webDiagnosticsNoMixedContentDetected => '从当前运行时设置中未检测到明显的混合内容配置。';
@@ -13808,7 +13809,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get watchPartyPasteHint =>
-      '也可以在此粘贴邀请链接。在手机上，该链接会直接在 Moonfin 中打开并进入派对。';
+      '也可以在此粘贴邀请链接。在手机上，该链接会直接在 Media M8 中打开并进入派对。';
 
   @override
   String watchPartyWatchingCount(int count) {
@@ -13862,7 +13863,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get watchPartyInviteHint =>
-      '将其粘贴到任意聊天中即可。它会打开此服务器上的一个页面，其中带有“在 Moonfin 中打开”按钮。';
+      '将其粘贴到任意聊天中即可。它会打开此服务器上的一个页面，其中带有“在 Media M8 中打开”按钮。';
 
   @override
   String get watchPartySendInvite => '发送邀请';
@@ -15604,7 +15605,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get impellerRestartMessage =>
-      'Moonfin 需要重启以更改渲染引擎。立即关闭应用，然后重新打开以应用更改。';
+      'Media M8 需要重启以更改渲染引擎。立即关闭应用，然后重新打开以应用更改。';
 
   @override
   String get impellerCloseNow => '立即关闭应用';
@@ -16291,10 +16292,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get setupMoonbaseTitle => '将 Moonbase 添加到你的服务器';
 
   @override
-  String get setupMoonbaseHint => '一个免费的服务器插件，可解锁 Moonfin 的更多功能';
+  String get setupMoonbaseHint => '一个免费的服务器插件，可解锁 Media M8 的更多功能';
 
   @override
-  String get setupMoonbaseIntro => 'Moonbase 免费且运行在你的服务器上。安装后，Moonfin 将获得：';
+  String get setupMoonbaseIntro => 'Moonbase 免费且运行在你的服务器上。安装后，Media M8 将获得：';
 
   @override
   String get setupMoonbaseAskAdmin => '只有服务器管理员才能安装。请将此链接发送给他们。';
@@ -16427,14 +16428,14 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get autoDownloadTranscodedForegroundNote =>
-      '转码画质仅在 Moonfin 运行时下载；原片画质可后台下载。';
+      '转码画质仅在 Media M8 运行时下载；原片画质可后台下载。';
 
   @override
   String get autoDownloadTranscodedRunningNote =>
       '转码下载中断后无法续传，需要从头开始；原片画质支持断点续传。';
 
   @override
-  String get autoDownloadForegroundOnly => '仅 Moonfin 运行时才会下载';
+  String get autoDownloadForegroundOnly => '仅 Media M8 运行时才会下载';
 
   @override
   String get autoDownloadQualityTitle => '自动下载画质';
@@ -16457,7 +16458,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get smartDownloadsEnableDescription =>
-      '当你在任意设备上观看完一集后，Moonfin 会自动下载后续剧集。已下载的剧集在观看后会被删除。';
+      '当你在任意设备上观看完一集后，Media M8 会自动下载后续剧集。已下载的剧集在观看后会被删除。';
 
   @override
   String get smartDownloadsKeepReady => '保持下载的集数';
@@ -16540,15 +16541,15 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get autoDownloadBackgroundRefreshSubtitle =>
-      '允许系统在 Moonfin 关闭时定期检查新剧集';
+      '允许系统在 Media M8 关闭时定期检查新剧集';
 
   @override
   String get autoDownloadBackgroundRefreshDenied =>
-      'Moonfin 的后台应用刷新已被禁用，请前往 iOS 设置开启。';
+      'Media M8 的后台应用刷新已被禁用，请前往 iOS 设置开启。';
 
   @override
   String get autoDownloadBackgroundRestrictedAndroid =>
-      'Android 设置限制了 Moonfin 后台运行权限。';
+      'Android 设置限制了 Media M8 后台运行权限。';
 
   @override
   String get autoDownloadCheckNow => '立即检查';
@@ -16752,13 +16753,13 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get topShelfDescription =>
-      '选中 Moonfin 图标时，Apple TV 主屏幕上方显示的内容。此设置仅在本设备上生效。';
+      '选中 Media M8 图标时，Apple TV 主屏幕上方显示的内容。此设置仅在本设备上生效。';
 
   @override
   String get topShelfLatestMedia => '最近媒体';
 
   @override
-  String get topShelfAppBanner => 'Moonfin 横幅';
+  String get topShelfAppBanner => 'Media M8 横幅';
 
   @override
   String get keepVideoClearOfDynamicIsland => '视频避开灵动岛';
@@ -17608,7 +17609,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String siloNativeOfferMessage(String serverName, String address) {
-    return '此地址是 $serverName 的 Jellyfin 兼容服务。Moonfin 可以直接通过 $address 连接到 Silo，并使用 Silo 自有功能。';
+    return '此地址是 $serverName 的 Jellyfin 兼容服务。Media M8 可以直接通过 $address 连接到 Silo，并使用 Silo 自有功能。';
   }
 
   @override
@@ -17619,11 +17620,11 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get siloAppUpdateRequired =>
-      '此 Silo 服务器需要更高版本的 Moonfin。请更新 Moonfin 后再使用。';
+      '此 Silo 服务器需要更高版本的 Media M8。请更新 Media M8 后再使用。';
 
   @override
   String get siloServerUpdateRequired =>
-      '此 Silo 服务器版本过低，无法兼容当前版本的 Moonfin。请更新 Silo 后再使用。';
+      '此 Silo 服务器版本过低，无法兼容当前版本的 Media M8。请更新 Silo 后再使用。';
 
   @override
   String get siloTooManyAttempts => '尝试次数过多。请稍后重试。';
@@ -17667,7 +17668,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get siloPlaybackUnavailable => '此 Silo 服务器不支持播放。';
 
   @override
-  String get siloPlaybackUpdateRequired => '此 Silo 服务器需要更高版本的 Moonfin 才能播放。';
+  String get siloPlaybackUpdateRequired => '此 Silo 服务器需要更高版本的 Media M8 才能播放。';
 
   @override
   String get siloPlaybackEndedOnServer => '播放已在 Silo 服务器上结束。';
@@ -17757,7 +17758,7 @@ class AppLocalizationsZh extends AppLocalizations {
 
   @override
   String get rommUnlinkNote =>
-      '解除关联后，Moonfin 将无法使用你的 RomM 密钥。该密钥会一直保留在 RomM 中，直到你在 RomM 的 API 令牌里将其移除。';
+      '解除关联后，Media M8 将无法使用你的 RomM 密钥。该密钥会一直保留在 RomM 中，直到你在 RomM 的 API 令牌里将其移除。';
 
   @override
   String get rommUnlink => '解除关联';
@@ -17769,7 +17770,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get rommLinkDenied => '关联请求在 RomM 中被拒绝。';
 
   @override
-  String get rommUnreachable => 'Moonfin 无法连接到 RomM。请稍后重试。';
+  String get rommUnreachable => 'Media M8 无法连接到 RomM。请稍后重试。';
 
   @override
   String get rommNotAvailable => '此服务器没有 RomM 媒体库。';
@@ -18155,7 +18156,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get calendarProblemAdminsOnly => '此服务器上的日历仅限管理员使用。';
 
   @override
-  String get calendarProblemNeedsSeerr => '需要先在 Moonfin 中登录 Seerr，日历才能加载。';
+  String get calendarProblemNeedsSeerr => '需要先在 Media M8 中登录 Seerr，日历才能加载。';
 
   @override
   String get calendarProblemNotConfigured => '尚未关联 Sonarr 或 Radarr 服务器。';
@@ -18644,10 +18645,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get remoteMediaNotificationSubtitle => '在另一台设备上观看时显示系统媒体控件';
 
   @override
-  String get remoteActivityWatching => '正在 Moonfin 上观看';
+  String get remoteActivityWatching => '正在 Media M8 上观看';
 
   @override
-  String get remoteActivityListening => '正在 Moonfin 上收听';
+  String get remoteActivityListening => '正在 Media M8 上收听';
 
   @override
   String get clickpadSeeking => '允许触控板定位进度';
@@ -19605,7 +19606,7 @@ class AppLocalizationsZh extends AppLocalizations {
   }
 
   @override
-  String get rewatchRowTitle => 'Rewatch';
+  String get rewatchRowTitle => '重看';
 
   @override
   String get displayRewatchRow => 'Display Rewatch Row';
@@ -19618,10 +19619,10 @@ class AppLocalizationsZh extends AppLocalizations {
       'Choose sorting method for completed items';
 
   @override
-  String get rewatchSortRecentlyWatched => 'Recently Watched';
+  String get rewatchSortRecentlyWatched => '最近观看';
 
   @override
-  String get rewatchSortRandom => 'Random';
+  String get rewatchSortRandom => '随机';
 
   @override
   String get rewatchIncludeMovies => 'Include Movies';
@@ -19678,10 +19679,43 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   AppLocalizationsZhHant() : super('zh_Hant');
 
   @override
-  String get appTitle => 'Moonfin';
+  String get appTitle => 'Media M8';
+
+  @override
+  String get animeMarkerFiller => '填充';
+
+  @override
+  String get animeMarkerMixed => '混合';
+
+  @override
+  String get animeMarkerAnimeCanon => '動畫主線';
+
+  @override
+  String get animeMarkerMangaCanon => '原作主線';
+
+  @override
+  String get animeMarkerSubbed => '原聲版';
+
+  @override
+  String get animeMarkerDubbed => '配音版';
+
+  @override
+  String get animeMarkerSubbedAndDubbed => '原聲版／配音版';
+
+  @override
+  String get animeMarkerSubbedShort => '原聲';
+
+  @override
+  String get animeMarkerDubbedShort => '配音';
+
+  @override
+  String get animeMarkerSubbedAndDubbedShort => '原聲／配音';
 
   @override
   String get animeMarkerPending => '待辦的';
+
+  @override
+  String get animeMarkerRecap => '總集篇';
 
   @override
   String get interfaceLanguage => '介面語言';
@@ -19693,6 +19727,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get signIn => '登入';
 
   @override
+  String get signingIn => '登入中';
+
+  @override
   String get empty => '空';
 
   @override
@@ -19701,7 +19738,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String get quickConnect => '快速連線';
+  String get quickConnect => '快速連接';
 
   @override
   String get password => '密碼';
@@ -19716,6 +19753,49 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get quickConnectInstruction => '在伺服器的 Web 儀表板上輸入以下程式碼：';
 
   @override
+  String get quickConnectScanHint => '或使用已登入伺服器的手機掃描';
+
+  @override
+  String get quickConnectTapOrScanHint => '點按並於瀏覽器中核准，或使用其他裝置掃描';
+
+  @override
+  String get timesUpTitle => '時間到了';
+
+  @override
+  String get timesUpMessage => '此帳戶目前無法使用';
+
+  @override
+  String timesUpMessageNamed(String name) {
+    return '$name的帳戶目前無法使用';
+  }
+
+  @override
+  String timesUpBackIn(int minutes) {
+    String _temp0 = intl.Intl.pluralLogic(
+      minutes,
+      locale: localeName,
+      other: 'Back in $minutes 分鐘後恢復',
+      one: '1 分鐘後恢復',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String timesUpResumesToday(String time) {
+    return '今天 $time 起即可再次使用';
+  }
+
+  @override
+  String timesUpResumesTomorrow(String time) {
+    return '明天$time起即可再次使用';
+  }
+
+  @override
+  String timesUpResumesOn(String day, String time) {
+    return '$day$time起即可再次使用';
+  }
+
+  @override
   String get waitingForAuthorization => '等待授權...';
 
   @override
@@ -19728,26 +19808,97 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get loginFailed => '登入失敗';
 
   @override
+  String get loginForbidden => '此帳戶目前無法登入，可能超出允許時段、已鎖定或停用，請稍後再試或聯絡管理員';
+
+  @override
   String quickConnectUnavailable(String detail) {
-    return 'QuickConnect 無法使用：$detail';
+    return '快速連接無法使用：$detail';
   }
 
   @override
   String quickConnectUnavailableWithStatus(String status, String detail) {
-    return 'QuickConnect 無法使用（$status）：$detail';
+    return '快速連接無法使用（$status）：$detail';
   }
 
   @override
   String get whosWatching => '誰在看？';
 
   @override
-  String get accountActive => '積極的';
+  String get signedInOnThisDevice => '已在此裝置登入';
+
+  @override
+  String get pinRequired => '需要 PIN 碼';
+
+  @override
+  String get passwordRequired => '需要密碼';
+
+  @override
+  String continueAsUser(String name) {
+    return '以$name繼續';
+  }
+
+  @override
+  String switchToUser(String name) {
+    return '切換至$name';
+  }
+
+  @override
+  String signedInAsOnServer(String user, String server) {
+    return '目前以$user登入$server';
+  }
+
+  @override
+  String get accountActive => '使用中';
+
+  @override
+  String get profilePictureChange => '更換圖片';
+
+  @override
+  String get profilePictureRemove => '刪除圖片';
+
+  @override
+  String get profilePictureEditHint => '更換個人頭像';
+
+  @override
+  String profilePictureUnsupported(String server) {
+    return '無法將此圖片設為$server的頭像';
+  }
+
+  @override
+  String get profilePictureFailed => '個人頭像更新失敗';
+
+  @override
+  String get avatarPickerTitle => '選擇頭像';
+
+  @override
+  String get avatarPickerSubtitle => '這將成為你在此伺服器上的個人頭像';
 
   @override
   String get avatarPickerPeople => '人們';
 
   @override
+  String get avatarPickerAnimals => '動物';
+
+  @override
+  String get avatarPickerUse => '使用此頭像';
+
+  @override
+  String get avatarPickerUpdated => '已更新個人頭像';
+
+  @override
+  String get avatarPickerUploadPhoto => '上傳相片';
+
+  @override
   String get avatarPickerNow => '現在';
+
+  @override
+  String get avatarPickerNew => '新';
+
+  @override
+  String get avatarPickerYourPicture => '你目前的圖片';
+
+  @override
+  String get avatarPickerKeepCurrent => '保留目前的圖片';
 
   @override
   String get addUser => '新增用戶';
@@ -19757,7 +19908,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String appVersionFooter(String version) {
-    return 'Moonfin 版本 $version';
+    return 'Media M8 版本 $version';
   }
 
   @override
@@ -19809,7 +19960,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get secureStorageUnavailableMessage =>
-      'Moonfin 無法存取您的系統金鑰環。登入可以繼續，但在密鑰環解鎖之前，安全令牌儲存可能不可用。';
+      'Media M8 無法存取您的系統金鑰環。登入可以繼續，但在密鑰環解鎖之前，安全令牌儲存可能不可用。';
 
   @override
   String get ok => '好的';
@@ -19822,7 +19973,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get detailScreenStyleSubtitle =>
-      '「經典」是 Moonfin 原本的置中版面；「現代」是自適應的電影感版面。';
+      '「經典」是 Media M8 原本的置中版面；「現代」是自適應的電影感版面。';
+
+  @override
+  String detailScreenStyleTreeDescription(String themeName) {
+    return '當開啟$themeName的介面時，用於音樂、書籍和播放清單';
+  }
 
   @override
   String get detailScreenStyleMoonfin => '經典';
@@ -19831,10 +19987,243 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get detailScreenStyleModern => '現代';
 
   @override
+  String get detailScreenStyleSpotlight => '焦點';
+
+  @override
+  String get spotlightMoreActions => '更多動作';
+
+  @override
+  String get spotlightCastCrewStudios => '演員、製作團隊與工作室';
+
+  @override
+  String get spotlightChaptersExtras => '章節與花絮';
+
+  @override
+  String get spotlightFileDetails => '檔案資訊';
+
+  @override
+  String get spotlightSimilarRecommendations => '類似內容與推薦';
+
+  @override
+  String get spotlightSeasonsEpisodes => '季數與集數';
+
+  @override
+  String get spotlightMoreEpisodes => '更多集數';
+
+  @override
+  String get spotlightFilmography => '影視作品';
+
+  @override
   String get spotlightCollectionsCard => '合輯';
 
   @override
+  String get spotlightPlaylistOrder => '播放清單順序';
+
+  @override
+  String get spotlightMoviesAndShows => '電影與影集';
+
+  @override
+  String get spotlightSimilarSeerr => '類似項目';
+
+  @override
+  String get spotlightRecommendationsSeerr => '推薦 (Seerr)';
+
+  @override
+  String spotlightPeopleCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 人',
+      one: '1 人',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightFactsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 項資訊',
+      one: '1 項資訊',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightTagsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 個標籤',
+      one: '1 個標籤',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightStudiosCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 間工作室',
+      one: '1 間工作室',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightChaptersCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 個章節',
+      one: '1 個章節',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightExtrasCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 項花絮',
+      one: '1 項花絮',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightSeasonsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 季',
+      one: '1 季',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightEpisodesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 集',
+      one: '1 集',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightMoviesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 部電影',
+      one: '1 部電影',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightShowsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 部劇集',
+      one: '1 部劇集',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightTracksCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 首曲目',
+      one: '1 首曲目',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightItemsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 個項目',
+      one: '1 個項目',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightAlbumsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 張專輯',
+      one: '1 張專輯',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightCollectionsCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 個合輯',
+      one: '1 個合輯',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String spotlightTitlesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 部作品',
+      one: '1 部作品',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get detailScreenStyleNouveau => '新藝風';
+
+  @override
+  String get detailScreenStyleMinimalist => '極簡';
+
+  @override
+  String get detailScreenStyleStage => '舞台';
+
+  @override
   String get detailScreenStylePremiere => '首播';
+
+  @override
+  String get detailScreenStyleQuickLook => '快速預覽';
+
+  @override
+  String get detailScreenStyleFrost => '霧面';
+
+  @override
+  String get detailScreenStyleMarquee => '跑馬燈';
+
+  @override
+  String get quickLookOpenFullPage => '開啟完整頁面';
+
+  @override
+  String get quickLookBackToClose => '返回以關閉';
+
+  @override
+  String quickLookSeasonPlayed(int played, int total) {
+    return '已播放$played 共 $total';
+  }
 
   @override
   String get expandedTabs => '展開分頁';
@@ -19843,30 +20232,42 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get expandedTabsSubtitle => '瀏覽分頁時自動顯示內容。關閉後需手動開合每個分頁。';
 
   @override
-  String get showTechnicalDetails => '顯示技術詳細資料？';
+  String get showTechnicalDetails => '顯示技術詳細資訊';
 
   @override
   String get showTechnicalDetailsSubtitle => '在橫幅摘要中顯示編解碼器、解析度與串流資訊';
+
+  @override
+  String get detailShowFullDate => '顯示完整日期';
+
+  @override
+  String get detailShowFullDateSubtitle => '在詳情頁顯示完整發行或首播日期，而非僅顯示年份';
 
   @override
   String get recommendationSystem => '推薦系統';
 
   @override
   String get recommendationSystemSubtitle =>
-      '使用 Moonfin Recommends 的本機媒體庫演算法，或線上 TMDb 的相似度指標。注意：線上推薦需要整合 Seerr。';
+      '使用 Media M8 Recommends 的本機媒體庫演算法，或線上 TMDb 的相似度指標。注意：線上推薦需要整合 Seerr。';
 
   @override
-  String get recommendationSystemMoonfin => 'Moonfin 推薦';
+  String get recommendationSystemMoonfin => 'Media M8 推薦';
+
+  @override
+  String get recommendationSystemJellyfin => '伺服器推薦';
 
   @override
   String get recommendationSystemTmdb => 'TMDb 相似度';
+
+  @override
+  String get recommendationSystemHybrid => '混合式';
 
   @override
   String get recommendationsApplyParentalRatingCap => '套用家長分級上限？';
 
   @override
   String get recommendationsApplyParentalRatingCapSubtitle =>
-      '依目標媒體的家長分級限制 Moonfin Recommends 的建議';
+      '依目標媒體的家長分級限制 Media M8 Recommends 的建議';
 
   @override
   String get interfaceStyle => '介面風格';
@@ -19876,7 +20277,46 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
       '「自動」會依您的裝置調整。選擇「Apple」或「Material」可指定外觀。';
 
   @override
+  String get appIcon => '應用程式圖示';
+
+  @override
   String get appIconClassic => '經典';
+
+  @override
+  String get appIconDeepSea => '深海';
+
+  @override
+  String get appIconPearl => '珍珠';
+
+  @override
+  String get appIconAurora => '極光';
+
+  @override
+  String get appIconDusk => '暮色';
+
+  @override
+  String get appIconEmber => '餘燼';
+
+  @override
+  String get appIconLagoon => '潟湖';
+
+  @override
+  String get appIconGilded => '鎏金';
+
+  @override
+  String get appIconNeon => '霓虹';
+
+  @override
+  String get appIconGraphite => '石墨';
+
+  @override
+  String get appIconBlossom => '綻櫻';
+
+  @override
+  String get appIconStarlight => '星光';
+
+  @override
+  String get appIconAndroidCloses => 'Media M8 將會關閉以更換圖示，完成後請點擊新圖示重新開啟。';
 
   @override
   String get interfaceStyleAutomatic => '自動';
@@ -19888,6 +20328,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get interfaceStyleMaterial => 'Material';
 
   @override
+  String get interfaceLayout => '介面配置';
+
+  @override
+  String get interfaceLayoutSubtitle =>
+      '當系統誤判此裝置時，手動覆寫偵測到的版面配置，重啟 Media M8 後生效';
+
+  @override
   String get interfaceLayoutAutomatic => '自動';
 
   @override
@@ -19897,7 +20344,22 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get interfaceLayoutDesktop => '桌面';
 
   @override
+  String get interfaceLayoutPhone => '手機';
+
+  @override
   String get glassQuality => '玻璃效果品質';
+
+  @override
+  String get oledMode => 'OLED 模式';
+
+  @override
+  String get oledModeSubtitle => '加深純黑並增強視覺層次，最適合 OLED 顯示器。';
+
+  @override
+  String get oledModeSubtle => '細微';
+
+  @override
+  String get oledModeVivid => '鮮明';
 
   @override
   String get glassQualitySubtitle =>
@@ -19916,20 +20378,53 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get performanceMode => '效能';
 
   @override
+  String get performanceModeSubtitle =>
+      '「自動」會偵測此裝置，並在記憶體較少的裝置上採取保守策略，減少記憶體中保留的圖片，且將預告片維持為靜態圖片，將於下次啟動時完全生效。';
+
+  @override
   String get performanceModeAuto => '自動';
+
+  @override
+  String get performanceModeStandard => '標準';
+
+  @override
+  String get performanceModeReduced => '精簡';
+
+  @override
+  String get rendererMode => '算繪引擎';
+
+  @override
+  String get rendererModeSubtitle =>
+      '「自動」會在繪圖效能足夠流暢的電視盒上使用 Impeller，其餘裝置則使用 Skia，若動畫或影片顯示異常，請改選 Skia，此設定將於下次啟動時生效';
 
   @override
   String get rendererModeAuto => '自動';
 
   @override
+  String get rendererModeSkia => 'Skia';
+
+  @override
+  String get trailerPreviewHeldBack => '已停用，因為此裝置的效能模式設為「精簡」';
+
+  @override
   String get settingsAppearanceThemeSubtitle =>
-      '在 Moonfin 和 Neon Pulse 之間切換，無需重新啟動應用程式';
+      '在 Media M8 和 Neon Pulse 之間切換，無需重新啟動應用程式';
 
   @override
   String get customThemeTitle => '自訂主題';
 
   @override
-  String get customThemeSubtitle => '自訂主題會改變整個 Moonfin 的視覺元素。請選擇一個符合您風格的選項。';
+  String get customThemeSubtitle => '自訂主題會改變整個 Media M8 的視覺元素。請選擇一個符合您風格的選項。';
+
+  @override
+  String get keyboardStyle => '鍵盤樣式';
+
+  @override
+  String get keyboardStyleDescription =>
+      '「原生」使用電視本身的鍵盤，「經典」為 Media M8 原始鍵盤，「玻璃」為按鍵較大的磨砂面板，「停駐」會填滿螢幕底部，並在按鍵上方顯示輸入的文字。';
+
+  @override
+  String get keyboardStyleNative => '原生';
 
   @override
   String get keyboardStyleClassic => '經典';
@@ -19938,10 +20433,31 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get keyboardStyleGlass => '玻璃';
 
   @override
-  String get themeMoonfin => 'Moonfin';
+  String get keyboardStyleDocked => '停駐';
 
   @override
-  String get themeMoonfinSubtitle => '目前的 Moonfin 外觀你們都喜歡';
+  String get keyboardSpace => '空白鍵';
+
+  @override
+  String get keyboardHoldForAccents => '長按顯示特殊字元';
+
+  @override
+  String get keyboardClose => '關閉';
+
+  @override
+  String get controller => '控制器';
+
+  @override
+  String get gamepadNavigation => '遊戲手把導覽';
+
+  @override
+  String get gamepadNavigationDescription => '允許使用已連線的遊戲控制器移動焦點並選取項目';
+
+  @override
+  String get themeMoonfin => 'Media M8';
+
+  @override
+  String get themeMoonfinSubtitle => '目前的 Media M8 外觀你們都喜歡';
 
   @override
   String get themeNeonPulse => '霓虹脈動';
@@ -19989,6 +20505,27 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get embyConnectNetworkError => '聯絡 Emby Connect 或所選伺服器時發生網路錯誤';
 
   @override
+  String get signInWithPlex => '使用 Plex 登入';
+
+  @override
+  String get plexLinkInstructions => '請在任何裝置上前往 plex.tv/link 並輸入此代碼';
+
+  @override
+  String get plexOpenLink => '開啟 plex.tv/link';
+
+  @override
+  String get plexWaitingForApproval => '正在等待核准代碼…';
+
+  @override
+  String get plexSignInWithPassword => '使用密碼登入';
+
+  @override
+  String get plexVerificationCode => '驗證碼';
+
+  @override
+  String get plexNoServers => '此帳戶找不到任何 Plex 伺服器';
+
+  @override
   String get loadingLinkedServers => '正在載入連結伺服器...';
 
   @override
@@ -20006,7 +20543,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String get exitApp => '退出Moonfin？';
+  String get exitApp => '退出Media M8？';
 
   @override
   String get exitAppConfirmation => '確定要退出嗎？';
@@ -20033,6 +20570,18 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get gameFastForward => '快轉';
 
   @override
+  String get gameOrientation => '遊戲方向';
+
+  @override
+  String get gameOrientationSubtitle => '遊玩時的螢幕方向';
+
+  @override
+  String get landscape => '橫向';
+
+  @override
+  String get portrait => '直向';
+
+  @override
   String get gameEmulatorSettings => '模擬器設定';
 
   @override
@@ -20040,6 +20589,21 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get gameHoldToOpenMenu => '按住以開啟選單';
+
+  @override
+  String get gameKeepPlaying => '繼續遊玩';
+
+  @override
+  String get gameSaveAndExit => '儲存並離開';
+
+  @override
+  String get gameExitGame => '離開遊戲';
+
+  @override
+  String get gameSavingBeforeExit => '正在儲存…';
+
+  @override
+  String get gameSaveFailedStillPlaying => '無法儲存進度，仍在遊玩中';
 
   @override
   String get gamePlaybackUnsupported => '此裝置尚未支援遊玩遊戲。';
@@ -20147,6 +20711,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get ended => '結束';
 
   @override
+  String get seriesStatusUnreleased => '未推出';
+
+  @override
   String get sortAndFilter => '排序和過濾';
 
   @override
@@ -20175,6 +20742,21 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get extraLarge => '特大';
+
+  @override
+  String get uiScaleGrandparents => '超大';
+
+  @override
+  String get uiScaleGreatGrandparents => '最大';
+
+  @override
+  String get scrollDirection => '捲動方向';
+
+  @override
+  String get scrollDirectionVertical => '垂直';
+
+  @override
+  String get scrollDirectionHorizontal => '水平';
 
   @override
   String libraryGenresTitle(String name) {
@@ -20249,6 +20831,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get scrollRight => '向右滾動';
+
+  @override
+  String get scrollToTop => '回到頂部';
 
   @override
   String get couldNotLoadGenre => '目前無法載入此類型。';
@@ -20423,6 +21008,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get latestAudiobooks => '最新有聲書';
 
   @override
+  String get latestComics => '最新漫畫';
+
+  @override
+  String get comics => '漫畫';
+
+  @override
   String bookSeriesItemCount(int count) {
     String _temp0 = intl.Intl.pluralLogic(
       count,
@@ -20440,7 +21031,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get bookFormatAudiobook => '有聲書';
 
   @override
+  String get bookFormatComic => '漫畫';
+
+  @override
   String get noBooksFound => '沒有找到該作者的書籍。';
+
+  @override
+  String get noBooksFoundDescription => '此媒體庫尚無任何書籍、有聲書或漫畫';
 
   @override
   String bookPercentRead(int percent) {
@@ -20648,6 +21245,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get extras => '特別收錄';
 
   @override
+  String get additionalParts => '附加部分';
+
+  @override
   String get behindTheScenes => '幕後花絮';
 
   @override
@@ -20744,6 +21344,20 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get finalizingDownload => '即將完成…';
 
   @override
+  String get queuedDownload => '佇列';
+
+  @override
+  String queuedMoreCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 個已排入佇列',
+      one: '1 個已排入佇列',
+    );
+    return '$_temp0';
+  }
+
+  @override
   String get downloadAll => '下載全部';
 
   @override
@@ -20760,6 +21374,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get goToArtist => '前往藝術家';
+
+  @override
+  String get goToAlbumOrArtist => '前往專輯或歌手';
 
   @override
   String get editMetadata => '編輯元數據';
@@ -20787,6 +21404,11 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get failedToDeleteItem => '刪除項目失敗';
+
+  @override
+  String failedToDeleteItemWithError(String error) {
+    return '無法完成刪除，錯誤原因： $error';
+  }
 
   @override
   String get renamePlaylist => '重新命名播放列表';
@@ -20841,6 +21463,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get audioTrack => '音軌';
 
   @override
+  String get noOtherAudioTracks => '沒有其他音軌';
+
+  @override
   String get subtitleTrack => '字幕軌道';
 
   @override
@@ -20854,6 +21479,15 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get downloadSubtitles => '下載字幕';
+
+  @override
+  String get searchingSubtitles => '正在搜尋字幕…';
+
+  @override
+  String get fetchingSubtitles => '正在擷取字幕';
+
+  @override
+  String get downloadingSubtitle => '正在下載字幕…';
 
   @override
   String get selectedSubtitleInvalid => '所選的字幕無效。';
@@ -20887,7 +21521,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get downloadQuality => '下載品質';
 
   @override
+  String get downloadQualityHigh => '高';
+
+  @override
   String get downloadQualityMedium => '中';
+
+  @override
+  String get downloadQualityLow => '低';
 
   @override
   String get downloadQualityMobile => '移動的';
@@ -20902,6 +21542,58 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get noEpisodesLoaded => '沒有載入劇集';
 
   @override
+  String get downloadScopeTitle => '要下載的內容';
+
+  @override
+  String get downloadAllEpisodes => '所有集數';
+
+  @override
+  String get downloadUnwatchedEpisodes => '所有未觀賞集數';
+
+  @override
+  String get downloadAllMovies => '所有電影';
+
+  @override
+  String get downloadUnwatchedMovies => '所有未觀賞電影';
+
+  @override
+  String get downloadAllItems => '所有項目';
+
+  @override
+  String get downloadUnwatchedItems => '所有未觀賞項目';
+
+  @override
+  String get downloadScopeLoading => '正在載入項目…';
+
+  @override
+  String get downloadScopeLoadFailed => '無法載入可供下載的項目';
+
+  @override
+  String downloadEstimateTotal(String size) {
+    return '~$size 總計';
+  }
+
+  @override
+  String downloadBytesOfTotal(String received, String total) {
+    return '$received 共 $total';
+  }
+
+  @override
+  String downloadSpeed(String speed) {
+    return '$speed/s';
+  }
+
+  @override
+  String downloadSizeTotal(String size) {
+    return '共$size';
+  }
+
+  @override
+  String downloadEstimateUnknownCount(int count) {
+    return '$count 個未知';
+  }
+
+  @override
   String downloadingItem(String name, String quality) {
     return '正在下載 $name（$quality）...';
   }
@@ -20911,7 +21603,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String deleteLocalFilesMessage(String typeLabel) {
-    return '要刪除$typeLabel的本機檔案嗎？\n\n這將釋出儲存空間。您之後可以重新下載。';
+    return '要刪除 $typeLabel 的本機檔案嗎？\n這將釋出儲存空間，您之後可以重新下載。';
   }
 
   @override
@@ -20927,6 +21619,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get director => '導演';
 
   @override
+  String get starring => '演出';
+
+  @override
   String get directors => '導演';
 
   @override
@@ -20934,6 +21629,30 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get writers => '編劇';
+
+  @override
+  String get episodeDirector => '本集導演';
+
+  @override
+  String episodeDirectorWithRole(String role) {
+    return '$role (本集導演)';
+  }
+
+  @override
+  String get episodeWriter => '本集編劇';
+
+  @override
+  String episodeWriterWithRole(String role) {
+    return '$role (本集編劇)';
+  }
+
+  @override
+  String get guestStar => '客串演出';
+
+  @override
+  String guestStarWithRole(String role) {
+    return '$role (客串演出)';
+  }
 
   @override
   String get studio => '製片商';
@@ -21010,13 +21729,25 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get shuffle => '隨機播放';
 
   @override
+  String get shuffleAll => '全部隨機播放';
+
+  @override
   String get shuffleAllMusic => '隨機播放所有音樂';
 
   @override
-  String get carSignInPrompt => '請在您的手機上登入 Moonfin';
+  String get carSignInPrompt => '請在您的手機上登入 Media M8';
 
   @override
   String get carServerUnreachable => '無法連線到您的伺服器';
+
+  @override
+  String get carListenNow => '馬上聽';
+
+  @override
+  String get carRecentlyPlayed => '最近播放';
+
+  @override
+  String get carInstantMix => '即時混音';
 
   @override
   String downloadsCount(int count) {
@@ -21025,6 +21756,20 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get perfectMatch => '完美搭配';
+
+  @override
+  String get aiTranslated => 'AI 翻譯';
+
+  @override
+  String get machineTranslated => '機器翻譯';
+
+  @override
+  String get hearingImpaired => '聽障字幕';
+
+  @override
+  String framerateFps(String rate) {
+    return '$rate 影格';
+  }
 
   @override
   String get mono => '單聲道';
@@ -21118,6 +21863,15 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
+  String get playerQueue => '播放佇列';
+
+  @override
+  String get playerPreviousQueueItem => '上一個佇列項目';
+
+  @override
+  String get playerNextQueueItem => '下一個佇列項目';
+
+  @override
   String get queueIsEmpty => '隊列為空';
 
   @override
@@ -21158,7 +21912,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String bitrateValueMbps(int mbps) {
-    return '$mbps Mbps';
+    return '${mbps}Mbps';
+  }
+
+  @override
+  String bitrateValueKbps(int kbps) {
+    return '${kbps}kbps';
   }
 
   @override
@@ -21184,13 +21943,202 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get unknown => '未知';
 
   @override
-  String get playbackInformation => '播放訊息';
+  String get unknownSize => '大小未知';
+
+  @override
+  String get unknownCodec => '未知編碼';
+
+  @override
+  String get playbackInformation => '播放資訊';
+
+  @override
+  String get showMpvStats => '顯示 mpv 統計資料 (Shift+I)';
+
+  @override
+  String get hideMpvStats => '隱藏 mpv 統計資料 (Shift+I)';
+
+  @override
+  String get showPlaybackStats => '顯示播放統計資料';
+
+  @override
+  String get hidePlaybackStats => '隱藏播放統計資料';
+
+  @override
+  String get playbackStatsNetworkActivity => '網路活動';
+
+  @override
+  String get playbackStatsBufferHealth => '緩衝狀態';
+
+  @override
+  String get playbackStatsBufferMemory => '緩衝記憶體';
+
+  @override
+  String get playbackStatsRebuffers => '重新緩衝次數';
+
+  @override
+  String get keyboardShortcutsTitle => '鍵盤快捷鍵';
+
+  @override
+  String get keyboardShortcutsSubtitle => '應用程式、影片播放器與閱讀器的按鍵';
+
+  @override
+  String get keyboardShortcutsPlayerHint => '播放時按？或 F1 可原地檢視清單';
+
+  @override
+  String get keyboardShortcutsSectionApp => '任何位置';
+
+  @override
+  String get keyboardShortcutsSectionAppScope => '適用於任何畫面';
+
+  @override
+  String get keyboardShortcutsSectionPlayer => '影片播放器';
+
+  @override
+  String get keyboardShortcutsSectionPlayerScope => '開啟影片時，播放或暫停';
+
+  @override
+  String get keyboardShortcutsSectionReader => '圖書與漫畫閱讀器';
+
+  @override
+  String get keyboardShortcutsSectionReaderScope => '閱讀圖書或漫畫時';
+
+  @override
+  String get keyNameArrowKeys => '方向鍵';
+
+  @override
+  String get keyNameSpace => '空白鍵';
+
+  @override
+  String get keyNameEnter => 'Enter';
+
+  @override
+  String get keyNameEsc => 'Esc';
+
+  @override
+  String get keyNameBackspace => 'Backspace';
 
   @override
   String get keyNameDelete => '刪除';
 
   @override
+  String get keyNamePageUp => 'Page Up';
+
+  @override
+  String get keyNamePageDown => 'Page Down';
+
+  @override
   String get keyNameHome => '首頁';
+
+  @override
+  String get keyNameEnd => 'End';
+
+  @override
+  String get keyNameShift => 'Shift';
+
+  @override
+  String get keyNameCtrl => 'Ctrl';
+
+  @override
+  String get keyNameAlt => 'Alt';
+
+  @override
+  String get keyNameScrollWheel => '滾輪';
+
+  @override
+  String get shortcutMoveFocus => '在項目之間移動';
+
+  @override
+  String get shortcutActivate => '開啟所選項目';
+
+  @override
+  String get shortcutGoBack => '返回';
+
+  @override
+  String get shortcutToggleFullscreen => '切換全螢幕';
+
+  @override
+  String get shortcutQuit => '結束 Media M8';
+
+  @override
+  String get shortcutPlayPause => '播放或暫停';
+
+  @override
+  String get shortcutShowControlsOrPlayPause => '顯示控制列，若已顯示則播放或暫停';
+
+  @override
+  String get shortcutSeekBack => '倒轉 (長按大幅跳轉)';
+
+  @override
+  String get shortcutSeekForward => '快轉（長按大幅跳轉）';
+
+  @override
+  String get shortcutVolumeUp => '調高音量';
+
+  @override
+  String get shortcutVolumeDown => '調低音量';
+
+  @override
+  String get shortcutMute => '靜音或取消靜音';
+
+  @override
+  String get shortcutToggleSubtitles => '顯示或隱藏字幕';
+
+  @override
+  String get shortcutSlower => '放慢速度';
+
+  @override
+  String get shortcutFaster => '加快速度';
+
+  @override
+  String get shortcutPlaybackInfo => '顯示播放資訊';
+
+  @override
+  String get shortcutMpvStats => '顯示／隱藏 mpv 統計資料';
+
+  @override
+  String get shortcutRecropBlackBars => '重新裁切黑邊';
+
+  @override
+  String get shortcutLeaveFullscreenOrStop => '離開全螢幕，若非全螢幕則停止播放';
+
+  @override
+  String get shortcutHideControls => '隱藏控制列';
+
+  @override
+  String get shortcutStopPlayback => '停止播放';
+
+  @override
+  String get shortcutNextItem => '下一個項目';
+
+  @override
+  String get shortcutPreviousItem => '上一個項目';
+
+  @override
+  String get shortcutSkipSegment => '出現提示時略過片頭或片尾';
+
+  @override
+  String get shortcutShowShortcuts => '顯示此清單';
+
+  @override
+  String get shortcutNextPage => '下一頁';
+
+  @override
+  String get shortcutPreviousPage => '上一頁';
+
+  @override
+  String get shortcutScrollPage => '捲動頁面 (電子書)';
+
+  @override
+  String get shortcutFirstPage => '第一頁或章節起點';
+
+  @override
+  String get shortcutLastPage => '最後一頁或章節結尾';
+
+  @override
+  String get shortcutZoom => '放大或縮小 (漫畫)';
+
+  @override
+  String get shortcutResetZoom => '重設縮放 (漫畫)';
 
   @override
   String get playback => '回放';
@@ -21229,6 +22177,22 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get hdr => '高動態範圍';
 
   @override
+  String get videoRenderer => '影片渲染器';
+
+  @override
+  String get videoRendererDescription =>
+      '原生視窗可呈現最流暢的動態表現，並將 HDR 原封不動傳送至顯示器，若畫面異常，請改用其他選項。';
+
+  @override
+  String get videoRendererNativeWindow => '原生視窗 (建議)';
+
+  @override
+  String get videoRendererNativeHdrOnly => '僅 HDR 使用原生視窗';
+
+  @override
+  String get videoRendererInApp => '應用程式內建 (傳統)';
+
+  @override
   String get track => '音軌';
 
   @override
@@ -21255,6 +22219,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get epubUnavailableOnPlatform => '應用程式內 EPUB 渲染在此平台上尚不可用。';
+
+  @override
+  String get bookReadingUnavailableTitle => '無法在 Apple TV 上閱讀圖書';
+
+  @override
+  String get bookReadingUnavailableMessage =>
+      '請在手機、平板或電腦上的 Media M8 開啟閱讀，有聲書仍可在此播放。';
 
   @override
   String formatCannotRenderInApp(String extension) {
@@ -21430,10 +22401,16 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   }
 
   @override
-  String get noChannelsFound => '沒有找到頻道';
+  String get noChannelsFound => '找不到頻道';
 
   @override
-  String get liveBadge => '居住';
+  String get noProgramData => '無節目資料';
+
+  @override
+  String get liveBadge => '直播';
+
+  @override
+  String get liveTvJumpToLive => '跳轉至直播';
 
   @override
   String guideNextProgram(String time, String title) {
@@ -21477,7 +22454,55 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get record => '錄影';
 
   @override
+  String nextSeriesRecording(String dateTime) {
+    return '下次連續劇錄影： $dateTime';
+  }
+
+  @override
+  String get noUpcomingSeriesRecording => '已排定連續劇錄影，但節目表尚無即將播出的集數';
+
+  @override
+  String get seriesRecordingSkipsShowing => '連續劇錄影將略過此場次';
+
+  @override
+  String get seriesRecordingEpisodesQuestion => '要錄製哪些集數？';
+
+  @override
   String get seriesRecordingAllEpisodes => '所有集數';
+
+  @override
+  String get seriesRecordingAllEpisodesDescription => '所有場次 (含重播)';
+
+  @override
+  String get seriesRecordingNotRecordedEpisodes => '尚未錄製的集數';
+
+  @override
+  String get seriesRecordingNotRecordedEpisodesDescription =>
+      '跳過在媒體庫中已有的集數，每集僅錄製一次';
+
+  @override
+  String get seriesRecordingNewEpisodesOnly => '僅限新集數';
+
+  @override
+  String get seriesRecordingNewEpisodesOnlyDescription => '僅錄製首播，不含重播';
+
+  @override
+  String get seriesRecordingSettings => '連續劇設定';
+
+  @override
+  String get seriesRecordingUpdated => '已更新連續劇錄影';
+
+  @override
+  String get failedToUpdateSeriesRecording => '無法更新連續劇錄影';
+
+  @override
+  String get recordCurrentEpisode => '錄製此集';
+
+  @override
+  String get recordCurrentProgram => '錄製此節目';
+
+  @override
+  String get cancelCurrentRecording => '取消此錄影';
 
   @override
   String get cancelRecordingAction => '取消錄影';
@@ -21492,7 +22517,28 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get unableToCreateRecording => '無法建立錄影';
 
   @override
+  String get recordSeries => '錄製連續劇';
+
+  @override
+  String get seriesSetToRecord => '已設為錄製連續劇';
+
+  @override
+  String get seriesRecordingCancelled => '已取消連續劇錄影';
+
+  @override
+  String get unableToCreateSeriesRecording => '無法建立連續劇錄影';
+
+  @override
   String get watch => '觀看';
+
+  @override
+  String get watchChannelLive => '觀看頻道直播';
+
+  @override
+  String get liveTvWatchFromStart => '從頭觀看';
+
+  @override
+  String get liveTvRecordingFromStartPrompt => '此節目正在錄製，可從頭開始觀看。';
 
   @override
   String get close => '關閉';
@@ -21501,6 +22547,31 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String failedToPlayChannel(String name) {
     return '無法播放 $name';
   }
+
+  @override
+  String get playbackStreamLost => '播放已中斷，且無法恢復。';
+
+  @override
+  String get playbackVideoUnsupported => '此裝置不支援此影片格式，請改用外部播放器。';
+
+  @override
+  String liveReconnecting(int attempt, int total) {
+    return '正在重新連線… (第 $attempt ／ $total)次)';
+  }
+
+  @override
+  String playerMatchingDisplayRate(String fps) {
+    return '正在同步顯示器為 $fps fps…';
+  }
+
+  @override
+  String get playerLoadingStream => '正在載入串流…';
+
+  @override
+  String get playerStoppingPrevious => '正在停止先前的播放…';
+
+  @override
+  String get playerRestoringPosition => '正在還原播放位置…';
 
   @override
   String get failedToLoadRecordings => '載入錄音失敗';
@@ -21571,6 +22642,11 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   @override
   String searchFailedError(String error) {
     return '搜尋失敗：$error';
+  }
+
+  @override
+  String searchStillSearching(String sources) {
+    return '正在搜尋 $sources';
   }
 
   @override
@@ -21659,12 +22735,22 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String seasonEpisodeLabel(int season, int episode) {
-    return '第$season季 第$episode集';
+    return '第 $season 季：第 $episode 集';
+  }
+
+  @override
+  String seasonEpisodeRangeLabel(int season, int first, int last) {
+    return '第$season季：第$first - $last集';
   }
 
   @override
   String episodeNumber(int number) {
     return '第 $number 集';
+  }
+
+  @override
+  String episodeRangeLabel(int first, int last) {
+    return '第 $first - $last 集';
   }
 
   @override
@@ -21718,10 +22804,84 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get downloadedItems => '下載的項目';
 
   @override
+  String get activeDownloads => '正在下載的項目';
+
+  @override
+  String savedMediaCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 個項目',
+      one: '1 個項目',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String savedMediaOfLimit(String used, String limit) {
+    return '已使用$used ／ $limit';
+  }
+
+  @override
+  String get savedMediaSelectItems => '選取項目';
+
+  @override
+  String get savedMediaNoDownloads => '尚無已儲存項目';
+
+  @override
+  String get savedMediaNoDownloadsDetail => '開始下載的項目會顯示於此，無網路時亦可播放。';
+
+  @override
+  String get savedMediaNoActiveDownloads => '目前沒有正在下載的項目';
+
+  @override
+  String get savedMediaNoResults => '沒有符合搜尋條件的下載項目';
+
+  @override
+  String get savedMediaPlayFromStart => '從頭播放';
+
+  @override
+  String get savedMediaGoToDetails => '前往詳細資料';
+
+  @override
+  String get savedMediaDeleteDownload => '刪除下載';
+
+  @override
+  String savedMediaDeleteSeason(String season) {
+    return '刪除 $season';
+  }
+
+  @override
+  String savedMediaDeleteEpisodes(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '刪除 $count 集',
+      one: '刪除 1 集',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get savedMediaOpenShow => '開啟節目';
+
+  @override
+  String get savedMediaPlayNextUnwatched => '播放下一部未觀看項目';
+
+  @override
   String get savedMediaRead => '讀';
 
   @override
+  String get savedMediaCancelDownload => '取消下載';
+
+  @override
+  String get sortBySize => '大小';
+
+  @override
   String get sortByName => '姓名';
+
+  @override
+  String get sortByDateAdded => '加入日期';
 
   @override
   String get storageLimit => '儲存限制';
@@ -21762,6 +22922,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get settings => '設定';
+
+  @override
+  String get settingsSearchHint => '搜尋設定';
 
   @override
   String get authentication => '驗證';
@@ -21841,10 +23004,22 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get focusBorderColor => '焦點邊框顏色';
 
   @override
+  String get focusColorThemeDefault => '預設主題';
+
+  @override
   String get watchedIndicators => '觀看狀態標記';
 
   @override
+  String get showPosterLabels => '海報標籤';
+
+  @override
+  String get showPosterLabelsSubtitle => '在海報上顯示標籤，例如 4K 或 HDR.';
+
+  @override
   String get always => '總是';
+
+  @override
+  String get mixedRowsOnly => '僅限混合列';
 
   @override
   String get hideUnwatched => '隱藏未觀看數量';
@@ -21892,6 +23067,39 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get seasonalEffectsDescription => '視覺效果和季節性裝飾';
 
   @override
+  String get loadingAnimation => '載入動畫';
+
+  @override
+  String get loadingAnimationDescription => '自訂 Media M8 全域使用的載入動畫';
+
+  @override
+  String get loadingAnimationConfiguration => '載入動畫設定';
+
+  @override
+  String get loadingAnimationImage => '圖像';
+
+  @override
+  String get loadingAnimationImageMoonfinLogo => 'Media M8 標誌';
+
+  @override
+  String get loadingAnimationImageSpinner => '轉圈動畫';
+
+  @override
+  String get loadingAnimationImageRunner => '跑者動畫';
+
+  @override
+  String get loadingAnimationImageMoonPhases => '月相變化';
+
+  @override
+  String get loadingAnimationImageMoonfinPhases => 'Media M8 月相';
+
+  @override
+  String get loadingAnimationImageNeonfinPhases => 'Neonfin 月相';
+
+  @override
+  String get loadingAnimationSize => '動畫尺寸';
+
+  @override
   String get loadingAnimationSizeThumbnail => '縮圖';
 
   @override
@@ -21904,7 +23112,58 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get loadingAnimationSizeLarge => '大';
 
   @override
+  String get loadingAnimationPosition => '動畫位置';
+
+  @override
+  String get loadingAnimationPositionTopLeft => '左上角';
+
+  @override
+  String get loadingAnimationPositionTopCenter => '上方置中';
+
+  @override
+  String get loadingAnimationPositionTopRight => '右上角';
+
+  @override
+  String get loadingAnimationPositionMiddleLeft => '左側置中';
+
+  @override
+  String get loadingAnimationPositionMiddle => '中央';
+
+  @override
+  String get loadingAnimationPositionMiddleRight => '右側置中';
+
+  @override
+  String get loadingAnimationPositionBottomLeft => '左下角';
+
+  @override
+  String get loadingAnimationPositionBottomCenter => '下方置中';
+
+  @override
+  String get loadingAnimationPositionBottomRight => '右下角';
+
+  @override
   String get loadingAnimationPositionBouncing => '彈跳';
+
+  @override
+  String get loadingAnimationSpeed => '動畫速度';
+
+  @override
+  String get loadingAnimationSpeedSlow => '慢速';
+
+  @override
+  String get loadingAnimationSpeedModerate => '適中';
+
+  @override
+  String get loadingAnimationSpeedFast => '快速';
+
+  @override
+  String get loadingAnimationSpeedUltra => '極速';
+
+  @override
+  String get showLoadingAnimationText => '顯示文字';
+
+  @override
+  String get loadingAnimationPreview => '預覽';
 
   @override
   String get snow => '雪';
@@ -21919,7 +23178,47 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get fallingLeaves => '落葉';
 
   @override
+  String get seasonalChristmas => '聖誕節';
+
+  @override
+  String get seasonalPetals => '春花花瓣';
+
+  @override
+  String get seasonalFireflies => '螢火蟲';
+
+  @override
+  String get seasonalHalloween => '萬聖節';
+
+  @override
+  String get seasonalDensity => '密度';
+
+  @override
+  String get seasonalDensityLight => '稀疏';
+
+  @override
   String get seasonalDensityNormal => '普通的';
+
+  @override
+  String get seasonalDensityHeavy => '密集';
+
+  @override
+  String get seasonalFollower => '焦點跟隨';
+
+  @override
+  String get seasonalFollowerDescription => '節慶裝飾物件（如萬聖節占卜板指標）會隨你在首頁選取的項目移動';
+
+  @override
+  String get seasonalFollowerPointerDescription =>
+      '節慶裝飾物件（如萬聖節占卜板指標）會取代首頁的滑鼠游標';
+
+  @override
+  String get seasonalRow => '節慶列';
+
+  @override
+  String get seasonalRowDescription => '在媒體庫中顯示節慶電影列，並於可用時附上 Seerr 建議.';
+
+  @override
+  String get seasonalRowSubtitle => '節慶';
 
   @override
   String get seasonalRowCountry => '國家／地區';
@@ -21928,7 +23227,52 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get seasonalRowCountryAuto => '自動';
 
   @override
+  String get countryUnitedStates => '美國';
+
+  @override
+  String get countryCanada => '加拿大';
+
+  @override
   String get seasonalRowCountryOther => '其他';
+
+  @override
+  String get seasonalRowHolidays => '節慶';
+
+  @override
+  String get seasonalRowHolidaysHint => '取消勾選節慶即可隱藏對應的列.';
+
+  @override
+  String get seasonalRowAllYear => '全年顯示';
+
+  @override
+  String get seasonalRowAllYearDescription => '在非節慶期間也顯示節慶列，每日輪替顯示已勾選的節慶.';
+
+  @override
+  String get holidayNewYear => '元旦';
+
+  @override
+  String get holidayValentines => '情人節';
+
+  @override
+  String get holidayEaster => '復活節';
+
+  @override
+  String get holidayPride => '驕傲節';
+
+  @override
+  String get holidayHalloween => '萬聖節';
+
+  @override
+  String get holidayThanksgiving => '感恩節';
+
+  @override
+  String get holidayChristmas => '聖誕電影';
+
+  @override
+  String get holidayLunarNewYear => '農曆新年';
+
+  @override
+  String get holidayDiwali => '排燈節';
 
   @override
   String get themeMusic => '主題音樂';
@@ -21958,6 +23302,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get detailsBackgroundBlur => '細節背景模糊';
+
+  @override
+  String get detailsBackgroundOpacity => '背景不透明度';
 
   @override
   String pixelValue(int value) {
@@ -22001,6 +23348,37 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get autoCrop => '自動裁切';
 
   @override
+  String get cropBlackBars => '裁切黑邊';
+
+  @override
+  String get settingsCropBlackBarsDescription =>
+      '開始播放後偵測內嵌黑邊並裁切後填滿畫面，可透過播放器縮放按鈕重新裁切.';
+
+  @override
+  String get cropBlackBarsRecropInterval => '重新裁切間隔';
+
+  @override
+  String get cropBlackBarsOnce => '僅於開始時一次';
+
+  @override
+  String get cropBlackBarsEverySecond => '每秒';
+
+  @override
+  String get settingsCropBlackBarsIntervalDescription => '播放期間跟隨長寬比變化.';
+
+  @override
+  String get playerRecroppingBlackBars => '正在重新裁切黑邊';
+
+  @override
+  String get playerBlackBarsCropped => '已裁切黑邊';
+
+  @override
+  String get playerNoBlackBarsFound => '未找到黑邊';
+
+  @override
+  String get playerBlackBarsNotDetected => '無法偵測黑邊，請在較亮的畫面重試';
+
+  @override
   String get stretch => '拉緊';
 
   @override
@@ -22008,6 +23386,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get disabled => '已停用';
+
+  @override
+  String get manual => '手動';
+
+  @override
+  String get autoDetect => '自動偵測';
 
   @override
   String get scaleOnTv => '在電視上縮放';
@@ -22022,10 +23406,47 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get showPreviewThumbnailsWhenSeeking => '搜尋時顯示預覽縮圖';
 
   @override
+  String get trickplayDisplayStyleSingle => '單一縮圖';
+
+  @override
+  String get trickplayDisplayStyleStrip => '連續膠卷';
+
+  @override
+  String get trickplayModeFull => '全螢幕';
+
+  @override
+  String get trickplaySettingsPreviewHint => '拖曳滑桿可預覽快轉畫面';
+
+  @override
+  String get trickplayPreviewScale => '預覽尺寸';
+
+  @override
+  String get trickplayVerticalOffset => '與進度列距離';
+
+  @override
+  String get trickplayFollowScrubPosition => '跟隨快轉位置';
+
+  @override
+  String get trickplayFollowScrubPositionSubtitle => '快轉時預覽會沿著進度列滑動，而不會固定置中';
+
+  @override
+  String get trickplayPauseWhileScrubbing => '快轉時暫停';
+
+  @override
+  String get trickplayPauseWhileScrubbingSubtitle =>
+      '定位時會暫停播放，按下播放後恢復，關閉此選項則會持續播放並直接跳轉至新位置';
+
+  @override
   String get showDescriptionOnPause => '顯示暫停說明';
 
   @override
   String get dimVideoShowOverview => '暫停時調暗影片並顯示概述文本';
+
+  @override
+  String get showChapterMarkers => '章節標記';
+
+  @override
+  String get showChapterMarkersDescription => '在進度列上標示各章節的起始位置';
 
   @override
   String get osdLockButton => 'OSD 鎖定按鈕';
@@ -22034,10 +23455,130 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get osdLockButtonDescription => '顯示一個鎖定按鈕，該按鈕會阻止觸控輸入，直到長按為止';
 
   @override
+  String get playerSwipeGestures => '音量與亮度滑動';
+
+  @override
+  String get playerSwipeGesturesDescription => '在播放器左側上下滑動可調整亮度，右側上下滑動可調整音量';
+
+  @override
+  String get playerSwipeSeek => '滑動定位';
+
+  @override
+  String get playerSwipeSeekDescription => '在控制列隱藏時於播放器左右滑動，即可倒退或快轉';
+
+  @override
+  String get invertGestureIndicators => '反轉手勢指示器';
+
+  @override
+  String get invertGestureIndicatorsDescription => '將亮度與音量的視覺指示器設在滑動手勢的同側或對側';
+
+  @override
+  String get gestureIndicatorSame => '同側';
+
+  @override
+  String get gestureIndicatorInverted => '對側';
+
+  @override
+  String get osdButtons => '播放器按鈕';
+
+  @override
+  String get osdButtonsDescription => '選擇播放器顯示的按鈕';
+
+  @override
+  String get osdButtonsSectionDescription =>
+      '播放控制項一律顯示，其餘項目可自行決定，且各類裝置會各自保留清單。';
+
+  @override
+  String get detailButtons => '操作按鈕';
+
+  @override
+  String get detailButtonsDescription => '選擇詳細頁面顯示的按鈕';
+
+  @override
+  String get detailButtonsSectionDescription =>
+      '「播放」一律排在首位，鎖定按鈕也一律顯示；其餘項目可自行決定，且各類裝置會各自保留清單。';
+
+  @override
+  String get actionButtonsOnScreen => '畫面顯示的操作按鈕數';
+
+  @override
+  String get actionButtonsOnScreenDescription => '自訂收合至「更多操作」選單前顯示的操作按鈕數量。';
+
+  @override
+  String get actionButtonsOnScreenCappedDescription =>
+      'Stage 最多顯示 5 個按鈕、Quick Look 為 6 個，Frost 則依畫面顯示 5 或 6 個；其餘皆收在「更多」中。';
+
+  @override
+  String get actionButtonsOnScreenAuto => '自動（主題預設）';
+
+  @override
+  String get actionButtonsOnScreenPlayOnly => '1（僅顯示播放）';
+
+  @override
+  String get actionButtonsOnScreenAll => '全部（水平捲動）';
+
+  @override
+  String get detailMetadata => '媒體資訊列';
+
+  @override
+  String get detailMetadataDescription => '選擇並調整詳細頁面顯示的媒體資訊項目';
+
+  @override
+  String get detailMetadataSectionDescription =>
+      '開啟或關閉媒體資訊項目並調整顯示順序；各類裝置會各自保留清單。';
+
+  @override
+  String get detailMetadataYear => '發行年份';
+
+  @override
+  String get detailMetadataParentalRating => '家長分級';
+
+  @override
+  String get detailMetadataRuntimeAndSeasons => '片長與季數';
+
+  @override
   String get detailMetadataStatus => '劇集狀態';
 
   @override
+  String get detailMetadataStatusSubtitle => '顯示劇集為連載中、已完結或即將回歸';
+
+  @override
   String get detailMetadataGenres => '類型';
+
+  @override
+  String get detailMetadataSeerrAvailability => 'Seerr 可用狀態';
+
+  @override
+  String get detailMetadataSeerrAvailabilitySubtitle => '顯示 Seerr 的請求與媒體可用狀態';
+
+  @override
+  String get detailMetadataUpcomingEpisodeDate => '待播集數';
+
+  @override
+  String get detailMetadataUpcomingEpisodeDateSubtitle =>
+      '透過 Sonarr 與 TMDB 顯示即將推出的日期';
+
+  @override
+  String get detailSections => '區塊';
+
+  @override
+  String get detailSectionsDescription => '選擇要顯示的詳細頁面區塊';
+
+  @override
+  String get detailSectionsScreenDescription =>
+      '僅列出目前詳細頁面樣式支援的區塊；隱藏任一區塊後，其他包含該區塊的樣式也會一併隱藏。';
+
+  @override
+  String get detailSectionGroupHeader => '頁首';
+
+  @override
+  String get detailSectionGroupSections => '區塊';
+
+  @override
+  String get detailSectionGroupPerson => '人物頁面';
+
+  @override
+  String get detailSectionGroupCollection => '合輯頁面';
 
   @override
   String get detailSectionGroupOther => '其他';
@@ -22046,10 +23587,16 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get detailSectionLogo => '標識';
 
   @override
+  String get detailSectionLogoSubtitle => '關閉時顯示文字標題';
+
+  @override
   String get detailSectionTagline => '標語';
 
   @override
   String get detailSectionPoster => '海報';
+
+  @override
+  String get detailSectionVersionBadge => '版本標籤';
 
   @override
   String get detailSectionUpNext => '接下來播放';
@@ -22059,6 +23606,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get detailSectionCast => '投放';
+
+  @override
+  String get detailSectionCastSubtitle => '亦顯示於合輯頁面';
+
+  @override
+  String get detailSectionCrew => '導演與編劇';
 
   @override
   String get detailSectionStudios => '製片商';
@@ -22076,22 +23629,179 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get detailSectionMoreLikeThis => '更多類似的';
 
   @override
-  String get detailSectionSeerrRecommendations => '建議';
+  String get detailSectionMoreLikeThisSubtitle => '也包含相似的專輯與藝人';
+
+  @override
+  String get detailSectionMoreEpisodes => '更多集數';
+
+  @override
+  String get detailSectionMoreEpisodesSubtitle => '顯示於單集頁面';
+
+  @override
+  String get detailSectionMediaInfo => '媒體資訊';
+
+  @override
+  String get detailSectionMediaInfoSubtitle => '檔案、串流與直接播放檢查';
+
+  @override
+  String get detailSectionSeerrGenresTags => '類型與標籤';
+
+  @override
+  String get detailSectionSeerrStats => '統計';
+
+  @override
+  String get detailSectionSeerrStreaming => '串流服務';
+
+  @override
+  String get seerrStreamingOn => '串流於';
+
+  @override
+  String get detailSectionSeerrRecommendations => '推薦';
+
+  @override
+  String get detailSectionSeerrSimilar => '相似作品';
+
+  @override
+  String get detailSectionSeerrCollection => '合輯橫幅';
 
   @override
   String get detailSectionSeerrPersonAppearances => '參演作品';
 
   @override
-  String get detailSectionBiography => '傳';
+  String get detailSectionSeerrPersonCrew => '製作人員名單';
+
+  @override
+  String get detailSectionPersonPagesSubtitle => '顯示於人物頁面';
+
+  @override
+  String get detailSectionBiography => '個人簡介';
+
+  @override
+  String get detailSectionBirthplace => '出生地';
+
+  @override
+  String get detailSectionPersonLinks => '連結';
+
+  @override
+  String get detailSectionPersonLinksSubtitle => 'IMDb、TMDB 與社群媒體';
+
+  @override
+  String get detailSectionMinimalistFallbackSubtitle =>
+      '於 Minimalist 改由 Spotlight 顯示的頁面';
+
+  @override
+  String get detailSectionGuestAppearances => '客串演出';
+
+  @override
+  String get detailSectionMusicVideos => '音樂影片';
+
+  @override
+  String get detailSectionPlaylistOrder => '播放清單順序';
+
+  @override
+  String get detailSectionBookGenres => '書籍類型';
+
+  @override
+  String get detailSectionPhotoExif => '相片詳情';
+
+  @override
+  String upcomingEpisodeNext(String date, int season, int episode) {
+    return '下一集： $date (第 $season 季：第 $episode 集)';
+  }
 
   @override
   String get upcomingEpisodeToday => '今天';
+
+  @override
+  String get upcomingEpisodeTomorrow => '明天';
+
+  @override
+  String get radarrCalendarRow => '即將上映電影（Radarr）';
+
+  @override
+  String get sonarrCalendarRow => '即將播出影集（Sonarr）';
+
+  @override
+  String get mergedCalendarRow => '即將推出';
+
+  @override
+  String get arrCalendarsRowSubtitle => 'Radarr 與 Sonarr 行事曆';
+
+  @override
+  String get radarrCalendarRowSubtitle => 'Radarr 行事曆';
+
+  @override
+  String get sonarrCalendarRowSubtitle => 'Sonarr 行事曆';
+
+  @override
+  String calendarReleaseIn(int days, String date) {
+    String _temp0 = intl.Intl.pluralLogic(
+      days,
+      locale: localeName,
+      other: '$days 天後',
+      one: '明天',
+      zero: '今天',
+    );
+    return '$_temp0 ($date)';
+  }
+
+  @override
+  String get calendarReleaseCinema => '院線';
+
+  @override
+  String get calendarReleaseDigital => '數位發行';
+
+  @override
+  String get calendarReleasePhysical => '實體發行';
+
+  @override
+  String get upcomingCalendars => '即將推出行事曆';
+
+  @override
+  String get upcomingCalendarsDescription => '選擇 Radarr 與 Sonarr 列表要顯示的內容。';
+
+  @override
+  String get radarrCalendarShowCinema => '顯示即將上映的院線電影';
+
+  @override
+  String get radarrCalendarShowDigital => '顯示即將上架的數位版本';
+
+  @override
+  String get radarrCalendarShowPhysical => '顯示即將發行的實體版本';
+
+  @override
+  String get calendarShowReleaseDate => '於首頁顯示發行日期';
+
+  @override
+  String get radarrCalendarHideDownloaded => '隱藏伺服器已有的電影';
+
+  @override
+  String get sonarrCalendarShowEpisodeInfo => '顯示集數資訊';
+
+  @override
+  String get sonarrCalendarHideDownloaded => '隱藏伺服器已有的集數';
+
+  @override
+  String get mergeRadarrSonarrCalendars => '合併 Sonarr 與 Radarr 行事曆';
 
   @override
   String get moveUp => '向上移動';
 
   @override
   String get moveDown => '下移';
+
+  @override
+  String get buttonOrderHint =>
+      '使用箭頭調整順序。使用遙控器時，左右鍵可移動反白的按鈕，關閉某個按鈕後，它會移至其餘按鈕下方。';
+
+  @override
+  String get buttonShownInSyncPlayGroup => '僅於同步放映期間顯示';
+
+  @override
+  String get orientationLock => '螢幕方向鎖定';
+
+  @override
+  String get fullscreen => '全螢幕';
 
   @override
   String get audioBehavior => '音訊行為';
@@ -22107,6 +23817,10 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get preferDefaultAudioTrack => '優先使用預設音軌';
+
+  @override
+  String get preferFileDefaultAudioTrackDescription =>
+      '套用語言設定前，優先選取檔案標記為預設的音軌。';
 
   @override
   String get preferAudioDescription => '優先使用口述影像音軌';
@@ -22191,6 +23905,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
       '選擇當來源串流無法直接播放或直通時，多聲道音訊要轉碼成的目標格式。';
 
   @override
+  String get transcodeAudioCodecs => '轉碼音訊編碼';
+
+  @override
+  String get transcodeAudioCodecsDescription => '伺服器會將這些格式的音訊轉碼，而不直接原封不動傳送。';
+
+  @override
   String get settingsAudioFallbackCodecAuto => '自動偵測\n（建議）';
 
   @override
@@ -22266,6 +23986,91 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get settingsAudioPassthroughMode => '直通';
+
+  @override
+  String get settingsAudioPassthroughModeDescription => '壓縮環繞音效傳送至電視或擴大機的方式。';
+
+  @override
+  String get settingsAudioDelayDecoded => '音訊延遲（解碼）';
+
+  @override
+  String get settingsAudioDelayDecodedDescription =>
+      '此裝置解碼音訊時會套用至所有影片，負值會使聲音提前播放。';
+
+  @override
+  String get settingsAudioDelayPassthrough => '音訊延遲（直通）';
+
+  @override
+  String get settingsAudioDelayPassthroughDescription =>
+      '音訊直通至電視或擴大機時會套用至所有影片，負值會使聲音提前播放。';
+
+  @override
+  String get settingsAudioPassthroughModeDisabled => '停用（一律在此裝置解碼）';
+
+  @override
+  String get settingsAudioPassthroughModeAuto => '自動（符合偵測到的裝置支援）';
+
+  @override
+  String get settingsAudioPassthroughModeManual => '手動（於下方選擇格式）';
+
+  @override
+  String get settingsAudioPassthroughSystemNote =>
+      '你的 Apple 裝置會自行決定哪些音訊未經處理傳送至擴大機，DTS 與 TrueHD 一律會先在此裝置解碼。';
+
+  @override
+  String get settingsAudioPassthroughOutput => '直通輸出';
+
+  @override
+  String get settingsAudioPassthroughOutputDescription =>
+      '負責為 HDMI 連線封裝位元串流的元件，若此裝置啟用直通後無聲或出現異常，可改用 App 封裝器。';
+
+  @override
+  String get settingsAudioPassthroughOutputPlatform =>
+      '自動，系統封裝器（AudioTrack RAW）';
+
+  @override
+  String get settingsAudioPassthroughOutputIec => 'App 封裝器（AudioTrack IEC）';
+
+  @override
+  String get settingsAudioPassthroughOutputIecLabel => 'App（IEC）';
+
+  @override
+  String get settingsAudioPassthroughOutputIecTrueHd => '僅限 TrueHD 的 App 封裝器';
+
+  @override
+  String get settingsAudioPassthroughOutputIecTrueHdLabel => 'App（僅限 TrueHD）';
+
+  @override
+  String get settingsAudioPassthroughOutputPlatformHint =>
+      '適用於多數電視與擴大機，建議以此為起點。';
+
+  @override
+  String get settingsAudioPassthroughOutputIecHint => '若「自動」直通時無聲或出現異常，可改試此選項。';
+
+  @override
+  String get settingsAudioPassthroughOutputIecTrueHdHint =>
+      '若「自動」模式下 TrueHD 播放時缺少 Atmos，但改用 App 封裝器又會導致其他格式無法啟動，可嘗試此選項。';
+
+  @override
+  String get settingsAudioPassthroughFallback => '無聲直通時改為解碼';
+
+  @override
+  String get settingsAudioPassthroughFallbackDescription =>
+      '若輸出端無法播放直通音軌而保持靜音，則改為在此裝置解碼。';
+
+  @override
+  String get settingsDownmixToStereoDescription => '將所有解碼後的音訊縮混為雙聲道。';
+
+  @override
+  String get settingsAudioEac3IncludesAtmos =>
+      '以直通方式輸出 E-AC-3，包含 Dolby Atmos (JOC)。';
+
+  @override
+  String get settingsAudioDtsHdIncludesDtsX => '以直通方式輸出 DTS-HD，包含 DTS:X。';
+
+  @override
+  String get settingsAudioTrueHdIncludesAtmos =>
+      '以直通方式輸出 TrueHD，包含 Dolby Atmos。';
 
   @override
   String get settingsAudioTrueHdPassthrough => 'TrueHD 直通';
@@ -22403,7 +24208,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get customMpvConfPath => '自訂 mpv.conf 路徑';
 
   @override
-  String get notSetMpvConf => '未設定。 Moonfin 將嘗試應用程式/資料資料夾中的預設 mpv.conf。';
+  String get notSetMpvConf => '未設定。 Media M8 將嘗試應用程式/資料資料夾中的預設 mpv.conf。';
 
   @override
   String get selectMpvConf => '選擇mpv.conf';
@@ -22419,6 +24224,20 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get defaultSubtitleLanguage => '預設字幕語言';
 
   @override
+  String get subtitleDownloadLanguages => '下載字幕語言';
+
+  @override
+  String get subtitleDownloadLanguagesDescription =>
+      '下載字幕時要搜尋的語言，最多 5 種，「自動」會從預設字幕語言或影片中挑選一種語言搜尋。';
+
+  @override
+  String get preferredSecondarySubtitleLanguage => '偏好的次要字幕語言';
+
+  @override
+  String get secondarySubtitlesEnabledSubtitle =>
+      '同時顯示第二條字幕軌道，字幕選單會先詢問要設定主字幕或次要字幕';
+
+  @override
   String get defaultToNoSubtitles => '預設為無字幕';
 
   @override
@@ -22426,6 +24245,28 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get subtitleSize => '字幕大小';
+
+  @override
+  String get primarySubtitleSlot => '主軌道';
+
+  @override
+  String get secondarySubtitleSlot => '次軌道';
+
+  @override
+  String get secondarySubtitleTrack => '次字幕';
+
+  @override
+  String get secondaryDelayAdjustment => '次要延遲調整';
+
+  @override
+  String decreaseValue(String setting) {
+    return '降低 $setting';
+  }
+
+  @override
+  String increaseValue(String setting) {
+    return '提高 $setting';
+  }
 
   @override
   String get textFillColor => '文字填滿顏色';
@@ -22521,6 +24362,21 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get semiTransparentBlack => '半透明黑色';
 
   @override
+  String get semiTransparentWhite => '半透明白色';
+
+  @override
+  String get lightGray => '淺灰';
+
+  @override
+  String get darkGray => '深灰';
+
+  @override
+  String get blue => '藍色';
+
+  @override
+  String get magenta => '洋紅';
+
+  @override
   String get global => '全球的';
 
   @override
@@ -22551,6 +24407,39 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get syncing => '正在同步...';
 
   @override
+  String resetProfileTitle(String profile) {
+    return '重設 $profile？';
+  }
+
+  @override
+  String resetProfileDescription(String profile) {
+    return '這會從伺服器刪除 $profile 設定檔，並將此裝置上所有已同步的設定還原為預設值。';
+  }
+
+  @override
+  String get resetGlobalProfileDescription =>
+      '這會從伺服器刪除所有已儲存的設定檔，並將此裝置上所有已同步的設定還原為預設值。';
+
+  @override
+  String profileReset(String profile) {
+    return '已將 $profile 設定檔重設為預設值。';
+  }
+
+  @override
+  String get resetRatingsTitle => '重設評分設定？';
+
+  @override
+  String get resetRatingsDescription => '這會將所有評分設定還原為預設值，包含顯示的評分來源與排列順序。';
+
+  @override
+  String get ratingsReset => '已將評分設定重設為預設值。';
+
+  @override
+  String failedToResetProfile(String profile) {
+    return '無法重設 $profile 設定檔。';
+  }
+
+  @override
   String get profileSyncHidden => '設定檔同步隱藏';
 
   @override
@@ -22567,6 +24456,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get wifiOnlyDownloads => '僅 WiFi 下載';
+
+  @override
+  String get tvOfflineDownloads => '啟用離線下載';
+
+  @override
+  String get tvOfflineDownloadsSubtitle => '於項目頁面顯示下載選項';
 
   @override
   String get reportDownloadsActivity => '在伺服器上顯示下載紀錄';
@@ -22594,6 +24489,13 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get defaultLabel => '預設';
+
+  @override
+  String get sdCard => 'SD 卡';
+
+  @override
+  String get downloadLocationLimitedByAndroid =>
+      'Android 僅允許 Media M8 寫入專屬資料夾，且此裝置沒有可卸除式儲存空間。請啟用上方的「儲存至下載資料夾」，以供其他應用程式存取。';
 
   @override
   String get saveToDownloadsFolder => '儲存到下載資料夾';
@@ -22631,6 +24533,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
       '下載的媒體將會儲存到您裝置上的 Downloads/Moonfin 中。這些檔案將對其他應用程式可見，例如您的圖庫或音樂播放器。\n\n現有下載將保留在目前位置。';
 
   @override
+  String get transcodingTimeRemainingUnavailable => '轉碼：無法計算剩餘時間';
+
+  @override
   String get enable => '使能夠';
 
   @override
@@ -22649,7 +24554,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get leftSidebar => '左側邊欄';
 
   @override
-  String get showShuffleButton => '顯示隨機播放鈕';
+  String get showShuffleButton => '顯示隨機推薦按鈕';
 
   @override
   String get showGenresButton => '顯示類型按鈕';
@@ -22658,7 +24563,20 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get showFavoritesButton => '顯示收藏夾按鈕';
 
   @override
-  String get showLibrariesInButton => '在工具列中顯示庫';
+  String get showLiveTvButton => '顯示直播電視按鈕';
+
+  @override
+  String get showDownloadsButton => '顯示下載按鈕';
+
+  @override
+  String get showLibrariesInButton => '在工具列顯示媒體庫設定';
+
+  @override
+  String get showLibrariesIndividually => '個別顯示媒體庫';
+
+  @override
+  String get showLibrariesIndividuallySubtitle =>
+      '將各媒體庫改以獨立按鈕顯示於導覽列，取代收納在「媒體庫」選單中';
 
   @override
   String get navbarAlwaysExpanded => '一律展開導覽列標籤';
@@ -22671,6 +24589,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get navbarColor => '導覽列顏色';
+
+  @override
+  String get mediaBarOverlayColor => '覆蓋層色彩';
+
+  @override
+  String get mediaBarOverlayOpacity => '覆蓋層不透明度';
 
   @override
   String get gray => '灰色的';
@@ -22730,8 +24654,57 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get showLibrariesFromAllServers => '顯示所有連接伺服器的庫';
 
   @override
+  String get mergeLibrariesByType => '合併電影與電視節目媒體庫';
+
+  @override
+  String get mergeLibrariesByTypeDescription =>
+      '開啟多伺服器媒體庫後，所有伺服器會整合顯示為單一「電影」媒體庫與單一「電視節目」媒體庫。多個伺服器皆有的影片僅會列出一次。';
+
+  @override
+  String mergedServerCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '位於 $count 台伺服器',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String mergedCopiesNotChanged(String servers) {
+    return '$servers 上的內容未變更';
+  }
+
+  @override
+  String get recentlyAddedAndReleased => '最近新增與發行';
+
+  @override
+  String get hideWatchedInRecentRows => '隱藏已觀看';
+
+  @override
+  String get hideWatchedInRecentRowsDescription =>
+      '在首頁的「最近新增」與「最近發行」列中隱藏已看過的內容。';
+
+  @override
+  String get mergeRecentRowsByType => '依類型合併近期項目列';
+
+  @override
   String get mergeRecentRowsByTypeDescription =>
       '合併相同類型的媒體庫，並顯示於首頁的「最近新增」和「最近發行」。';
+
+  @override
+  String get libraryView => '媒體庫檢視';
+
+  @override
+  String get libraryStyle => '影片媒體庫樣式';
+
+  @override
+  String get libraryStyleDescription =>
+      '「經典」採用原本附有圖示按鈕的頁首，「現代」將搜尋列與附文字標籤的排序、分組及篩選按鈕整合於同一列，「停駐」則將控制項與字母索引移至側邊面板。';
+
+  @override
+  String get libraryStyleDescriptionPhone =>
+      '「經典」採用原本附有圖示按鈕的頁首，「現代」在搜尋列下方加入附文字標籤的排序、分組及篩選標籤，「停駐」則將控制項保留於螢幕底部的操作列。';
 
   @override
   String get libraryStyleClassic => '經典';
@@ -22740,10 +24713,90 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get libraryStyleModern => '現代';
 
   @override
+  String get libraryStyleDocked => '停駐';
+
+  @override
+  String get bookLibraryStyle => '書籍媒體庫樣式';
+
+  @override
+  String get bookLibraryStyleDescription =>
+      '「經典」是在主打作品下方顯示原本的書架，「閱覽室」以大型卡片呈現正在閱讀的內容，「書店」則以格狀檢視瀏覽整個媒體庫。';
+
+  @override
   String get bookLibraryStyleClassic => '經典';
 
   @override
+  String get bookLibraryStyleReadingRoom => '閱覽室';
+
+  @override
+  String get bookLibraryStyleBookstore => '書店';
+
+  @override
+  String get musicLibraryStyle => '音樂媒體庫樣式';
+
+  @override
+  String get musicLibraryStyleDescription =>
+      '「經典」是在「繼續聆聽」卡片下方顯示原本的列表，「快速存取」以近期專輯與播放清單的格狀檢視開始，「沉浸式」則以目前聆聽的專輯為主。';
+
+  @override
   String get musicLibraryStyleClassic => '經典';
+
+  @override
+  String get musicLibraryStyleQuickAccess => '快速存取';
+
+  @override
+  String get musicLibraryStyleImmersive => '沉浸式';
+
+  @override
+  String get jumpBackIn => '繼續聆聽';
+
+  @override
+  String get yourPlaylists => '你的播放清單';
+
+  @override
+  String get fromThisAlbum => '出自此專輯';
+
+  @override
+  String get searchMusic => '搜尋音樂';
+
+  @override
+  String bookSeriesCount(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count 個系列',
+      one: '1 個系列',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String bookInProgressCount(int count) {
+    return '$count 本閱讀中';
+  }
+
+  @override
+  String bookBrowseAllTitles(int count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '瀏覽全部$count 本作品',
+      one: '瀏覽 1 本作品',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get searchBooks => '搜尋書籍';
+
+  @override
+  String get libraryShowLabel => '顯示';
+
+  @override
+  String get libraryAToZ => 'A 至 Z';
+
+  @override
+  String get libraryJumpToLetter => '跳至字母';
 
   @override
   String get groupItemsIntoCollections => '將影片歸類至系列合輯';
@@ -22763,13 +24816,29 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get libraryVisibilityDescription =>
-      '切換各媒體庫在首頁的顯示狀態。重新啟動 Moonfin 後設定才會生效。';
+      '切換各媒體庫在首頁的顯示狀態。重新啟動 Media M8 後設定才會生效。';
 
   @override
   String get showInNavigation => '在導航中顯示';
 
   @override
   String get showInLatestMedia => '在最新媒體上展示';
+
+  @override
+  String get libraryOrder => '媒體庫排序';
+
+  @override
+  String get libraryOrderSubtitle => '設定媒體庫的顯示順序';
+
+  @override
+  String get libraryOrderDescription =>
+      '你的媒體庫會依此順序顯示於「我的媒體」、最近新增列及導覽列中。此順序會儲存至你的伺服器帳號，登入其他應用程式時也會套用相同順序。';
+
+  @override
+  String get libraryOrderTvHint => '按左鍵或右鍵可移動目前選取的媒體庫。';
+
+  @override
+  String get libraryOrderSaveFailed => '無法儲存媒體庫排序';
 
   @override
   String get sourceLibraries => '來源庫';
@@ -22804,10 +24873,16 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get mediaBarMode => '媒體欄風格';
 
   @override
-  String get mediaBarModeDescription => '在 Moonfin、MakD 之間進行選擇，或關閉媒體列';
+  String get mediaBarModeDescription => '在 Media M8、MakD 之間進行選擇，或關閉媒體列';
 
   @override
-  String get mediaBarModeMoonfin => 'Moonfin';
+  String get peekHomeRows => '預覽首頁列表';
+
+  @override
+  String get peekHomeRowsDescription => '在媒體列底部露出第一列內容的上半部';
+
+  @override
+  String get mediaBarModeMoonfin => 'Media M8';
 
   @override
   String get mediaBarModeMakd => '馬克D';
@@ -22816,7 +24891,16 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get mediaBarModeOff => '關閉';
 
   @override
+  String get mediaBarModeBookshelf => '書架';
+
+  @override
+  String get mediaBarModeGallery => '畫廊';
+
+  @override
   String get mediaBarModeBanner => '橫幅';
+
+  @override
+  String get mediaBarModeAya => 'Aya.';
 
   @override
   String get enableMediaBar => '啟用媒體欄';
@@ -22828,10 +24912,90 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get contentType => '內容類型';
 
   @override
+  String get mediaBarSourceType => '來源';
+
+  @override
+  String get mediaBarSourceRandom => '隨機';
+
+  @override
+  String get mediaBarSortOrder => '排序方式';
+
+  @override
+  String get mediaBarSortOrderDescription => '所選媒體列項目的顯示順序';
+
+  @override
+  String get mediaBarSortDefault => '依來源預設';
+
+  @override
+  String get mediaBarSortRandom => '隨機';
+
+  @override
   String get mediaBarSortDateAddedNewest => '加入日期（由新到舊）';
 
   @override
   String get mediaBarSortDateAddedOldest => '加入日期（由舊到新）';
+
+  @override
+  String get mediaBarSortReleaseDateNewest => '發行日期（由新到舊）';
+
+  @override
+  String get mediaBarSortReleaseDateOldest => '發行日期（由舊到新）';
+
+  @override
+  String get mediaBarNewReleaseBanner => '新發行橫幅';
+
+  @override
+  String get mediaBarNewReleaseDaysDescription => '設定單集播出後多久內仍視為新集數。';
+
+  @override
+  String get mediaBarNewSeries => '新影集';
+
+  @override
+  String get mediaBarNewSeason => '新一季';
+
+  @override
+  String get mediaBarNewEpisode => '新集數';
+
+  @override
+  String get mediaBarNewEpisodes => '多集新內容';
+
+  @override
+  String get mediaBarNewMovie => '新電影';
+
+  @override
+  String get mediaBarNewReleasesSection => '最新發行';
+
+  @override
+  String get mediaBarSourceNewReleasesAll => '最新發行';
+
+  @override
+  String get mediaBarNewReleaseBannerAllDescription => '標示新影集、新一季、新集數與新電影。';
+
+  @override
+  String get mediaBarNewReleaseKinds => '標示';
+
+  @override
+  String get mediaBarNewEpisodeDays => '新集數顯示期間';
+
+  @override
+  String get mediaBarNewMovieDays => '新電影顯示期間';
+
+  @override
+  String get mediaBarNewMovieDaysDescription =>
+      '設定電影上映後多久內仍視為新電影。院線電影通常在上映一段時間後才會收錄至伺服器，建議設定比影集更長的時間。';
+
+  @override
+  String get mediaBarNewMovieDetail => '顯示宣傳標語';
+
+  @override
+  String get mediaBarNewMovieDetailDescription =>
+      '在「新電影」下方顯示該電影的宣傳標語，若無標語，則僅顯示標示。';
+
+  @override
+  String get mediaBarFollowedFirst => '優先顯示已追蹤的影集';
+
+  @override
+  String get mediaBarFollowedFirstDescription => '優先顯示已開始觀看或已加入最愛的影集。';
 
   @override
   String get moviesAndTvShows => '電影和電視節目';
@@ -22873,6 +25037,18 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get enableTrailerAudio => '為媒體列中的預告片啟用音訊';
 
   @override
+  String get trailerVolume => '預告片音量';
+
+  @override
+  String get trailerVolumeDescription => '設定媒體列預告片的播放音量';
+
+  @override
+  String get trailerCaptions => '預告片字幕';
+
+  @override
+  String get trailerCaptionsDescription => '在 YouTube 預告片中顯示字幕';
+
+  @override
   String get episodePreview => '劇集預覽';
 
   @override
@@ -22891,10 +25067,23 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get enablePreviewAudio => '為媒體預覽啟用音訊';
 
   @override
+  String get previewVolume => '預覽音量';
+
+  @override
+  String get previewVolumeDescription => '設定媒體列預告片的播放音量';
+
+  @override
   String get latestMedia => '最新媒體';
 
   @override
   String get recentlyReleased => '最近發行';
+
+  @override
+  String get recentlyReleasedSeriesType => '最近發行影集排序方式';
+
+  @override
+  String get recentlyReleasedSeriesTypeDescription =>
+      '依影集、最新一季或最新一集的播出日期，排序首頁的「最近發行影集」列';
 
   @override
   String get myMedia => '我的媒體';
@@ -22921,6 +25110,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get liveTV => '電視直播';
 
   @override
+  String get favoriteChannels => '最愛頻道';
+
+  @override
   String get resetToDefaults => '重設為預設值';
 
   @override
@@ -22936,10 +25128,28 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get combineBothRows => '將兩列合併為單一首頁區段';
 
   @override
+  String get continueWatchingDefaultAction => '預設動作';
+
+  @override
+  String get continueWatchingDefaultActionDescription =>
+      '設定選取「繼續觀看」或「接下來觀看」項目時執行的動作';
+
+  @override
+  String get goToDetailsScreen => '前往詳細資訊';
+
+  @override
+  String get playImmediately => '立即播放';
+
+  @override
   String get nextUpMaxDays => '接下來播放最長保留天數';
 
   @override
   String get nextUpMaxDaysDescription => '電視劇在上次觀看後，於接下來播放中保留的時間';
+
+  @override
+  String daysValue(int days) {
+    return '$days 天';
+  }
 
   @override
   String get fullScreenRows => '展開首頁列';
@@ -22954,7 +25164,19 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get homeRowsPaddingDescription => '自訂首頁列之間的內邊距';
 
   @override
+  String get homeRowsPaddingClassic => '經典列間距';
+
+  @override
+  String get homeRowsPaddingModern => '現代列間距';
+
+  @override
+  String get homeRowsGenresAndStudios => '類型與片商';
+
+  @override
   String get homeRowsExternalLists => '外部清單';
+
+  @override
+  String get homeRowsStreamingServices => '串流服務';
 
   @override
   String get perRowSettings => '每行設定';
@@ -22994,6 +25216,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get enablePinCode => '啟用 PIN 碼';
+
+  @override
+  String get pinSynced => '已同步 PIN 碼';
+
+  @override
+  String get pinResetFailed => '無法清除伺服器上的 PIN 碼。若仍已設定，請洽詢伺服器管理員移除。';
 
   @override
   String get requirePinToAccess => '需要 PIN 碼才能存取您的帳戶';
@@ -23043,6 +25271,24 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get dimmingLevel => '調光等級';
 
   @override
+  String get screensaverDuringAudio => '在音樂與有聲書播放時顯示';
+
+  @override
+  String get screensaverDuringAudioDescription =>
+      '播放音訊時允許啟動螢幕保護程式，避免封面長時間停留在畫面上。';
+
+  @override
+  String get sleepAfterIdle => '閒置後讓電視休眠';
+
+  @override
+  String get sleepAfterIdleDescriptionAndroid =>
+      '逾時未按鍵便關閉 Media M8，交由電視本身的螢幕保護程式與睡眠計時器接管。已暫停的項目會先停止，以保留續播進度。';
+
+  @override
+  String get sleepAfterIdleDescriptionAppleTv =>
+      '逾時未按鍵便將畫面交還給 Apple TV 的螢幕保護程式與休眠設定。Media M8 會保持開啟，方便隨時接續播放。';
+
+  @override
   String get maxAgeRating => '最大年齡等級';
 
   @override
@@ -23072,16 +25318,49 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get screensaverGeneralSettings => '常規設定';
 
   @override
+  String get screensaverVisualComponents => '視覺元素';
+
+  @override
+  String get screensaverLibraryContent => '媒體庫內容';
+
+  @override
   String get screensaverBackdrop => '背景';
 
   @override
   String get screensaverBackdropBlack => '黑色的';
 
   @override
-  String get screensaverBackdropMoonfin => 'Moonfin';
+  String get screensaverBackdropMoonfin => 'Media M8';
+
+  @override
+  String get screensaverBackdropCalm => '沉靜';
 
   @override
   String get screensaverBackdropNeonPulse => '霓虹脈動';
+
+  @override
+  String get screensaverBackdropAurora => '極光';
+
+  @override
+  String get screensaverAdditionalComponent => '附加元件';
+
+  @override
+  String get screensaverComponentMoonfinLogo => 'Media M8 標誌';
+
+  @override
+  String get screensaverComponentRunner => '跑者';
+
+  @override
+  String get screensaverComponentMovement => '元件移動方式';
+
+  @override
+  String get screensaverComponentPosition => '元件位置';
+
+  @override
+  String get screensaverComponentSize => '元件大小';
+
+  @override
+  String get screensaverSourceLibrariesDefault => '全部（預設）';
 
   @override
   String get rottenTomatoesCritics => '爛番茄（評論家）';
@@ -23123,6 +25402,28 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get additionalRatings => '附加評級';
 
   @override
+  String get mdblistWatchingNow => '在 MDBList 上觀看中';
+
+  @override
+  String watchingNowWatchersCount(int count) {
+    return '$count 人正在觀看';
+  }
+
+  @override
+  String watchingNowLiveSummary(String users, String movies, String shows) {
+    return '目前 $users 人觀看 · $movies 部電影 · $shows 部影集';
+  }
+
+  @override
+  String watchingNowLiveSummaryToday(
+    String users,
+    String movies,
+    String shows,
+  ) {
+    return '今日 $users 人觀看 · $movies 部電影 · $shows 部影集';
+  }
+
+  @override
   String get showMdbListAndTmdbRatings => '顯示 MDBList 和 TMDB 評級';
 
   @override
@@ -23157,6 +25458,49 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get pluginNotDetectedDescription => '目前未偵測到伺服器插件。本地設定仍然使用其保存的值或內建預設值。';
+
+  @override
+  String get moonbaseAddress => 'Moonbase 位址';
+
+  @override
+  String get pluginConnected => '已連線';
+
+  @override
+  String pluginConnectedVersion(String version) {
+    return '已連線，版本 $version';
+  }
+
+  @override
+  String get pluginSyncOn => '已開啟同步';
+
+  @override
+  String get pluginSyncOff => '已關閉同步';
+
+  @override
+  String get syncProfileDescription => '在切換之前，此裝置會持續與你選取的設定檔同步。';
+
+  @override
+  String get profileAppliesEverywhere => '全域套用';
+
+  @override
+  String get profileOverridesGlobal => '覆寫全域設定';
+
+  @override
+  String get profileThisDevice => '此裝置';
+
+  @override
+  String get profileLoad => '載入';
+
+  @override
+  String get profileLoadSubtitle => '從伺服器載入至此裝置';
+
+  @override
+  String get profileSaveSubtitle => '從此裝置儲存至伺服器';
+
+  @override
+  String resetNamedProfile(String profile) {
+    return '重設 $profile 設定檔';
+  }
 
   @override
   String get recentRequests => '最近的請求';
@@ -23201,6 +25545,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get seerrDiscoveryRows => 'Seerr 探索列';
 
   @override
+  String get seerrDiscoverSliders => 'Seerr 探索滑動列';
+
+  @override
+  String get yourWatchlist => '你的待看清單';
+
+  @override
   String get resetRowsToDefaults => '將行重設為預設值';
 
   @override
@@ -23219,6 +25569,29 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get hideAdultContent => '在結果中隱藏成人內容';
 
   @override
+  String get showMissingCollectionItems => '顯示合輯缺少的項目';
+
+  @override
+  String get showMissingCollectionItemsDesc => '在合輯頁面中一併顯示缺少的項目';
+
+  @override
+  String get showSeerrAvailabilityBadges => '顯示 Seerr 可用性徽標';
+
+  @override
+  String get showSeerrAvailabilityBadgesDescription =>
+      '在整個應用程式的海報與季數上顯示 Seerr 狀態';
+
+  @override
+  String get seerrBadgeStyle => '徽標樣式';
+
+  @override
+  String get seerrBadgeStyleDescription =>
+      '「徽標」會在角落以圓點顯示 Seerr 狀態，「橫幅」則會在海報上方顯示狀態。';
+
+  @override
+  String get seerrBadgeStyleBadge => '徽標';
+
+  @override
   String get seerrNotificationsSection => '通知';
 
   @override
@@ -23228,7 +25601,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get seerrNotifyNewRequestsSubtitle => '有人提交請求時通知我';
 
   @override
-  String get seerrNotifyLibraryAddedTitle => '請求進度更新';
+  String get seerrNotifyLibraryAddedTitle => '請求更新';
 
   @override
   String get seerrNotifyLibraryAddedSubtitle => '已核准、已拒絕，以及已加入您的媒體庫';
@@ -23240,22 +25613,193 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get seerrNotifyIssuesSubtitle => '新問題、回覆與解決結果';
 
   @override
+  String get seerrNotifyNewMediaTitle => '已新增媒體';
+
+  @override
+  String get seerrNotifyNewMediaSubtitle => '伺服器媒體庫有新項目加入時通知';
+
+  @override
+  String get seerrTestNotification => '傳送測試通知';
+
+  @override
+  String get seerrTestNotificationDesc => '驗證應用程式內通知與背景推播是否正常送達';
+
+  @override
+  String seerrTestNotificationSentBody(num count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
+      locale: localeName,
+    );
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString 部裝置',
+      one: '1 部裝置',
+    );
+    return '已派送至 $_temp0.';
+  }
+
+  @override
+  String get seerrTestNotificationPushDisabled => '已傳送應用程式內通知。伺服器推播尚未啟用。';
+
+  @override
+  String get seerrTestNotificationFailed => '測試通知傳送失敗';
+
+  @override
+  String get seerrPushServerStatus => '伺服器推播';
+
+  @override
+  String get seerrPushDeviceStatus => '裝置推播';
+
+  @override
+  String get seerrPushDeviceRegistered => '已註冊';
+
+  @override
+  String get seerrPushDeviceNotRegistered => '尚未註冊';
+
+  @override
   String get notificationsTitle => '通知';
+
+  @override
+  String get notificationsSettingsSubtitle => '伺服器警示、勿擾時段與通知紀錄';
+
+  @override
+  String get notificationsSeerrLink => '選擇要接收的請求、問題與媒體庫通知';
 
   @override
   String get notificationsLibrarySection => '媒體庫';
 
   @override
+  String get notificationsNewEpisodes => '新集數';
+
+  @override
+  String get notificationsNewEpisodesDescription => '電影一律通知，影集僅限已收藏或已開始觀看的項目。';
+
+  @override
+  String get notificationsNewEpisodesAll => '所有影集';
+
+  @override
+  String get notificationsNewEpisodesWatching => '僅限我觀看的影集';
+
+  @override
   String get notificationsRecordings => '錄影內容';
+
+  @override
+  String get notificationsRecordingsSubtitle => '排程錄影完成或失敗時通知';
 
   @override
   String get notificationsOtherSection => '其他';
 
   @override
+  String get quietHours => '勿擾時段';
+
+  @override
+  String get quietHoursSubtitle => '暫停手機通知，並於時段結束後彙整傳送';
+
+  @override
+  String get quietHoursStart => '開始時間';
+
+  @override
+  String get quietHoursEnd => '結束時間';
+
+  @override
+  String get notificationHistory => '通知紀錄';
+
+  @override
+  String notificationHistoryUnread(num count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
+      locale: localeName,
+    );
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString 則未讀',
+      one: '1 則未讀',
+      zero: '沒有未讀通知',
+    );
+    return '$_temp0';
+  }
+
+  @override
+  String get notificationHistoryEmpty => '目前沒有通知';
+
+  @override
+  String testNotificationSent(num count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
+      locale: localeName,
+    );
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString 部裝置',
+      one: '1 部裝置',
+    );
+    return '已傳送至 $_temp0.';
+  }
+
+  @override
+  String testNotificationRemoved(num count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
+      locale: localeName,
+    );
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString 部裝置',
+      one: '1 部裝置',
+    );
+    return '$_temp0已取消註冊，系統已將其移除';
+  }
+
+  @override
+  String testNotificationUnreachable(num count) {
+    final intl.NumberFormat countNumberFormat = intl.NumberFormat.compact(
+      locale: localeName,
+    );
+    final String countString = countNumberFormat.format(count);
+
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$countString 部裝置',
+      one: '1 部裝置',
+    );
+    return '無法連線至 $_temp0';
+  }
+
+  @override
+  String get testNotificationNoDevices => '已傳送應用程式內通知，目前沒有已註冊推播的裝置。';
+
+  @override
   String get notificationChannelGeneral => '一般';
 
   @override
+  String get notificationChannelRequests => '新請求';
+
+  @override
+  String get notificationChannelRequestUpdates => '請求更新';
+
+  @override
   String get notificationChannelIssues => '問題';
+
+  @override
+  String get notificationChannelNewMedia => '新媒體';
+
+  @override
+  String get notificationChannelReminders => '提醒';
+
+  @override
+  String get notificationChannelMessages => '伺服器訊息';
+
+  @override
+  String get notificationChannelWatchParty => '觀影派對';
 
   @override
   String get notificationChannelRecordings => '錄影內容';
@@ -23435,7 +25979,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get cancelRequest => '取消請求';
 
   @override
-  String get playInMoonfin => '在 Moonfin 中播放';
+  String get playInMoonfin => '在 Media M8 中播放';
 
   @override
   String requestedByName(String name) {
@@ -23468,7 +26012,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get keep => '保持';
 
   @override
-  String get itemNotFoundInLibrary => '在您的 Moonfin 媒體庫中找不到此項目';
+  String get itemNotFoundInLibrary => '在您的 Media M8 媒體庫中找不到此項目';
 
   @override
   String get errorSearchingLibrary => '搜尋媒體庫時出錯';
@@ -24076,7 +26620,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get adminServerRebootInProgress => '伺服器正在重啟';
 
   @override
-  String get adminServerRebootMessage => '伺服器正在重新啟動，請重新啟動 Moonfin';
+  String get adminServerRebootMessage => '伺服器正在重新啟動，請重新啟動 Media M8';
 
   @override
   String get adminActiveSessions => '活躍會話';
@@ -27357,7 +29901,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      '切換各媒體庫在首頁的顯示狀態。重新啟動 Moonfin 後設定才會生效。';
+      '切換各媒體庫在首頁的顯示狀態。重新啟動 Media M8 後設定才會生效。';
 
   @override
   String get settingsMediaBarAndLocalPreviews => '媒體欄和本地預覽';
@@ -27808,7 +30352,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get themeEditor => '主題編輯器';
 
   @override
-  String get themeEditorSubtitle => '在您的瀏覽器中開啟 Moonfin 主題編輯器';
+  String get themeEditorSubtitle => '在您的瀏覽器中開啟 Media M8 主題編輯器';
 
   @override
   String get homeScreen => '首頁畫面';
@@ -27886,7 +30430,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get displayStudiosRowsSubtitle => '在首頁中顯示製片商列。';
 
   @override
-  String get sinceYouWatchedSourceLocal => 'Moonfin 推薦';
+  String get sinceYouWatchedSourceLocal => 'Media M8 推薦';
 
   @override
   String get sinceYouWatchedSourceOnline => 'TMDb 相似度';
@@ -28032,7 +30576,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get webDiagnostics => '網頁診斷';
 
   @override
-  String get webDiagnosticsTitle => 'Moonfin 網頁診斷';
+  String get webDiagnosticsTitle => 'Media M8 網頁診斷';
 
   @override
   String get webDiagnosticsIntro => '使用此頁面診斷瀏覽器連線問題（CORS、混合內容與探索設定）。';
@@ -28045,11 +30589,11 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get webDiagnosticsMixedContentFailureBody =>
-      'Moonfin 偵測到 HTTPS 頁面嘗試呼叫 HTTP 的伺服器 URL。瀏覽器會在要求送達您的伺服器之前將其封鎖。';
+      'Media M8 偵測到 HTTPS 頁面嘗試呼叫 HTTP 的伺服器 URL。瀏覽器會在要求送達您的伺服器之前將其封鎖。';
 
   @override
   String get webDiagnosticsCorsFailureBody =>
-      'Moonfin 偵測到瀏覽器層級的要求失敗，這通常是因為媒體伺服器缺少 CORS 或預檢標頭所造成。';
+      'Media M8 偵測到瀏覽器層級的要求失敗，這通常是因為媒體伺服器缺少 CORS 或預檢標頭所造成。';
 
   @override
   String webDiagnosticsTargetUrl(String url) {
@@ -28097,7 +30641,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get webDiagnosticsMixedContentFix =>
-      '解決方式：透過 HTTPS 提供您的媒體伺服器或代理端點，或僅在受信任的本地網路上以 HTTP 載入 Moonfin。';
+      '解決方式：透過 HTTPS 提供您的媒體伺服器或代理端點，或僅在受信任的本地網路上以 HTTP 載入 Media M8。';
 
   @override
   String get webDiagnosticsNoMixedContentDetected =>
@@ -28884,7 +31428,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get impellerRenderingSubtitle =>
-      'Impeller 是 Flutter 新一代的 GPU 算圖器，可帶來更流暢的動畫並減少卡頓。在部分電視盒與較舊的 GPU 上可能造成畫面異常或黑畫面；若您遇到這些狀況請將其關閉。「自動」會為您的裝置選擇最合適的預設值。需重新啟動 Moonfin 才會生效。';
+      'Impeller 是 Flutter 新一代的 GPU 算圖器，可帶來更流暢的動畫並減少卡頓。在部分電視盒與較舊的 GPU 上可能造成畫面異常或黑畫面；若您遇到這些狀況請將其關閉。「自動」會為您的裝置選擇最合適的預設值。需重新啟動 Media M8 才會生效。';
 
   @override
   String get impellerAuto => '自動';
@@ -28900,7 +31444,7 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get impellerRestartMessage =>
-      'Moonfin 需要重新啟動才能變更算圖引擎。請立即關閉應用程式，再重新開啟以套用。';
+      'Media M8 需要重新啟動才能變更算圖引擎。請立即關閉應用程式，再重新開啟以套用。';
 
   @override
   String get impellerCloseNow => '立即關閉應用程式';
@@ -29077,4 +31621,54 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get readerFontBook => '書籍';
+
+  @override
+  String get rewatchSortRecentlyWatched => '最近觀看';
+
+  @override
+  String get rewatchSortRandom => '隨機';
+
+  @override
+  String get rewatchIncludeMovies => '包含電影';
+
+  @override
+  String get rewatchIncludeMoviesSubtitle => '在「重看」列中顯示已觀看的電影';
+
+  @override
+  String get rewatchIncludeShows => '包含影集';
+
+  @override
+  String get rewatchIncludeShowsSubtitle => '在「重看」列中顯示已觀看的影集';
+
+  @override
+  String get rewatchIncludeCollections => '包含合集';
+
+  @override
+  String get rewatchIncludeCollectionsSubtitle => '在「重看」列中顯示已觀看的合集';
+
+  @override
+  String get homeRowKindCollections => '合集列';
+
+  @override
+  String homeRowKindCollectionsFrom(String server) {
+    return '來自 $server 的合集列';
+  }
+
+  @override
+  String get homeRowKindGenres => '類型列';
+
+  @override
+  String get homeRowKindPlaylists => '播放清單列';
+
+  @override
+  String get homeRowKindAudio => '音訊列';
+
+  @override
+  String get stillWatchingPromptDescription => '連續播放 X 集後提示是否繼續觀看。';
+
+  @override
+  String get audioRedetectTitle => '重新偵測並套用建議設定';
+
+  @override
+  String get audioRedetectSubtitle => '重新執行音訊偵測，並重設為建議設定。';
 }

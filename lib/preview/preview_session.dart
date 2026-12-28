@@ -141,7 +141,7 @@ Future<void> startSampleSession(SampleCatalog catalog) async {
   await authStore.putServer(
     Server(
       id: sampleServerId,
-      name: 'Moonfin Sample Library',
+      name: 'Media M8 Sample Library',
       address: sampleServerAddress,
       version: '10.11.0',
       serverType: ServerType.jellyfin,

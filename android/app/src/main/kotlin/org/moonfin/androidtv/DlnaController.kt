@@ -203,7 +203,7 @@ class DlnaController(private val context: Context) {
     fun playToDevice(args: Map<*, *>, result: MethodChannel.Result) {
         val targetId = args["targetId"] as? String
         val streamUrl = args["streamUrl"] as? String
-        val title = args["title"] as? String ?: "Moonfin"
+        val title = args["title"] as? String ?: "Media M8"
         val mimeType = args["mimeType"] as? String ?: "video/*"
         val dlnaFeatures = args["dlnaFeatures"] as? String ?: "*"
         val startTicks = (args["startPositionTicks"] as? Number)?.toLong()

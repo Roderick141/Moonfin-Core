@@ -590,7 +590,7 @@ create_desktop_file() {
   cat > "$dest/${APP_ID}.desktop" << EOF
 [Desktop Entry]
 Type=Application
-Name=Moonfin
+Name=Media M8
 Exec=moonfin %U
 Icon=${APP_ID}
 Categories=AudioVideo;Video;
@@ -617,11 +617,11 @@ create_metainfo_file() {
   <id>${APP_ID}</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
-  <name>Moonfin</name>
+  <name>Media M8</name>
   <developer_name>Moonfin Team</developer_name>
   <summary>Jellyfin &amp; Emby media client</summary>
   <description>
-    <p>Moonfin is a media client for Jellyfin and Emby servers, available on mobile, TV, and desktop platforms.</p>
+    <p>Media M8 is a media client for Jellyfin and Emby servers, available on mobile, TV, and desktop platforms.</p>
   </description>
   <url type="homepage">https://moonfin.app/</url>
   <launchable type="desktop-id">${APP_ID}.desktop</launchable>
@@ -1293,11 +1293,11 @@ build_snap() {
 
   cat > "$snap_dir/snapcraft.yaml" << EOF
 name: moonfin
-title: Moonfin
+title: Media M8
 version: '${version}'
 summary: Jellyfin, Emby, Plex and Silo media client
 description: |
-  Moonfin is a media client for Jellyfin, Emby, Plex and Silo servers.
+  Media M8 is a media client for Jellyfin, Emby, Plex and Silo servers.
   Stream movies, TV shows, music and live TV from your server, and watch
   together with Watch Parties.
 
@@ -1372,7 +1372,7 @@ EOF
   cat > "$snap_dir/snap/gui/moonfin.desktop" << EOF
 [Desktop Entry]
 Type=Application
-Name=Moonfin
+Name=Media M8
 Exec=moonfin %U
 Icon=\${SNAP}/meta/gui/icon.png
 Categories=AudioVideo;Video;
