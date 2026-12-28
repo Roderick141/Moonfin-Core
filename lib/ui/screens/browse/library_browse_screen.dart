@@ -47,6 +47,7 @@ import '../detail/item_detail_screen.dart';
 import '../detail/playlist_sort_filter_bar.dart';
 import 'browse_backdrop.dart';
 import 'library_header_styles.dart';
+import 'movie_list_view.dart';
 import '../../widgets/local_search_field.dart';
 import '../../widgets/skeleton/skeleton_library_grid.dart';
 import '../../../l10n/app_localizations.dart';
@@ -991,7 +992,8 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
     Widget screen = QuickReturnWrapper(
       scrollController: _scrollController,
       scrollDirection:
-          _vm.scrollDirection == LibraryScrollDirection.horizontal
+          _vm.scrollDirection == LibraryScrollDirection.horizontal &&
+              !_usesMovieList
           ? Axis.horizontal
           : Axis.vertical,
       // cleanupGridFocusNodes disposes node 0 once the list empties, and
@@ -1122,7 +1124,9 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
   /// The focused item's details over the grid, null on phones and with them
   /// turned off.
   Widget? _focusedItemHud(bool isMobile) {
+    // The movie list has details of its own.
     if (isMobile ||
+        _usesMovieList ||
         !_prefs.get(UserPreferences.showMediaDetailsOnLibraryPage)) {
       return null;
     }
@@ -1204,6 +1208,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
     // that edge instead, so they stop short of the whole rail.
     final scrollsSideways =
         _vm.scrollDirection == LibraryScrollDirection.horizontal &&
+        !_usesMovieList &&
         !_isSongsBrowse;
     final railGap = showRail
         ? padding.right + kAlphabetScrubRailWidth + (scrollsSideways ? 4 : -12)
@@ -1418,6 +1423,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
   /// would scroll the page up and down instead.
   bool get _horizontalGridIsScrollable =>
       _vm.scrollDirection == LibraryScrollDirection.horizontal &&
+      !_usesMovieList &&
       !_isSongsBrowse &&
       !_vm.isGrouping &&
       !(_vm.isPlaylistBrowse && _vm.groupByType);
@@ -1518,7 +1524,11 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
               ),
             // A reload keeps the old cards up until the new ones arrive.
             LibraryBrowseState.loading || LibraryBrowseState.ready =>
-              _isSongsBrowse ? _buildSongsList() : _buildGrid(),
+              _isSongsBrowse
+                  ? _buildSongsList()
+                  : _usesMovieList
+                  ? _buildMovieList()
+                  : _buildGrid(),
           },
         ),
       ],
@@ -1577,6 +1587,51 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
       ],
     );
   }
+
+  bool get _usesMovieList => usesMovieList(_vm, widget.libraryId);
+
+  Widget _buildMovieList() {
+    final items = _vm.currentCategoryItems;
+    if (items.isEmpty) return _buildNothingFound();
+    _scheduleViewportFillCheck();
+    final compact = _isCompact(context);
+    final list = MovieListView(
+      items: items,
+      loadingMore: _vm.loadingMore,
+      scrollController: _scrollController,
+      focusNodeFor: getGridItemFocusNode,
+      clientFor: _vm.clientFor,
+      titleOf: _title,
+      hideWatchProgress: _hideWatchProgress,
+      compact: compact,
+      sidePadding: compact ? 16 : _horizontalPadding,
+      bottomInset: _usesDockedBar
+          ? _dockedBarInset(context)
+          : MediaQuery.paddingOf(context).bottom,
+      onLayout: (geometry) => _gridGeometry = geometry,
+      onSelected: _backdrop.show,
+      onReveal: _scrollToGridRow,
+      onOpen: _onItemTap,
+      onMenu: (item) =>
+          showContextMenu(context, item, onChanged: () => setState(() {})),
+      onUpFromFirst: _focusAboveGrid,
+      onDownFromLast: _vm.hasMore ? _vm.loadMore : null,
+      onLeft: _usesDockedPanel ? _focusDockedPanel : null,
+    );
+    if (!_vm.isGrouping) return list;
+    return Column(children: [_categoryTabs(), Expanded(child: list)]);
+  }
+
+  Widget _categoryTabs() => _CategoryTabBar(
+    groupedCategories: _vm.groupedCategories,
+    selectedTab: _vm.selectedCategoryTab,
+    onSelectTab: (cat) => _vm.setSelectedCategoryTab(cat),
+    focusNodeFor: (cat) => _groupChipFocusNodes.putIfAbsent(
+      cat,
+      () => FocusNode(debugLabel: 'library_group_chip:$cat'),
+    ),
+    onChipKey: _onGroupChipKey,
+  );
 
   Widget _buildGrid() {
     if (_vm.items.isEmpty) {
@@ -1860,16 +1915,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
         if (_vm.isGrouping) {
           return Column(
             children: [
-              _CategoryTabBar(
-                groupedCategories: _vm.groupedCategories,
-                selectedTab: _vm.selectedCategoryTab,
-                onSelectTab: (cat) => _vm.setSelectedCategoryTab(cat),
-                focusNodeFor: (cat) => _groupChipFocusNodes.putIfAbsent(
-                  cat,
-                  () => FocusNode(debugLabel: 'library_group_chip:$cat'),
-                ),
-                onChipKey: _onGroupChipKey,
-              ),
+              _categoryTabs(),
               Expanded(child: verticalScrollView),
             ],
           );
@@ -2363,7 +2409,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
     showFocusRestoringDialog(
       context: context,
       useRootNavigator: false,
-      builder: (_) => _SettingsDialog(vm: _vm),
+      builder: (_) => _SettingsDialog(vm: _vm, libraryId: widget.libraryId),
     ).whenComplete(_restoreGridFocusAfterDialog);
   }
 
@@ -3472,11 +3518,13 @@ class _DialogCheckboxTileState extends State<_DialogCheckboxTile> with FocusStat
                       : null,
                 ),
                 const SizedBox(width: 12),
-                Text(
-                  widget.label,
-                  style: TextStyle(
-                    fontSize: 15,
-                    color: widget.checked ? color : color.withValues(alpha: 0.72),
+                Expanded(
+                  child: Text(
+                    widget.label,
+                    style: TextStyle(
+                      fontSize: 15,
+                      color: widget.checked ? color : color.withValues(alpha: 0.72),
+                    ),
                   ),
                 ),
               ],
@@ -3652,7 +3700,9 @@ class _DialogActionTileState extends State<_DialogActionTile>
 class _SettingsDialog extends StatefulWidget {
   final LibraryBrowseViewModel vm;
 
-  const _SettingsDialog({required this.vm});
+  final String libraryId;
+
+  const _SettingsDialog({required this.vm, required this.libraryId});
 
   @override
   State<_SettingsDialog> createState() => _SettingsDialogState();
@@ -3679,6 +3729,7 @@ class _SettingsDialogState extends State<_SettingsDialog> {
   Widget build(BuildContext context) {
     final vm = widget.vm;
     final l10n = AppLocalizations.of(context);
+    final usesList = usesMovieList(vm, widget.libraryId);
     final surfaceColor = AppColorScheme.surface.withValues(alpha: 0.92);
     final onSurface = AppColorScheme.onSurface;
     final dividerColor = onSurface.withValues(alpha: 0.12);
@@ -3712,29 +3763,50 @@ class _SettingsDialogState extends State<_SettingsDialog> {
                 ),
               ),
             ),
-            Divider(color: dividerColor),
-            Padding(
-              padding: const EdgeInsets.fromLTRB(24, 12, 24, 4),
-              child: Text(
-                l10n.scrollDirection,
-                style: TextStyle(
-                  fontSize: 13,
-                  fontWeight: FontWeight.w500,
-                  color: sectionColor,
+            if (vm.isMovieLibrary)
+              MovieListSettings(
+                libraryId: widget.libraryId,
+                onChanged: _rebuild,
+                radioTile: (label, selected, onTap) => _DialogRadioTile(
+                  label: label,
+                  selected: selected,
+                  onTap: onTap,
+                  accent: _jellyfinBlue,
+                  onSurface: onSurface,
+                ),
+                checkboxTile: (label, checked, onTap) => _DialogCheckboxTile(
+                  label: label,
+                  checked: checked,
+                  onTap: onTap,
+                  accent: _jellyfinBlue,
+                  onSurface: onSurface,
                 ),
               ),
-            ),
-            _scrollDirectionRadioTile(
-              vm,
-              LibraryScrollDirection.vertical,
-              l10n.scrollDirectionVertical,
-            ),
-            _scrollDirectionRadioTile(
-              vm,
-              LibraryScrollDirection.horizontal,
-              l10n.scrollDirectionHorizontal,
-            ),
-            if (!vm.isPlaylistBrowse) ...[
+            if (!usesList) ...[
+              Divider(color: dividerColor),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(24, 12, 24, 4),
+                child: Text(
+                  l10n.scrollDirection,
+                  style: TextStyle(
+                    fontSize: 13,
+                    fontWeight: FontWeight.w500,
+                    color: sectionColor,
+                  ),
+                ),
+              ),
+              _scrollDirectionRadioTile(
+                vm,
+                LibraryScrollDirection.vertical,
+                l10n.scrollDirectionVertical,
+              ),
+              _scrollDirectionRadioTile(
+                vm,
+                LibraryScrollDirection.horizontal,
+                l10n.scrollDirectionHorizontal,
+              ),
+            ],
+            if (!vm.isPlaylistBrowse && !usesList) ...[
               Divider(color: dividerColor),
               Padding(
                 padding: const EdgeInsets.fromLTRB(24, 12, 24, 4),
@@ -3750,7 +3822,7 @@ class _SettingsDialogState extends State<_SettingsDialog> {
               for (final type in ImageType.values) _settingsRadioTile(vm, type),
               Divider(color: dividerColor),
             ],
-            if (vm.imageType != ImageType.banner) ...[
+            if (vm.imageType != ImageType.banner && !usesList) ...[
               Padding(
                 padding: const EdgeInsets.fromLTRB(24, 12, 24, 4),
                 child: Text(

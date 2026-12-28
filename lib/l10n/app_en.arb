@@ -21113,5 +21113,49 @@
     "audioRedetectSubtitle": "Re-run audio detection and reset to the recommended settings.",
     "@audioRedetectSubtitle": {
         "description": "Audio settings: subtitle of the re-detect tile"
+    },
+    "movieListLayoutGrid": "Grid",
+    "@movieListLayoutGrid": {
+        "description": "Library display dialog: shows the movies as posters"
+    },
+    "movieListLayoutList": "List",
+    "@movieListLayoutList": {
+        "description": "Library display dialog: shows the movies as a list of titles"
+    },
+    "movieListSummary": "Summary Position",
+    "@movieListSummary": {
+        "description": "Library display dialog: where the movie list shows the selected movie's summary"
+    },
+    "movieListSummaryBottom": "Bottom",
+    "@movieListSummaryBottom": {
+        "description": "Library display dialog: the summary is under the movie list"
+    },
+    "movieListSummaryRight": "Right",
+    "@movieListSummaryRight": {
+        "description": "Library display dialog: the summary is to the right of the movie list"
+    },
+    "movieListInfo": "Information",
+    "@movieListInfo": {
+        "description": "Library display dialog: heading over the details each movie list row can show"
+    },
+    "movieListYear": "Year",
+    "@movieListYear": {
+        "description": "Movie list detail: production year"
+    },
+    "movieListAgeRating": "Age Rating",
+    "@movieListAgeRating": {
+        "description": "Movie list detail: parental rating such as PG-13"
+    },
+    "movieListWatchedStatus": "Watched Status",
+    "@movieListWatchedStatus": {
+        "description": "Movie list detail: whether the movie has been watched"
+    },
+    "movieListLookupNote": "IMDb and Rotten Tomatoes audience scores need the Moonfin server plugin with an MDBList key, and Additional Ratings turned on.",
+    "@movieListLookupNote": {
+        "description": "Library display dialog: note under the details each movie list row can show"
+    },
+    "movieListNoSummary": "No summary available.",
+    "@movieListNoSummary": {
+        "description": "Movie list: shown when the selected movie has no summary"
     }
 }
