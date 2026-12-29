@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Завантаження/Moonfin — видимі для інших програм",
+    "downloadsVisibleToOtherApps": "Завантаження/Media M8 — видимі для інших програм",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Завантажені мультимедійні файли будуть збережені в розділі Downloads/Moonfin на вашому пристрої. Ці файли будуть видимі для інших програм, наприклад для вашої галереї чи музичного плеєра.\n\nІснуючі завантаження залишаться в поточному місці.",
+    "saveToDownloadsFolderDescription": "Завантажені мультимедійні файли будуть збережені в розділі Downloads/Media M8 на вашому пристрої. Ці файли будуть видимі для інших програм, наприклад для вашої галереї чи музичного плеєра.\n\nІснуючі завантаження залишаться в поточному місці.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Ліцензії",
     "settingsOpenSourceLicenseNotices": "Повідомлення про ліцензію на відкрите програмне забезпечення",
     "settingsPrivacyPolicy": "Політика конфіденційності",
-    "settingsPrivacyPolicySubtitle": "Як Moonfin обробляє ваші дані",
+    "settingsPrivacyPolicySubtitle": "Як Media M8 обробляє ваші дані",
     "settingsCheckForUpdates": "Перевірте наявність оновлень",
-    "settingsCheckForUpdatesSubtitle": "Перевірте останню версію Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Перевірте останню версію Media M8",
     "settingsPoweredByFlutter": "Технологія Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# ліцензійне повідомлення} few {# ліцензійні повідомлення} many {# ліцензійних повідомлень} other {# ліцензійного повідомлення}}",
     "@settingsLicenseNoticesCount": {

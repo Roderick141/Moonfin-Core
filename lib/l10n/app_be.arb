@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Спампоўкі/Moonfin — бачныя іншым праграмам",
+    "downloadsVisibleToOtherApps": "Спампоўкі/Media M8 — бачныя іншым праграмам",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Спампаваныя мультымедыя будуць захаваны ў Downloads/Moonfin на вашай прыладзе. Гэтыя файлы будуць бачныя для іншых праграм, такіх як галерэя або музычны прайгравальнік.\n\nІснуючыя спампоўкі застануцца ў іх бягучым месцы.",
+    "saveToDownloadsFolderDescription": "Спампаваныя мультымедыя будуць захаваны ў Downloads/Media M8 на вашай прыладзе. Гэтыя файлы будуць бачныя для іншых праграм, такіх як галерэя або музычны прайгравальнік.\n\nІснуючыя спампоўкі застануцца ў іх бягучым месцы.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Ліцэнзіі",
     "settingsOpenSourceLicenseNotices": "Паведамленні аб ліцэнзіі з адкрытым зыходным кодам",
     "settingsPrivacyPolicy": "Палітыка прыватнасці",
-    "settingsPrivacyPolicySubtitle": "Як Moonfin апрацоўвае вашы дадзеныя",
+    "settingsPrivacyPolicySubtitle": "Як Media M8 апрацоўвае вашы дадзеныя",
     "settingsCheckForUpdates": "Праверце наяўнасць абнаўленняў",
-    "settingsCheckForUpdatesSubtitle": "Праверце апошнюю версію Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Праверце апошнюю версію Media M8",
     "settingsPoweredByFlutter": "Працуе на Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# ліцэнзійная заўвага} few {# ліцэнзійныя заўвагі} many {# ліцэнзійных заўваг} other {# ліцэнзійнай заўвагі}}",
     "@settingsLicenseNoticesCount": {

@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Изтегляния/Moonfin — видими за други приложения",
+    "downloadsVisibleToOtherApps": "Изтегляния/Media M8 — видими за други приложения",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Изтеглените медии ще бъдат запазени в Downloads/Moonfin на вашето устройство. Тези файлове ще бъдат видими за други приложения, като вашата галерия или музикален плейър.\n\nСъществуващите изтегляния ще останат в текущото си местоположение.",
+    "saveToDownloadsFolderDescription": "Изтеглените медии ще бъдат запазени в Downloads/Media M8 на вашето устройство. Тези файлове ще бъдат видими за други приложения, като вашата галерия или музикален плейър.\n\nСъществуващите изтегляния ще останат в текущото си местоположение.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Лицензи",
     "settingsOpenSourceLicenseNotices": "Бележки за лиценз с отворен код",
     "settingsPrivacyPolicy": "Политика за поверителност",
-    "settingsPrivacyPolicySubtitle": "Как Moonfin обработва вашите данни",
+    "settingsPrivacyPolicySubtitle": "Как Media M8 обработва вашите данни",
     "settingsCheckForUpdates": "Проверете за актуализации",
-    "settingsCheckForUpdatesSubtitle": "Проверете за най-новата Moonfin версия",
+    "settingsCheckForUpdatesSubtitle": "Проверете за най-новата Media M8 версия",
     "settingsPoweredByFlutter": "Осъществено от Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# лицензионно известие} other {# лицензионни известия}}",
     "@settingsLicenseNoticesCount": {

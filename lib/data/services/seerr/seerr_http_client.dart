@@ -965,7 +965,7 @@ class SeerrHttpClient {
     _requireSuccess(response, 'moonfinLogin');
     final result = MoonfinLoginResponse.fromJson(response.data as Map<String, dynamic>);
     if (!result.success) {
-      throw Exception(result.error ?? 'Moonfin login failed');
+      throw Exception(result.error ?? 'Media M8 login failed');
     }
     return result;
   }

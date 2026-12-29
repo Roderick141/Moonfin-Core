@@ -5013,7 +5013,7 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get downloadsVisibleToOtherApps =>
-      'Atsisiuntimai / Moonfin – matoma kitoms programoms';
+      'Atsisiuntimai / Media M8 – matoma kitoms programoms';
 
   @override
   String get dangerZone => 'Pavojaus zona';
@@ -5043,7 +5043,7 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get saveToDownloadsFolderDescription =>
-      'Atsisiųsta medija bus išsaugota jūsų įrenginio aplanke „Atsisiuntimai/Moonfin“. Šiuos failus matys kitos programos, pvz., galerija ar muzikos leistuvas.\n\nEsami atsisiuntimai liks dabartinėje vietoje.';
+      'Atsisiųsta medija bus išsaugota jūsų įrenginio aplanke „Atsisiuntimai/Media M8“. Šiuos failus matys kitos programos, pvz., galerija ar muzikos leistuvas.\n\nEsami atsisiuntimai liks dabartinėje vietoje.';
 
   @override
   String get transcodingTimeRemainingUnavailable =>
@@ -12891,14 +12891,14 @@ class AppLocalizationsLt extends AppLocalizations {
 
   @override
   String get settingsPrivacyPolicySubtitle =>
-      'Kaip Moonfin tvarko jūsų duomenis';
+      'Kaip Media M8 tvarko jūsų duomenis';
 
   @override
   String get settingsCheckForUpdates => 'Patikrinti, ar nėra atnaujinimų';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'Patikrinti naujausią Moonfin leidimą';
+      'Patikrinti naujausią Media M8 leidimą';
 
   @override
   String get settingsBoth => 'Abu';
@@ -20688,4 +20688,38 @@ class AppLocalizationsLt extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'Re-run audio detection and reset to the recommended settings.';
+
+  @override
+  String get movieListLayoutGrid => 'Grid';
+
+  @override
+  String get movieListLayoutList => 'List';
+
+  @override
+  String get movieListSummary => 'Summary Position';
+
+  @override
+  String get movieListSummaryBottom => 'Bottom';
+
+  @override
+  String get movieListSummaryRight => 'Right';
+
+  @override
+  String get movieListInfo => 'Information';
+
+  @override
+  String get movieListYear => 'Year';
+
+  @override
+  String get movieListAgeRating => 'Age Rating';
+
+  @override
+  String get movieListWatchedStatus => 'Watched Status';
+
+  @override
+  String get movieListLookupNote =>
+      'IMDb and Rotten Tomatoes audience scores need the Media M8 server plugin with an MDBList key, and Additional Ratings turned on.';
+
+  @override
+  String get movieListNoSummary => 'No summary available.';
 }

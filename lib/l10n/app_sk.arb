@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Downloads/Moonfin — viditeľné pre ostatné aplikácie",
+    "downloadsVisibleToOtherApps": "Downloads/Media M8 — viditeľné pre ostatné aplikácie",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Stiahnuté médiá sa uložia do priečinka Downloads/Moonfin na vašom zariadení. Tieto súbory budú viditeľné pre iné aplikácie, ako je vaša galéria alebo hudobný prehrávač.\n\nExistujúce stiahnuté súbory zostanú na svojom aktuálnom mieste.",
+    "saveToDownloadsFolderDescription": "Stiahnuté médiá sa uložia do priečinka Downloads/Media M8 na vašom zariadení. Tieto súbory budú viditeľné pre iné aplikácie, ako je vaša galéria alebo hudobný prehrávač.\n\nExistujúce stiahnuté súbory zostanú na svojom aktuálnom mieste.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Licencie",
     "settingsOpenSourceLicenseNotices": "Oznámenia o licencii s otvoreným zdrojom",
     "settingsPrivacyPolicy": "Zásady ochrany osobných údajov",
-    "settingsPrivacyPolicySubtitle": "Ako Moonfin narába s vašimi údajmi",
+    "settingsPrivacyPolicySubtitle": "Ako Media M8 narába s vašimi údajmi",
     "settingsCheckForUpdates": "Skontrolujte aktualizácie",
-    "settingsCheckForUpdatesSubtitle": "Pozrite si najnovšie vydanie Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Pozrite si najnovšie vydanie Media M8",
     "settingsPoweredByFlutter": "Beží na Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# licenčné oznámenie} few {# licenčné oznámenia} many {# licenčného oznámenia} other {# licenčných oznámení}}",
     "@settingsLicenseNoticesCount": {

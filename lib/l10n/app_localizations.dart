@@ -8770,7 +8770,7 @@ abstract class AppLocalizations {
   /// Description for downloads folder visibility
   ///
   /// In en, this message translates to:
-  /// **'Downloads/Moonfin — visible to other apps'**
+  /// **'Downloads/Media M8 — visible to other apps'**
   String get downloadsVisibleToOtherApps;
 
   /// Section title for dangerous actions
@@ -8824,7 +8824,7 @@ abstract class AppLocalizations {
   /// Description for saving to downloads folder
   ///
   /// In en, this message translates to:
-  /// **'Downloaded media will be saved to Downloads/Moonfin on your device. These files will be visible to other apps such as your gallery or music player.\n\nExisting downloads will remain in their current location.'**
+  /// **'Downloaded media will be saved to Downloads/Media M8 on your device. These files will be visible to other apps such as your gallery or music player.\n\nExisting downloads will remain in their current location.'**
   String get saveToDownloadsFolderDescription;
 
   /// Notice shown below downloading text when downloading a transcoded stream
@@ -22390,7 +22390,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsPrivacyPolicySubtitle.
   ///
   /// In en, this message translates to:
-  /// **'How Moonfin handles your data'**
+  /// **'How Media M8 handles your data'**
   String get settingsPrivacyPolicySubtitle;
 
   /// No description provided for @settingsCheckForUpdates.
@@ -22402,7 +22402,7 @@ abstract class AppLocalizations {
   /// No description provided for @settingsCheckForUpdatesSubtitle.
   ///
   /// In en, this message translates to:
-  /// **'Check for the latest Moonfin release'**
+  /// **'Check for the latest Media M8 release'**
   String get settingsCheckForUpdatesSubtitle;
 
   /// Option label to show both progress bar and countdown timer on media segment countdown overlay
@@ -35152,6 +35152,72 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Re-run audio detection and reset to the recommended settings.'**
   String get audioRedetectSubtitle;
+
+  /// Library display dialog: shows the movies as posters
+  ///
+  /// In en, this message translates to:
+  /// **'Grid'**
+  String get movieListLayoutGrid;
+
+  /// Library display dialog: shows the movies as a list of titles
+  ///
+  /// In en, this message translates to:
+  /// **'List'**
+  String get movieListLayoutList;
+
+  /// Library display dialog: where the movie list shows the selected movie's summary
+  ///
+  /// In en, this message translates to:
+  /// **'Summary Position'**
+  String get movieListSummary;
+
+  /// Library display dialog: the summary is under the movie list
+  ///
+  /// In en, this message translates to:
+  /// **'Bottom'**
+  String get movieListSummaryBottom;
+
+  /// Library display dialog: the summary is to the right of the movie list
+  ///
+  /// In en, this message translates to:
+  /// **'Right'**
+  String get movieListSummaryRight;
+
+  /// Library display dialog: heading over the details each movie list row can show
+  ///
+  /// In en, this message translates to:
+  /// **'Information'**
+  String get movieListInfo;
+
+  /// Movie list detail: production year
+  ///
+  /// In en, this message translates to:
+  /// **'Year'**
+  String get movieListYear;
+
+  /// Movie list detail: parental rating such as PG-13
+  ///
+  /// In en, this message translates to:
+  /// **'Age Rating'**
+  String get movieListAgeRating;
+
+  /// Movie list detail: whether the movie has been watched
+  ///
+  /// In en, this message translates to:
+  /// **'Watched Status'**
+  String get movieListWatchedStatus;
+
+  /// Library display dialog: note under the details each movie list row can show
+  ///
+  /// In en, this message translates to:
+  /// **'IMDb and Rotten Tomatoes audience scores need the Media M8 server plugin with an MDBList key, and Additional Ratings turned on.'**
+  String get movieListLookupNote;
+
+  /// Movie list: shown when the selected movie has no summary
+  ///
+  /// In en, this message translates to:
+  /// **'No summary available.'**
+  String get movieListNoSummary;
 }
 
 class _AppLocalizationsDelegate

@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Преземања/Moonfin — видливи за други апликации",
+    "downloadsVisibleToOtherApps": "Преземања/Media M8 — видливи за други апликации",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Преземените медиуми ќе се зачуваат во Downloads/Moonfin на вашиот уред. Овие датотеки ќе бидат видливи за други апликации како што се вашата галерија или музички плеер.\n\nПостојните преземања ќе останат на нивната моментална локација.",
+    "saveToDownloadsFolderDescription": "Преземените медиуми ќе се зачуваат во Downloads/Media M8 на вашиот уред. Овие датотеки ќе бидат видливи за други апликации како што се вашата галерија или музички плеер.\n\nПостојните преземања ќе останат на нивната моментална локација.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Лиценци",
     "settingsOpenSourceLicenseNotices": "Известувања за лиценци со отворен код",
     "settingsPrivacyPolicy": "Политика за приватност",
-    "settingsPrivacyPolicySubtitle": "Како Moonfin се справува со вашите податоци",
+    "settingsPrivacyPolicySubtitle": "Како Media M8 се справува со вашите податоци",
     "settingsCheckForUpdates": "Проверете дали има ажурирања",
-    "settingsCheckForUpdatesSubtitle": "Проверете за најновото издание на Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Проверете за најновото издание на Media M8",
     "settingsPoweredByFlutter": "Овозможено од Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# лиценцно известување} other {# лиценцни известувања}}",
     "@settingsLicenseNoticesCount": {

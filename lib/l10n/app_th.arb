@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Downloads/Moonfin — มองเห็นได้โดยแอปอื่น",
+    "downloadsVisibleToOtherApps": "Downloads/Media M8 — มองเห็นได้โดยแอปอื่น",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "สื่อที่ดาวน์โหลดจะถูกบันทึกไว้ใน Downloads/Moonfin บนอุปกรณ์ของคุณ ไฟล์เหล่านี้จะปรากฏแก่แอปอื่นๆ เช่น แกลเลอรีหรือเครื่องเล่นเพลงของคุณ\n\nการดาวน์โหลดที่มีอยู่จะยังคงอยู่ในตำแหน่งปัจจุบัน",
+    "saveToDownloadsFolderDescription": "สื่อที่ดาวน์โหลดจะถูกบันทึกไว้ใน Downloads/Media M8 บนอุปกรณ์ของคุณ ไฟล์เหล่านี้จะปรากฏแก่แอปอื่นๆ เช่น แกลเลอรีหรือเครื่องเล่นเพลงของคุณ\n\nการดาวน์โหลดที่มีอยู่จะยังคงอยู่ในตำแหน่งปัจจุบัน",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "ใบอนุญาต",
     "settingsOpenSourceLicenseNotices": "ประกาศเกี่ยวกับใบอนุญาตโอเพ่นซอร์ส",
     "settingsPrivacyPolicy": "นโยบายความเป็นส่วนตัว",
-    "settingsPrivacyPolicySubtitle": "Moonfin จัดการข้อมูลของคุณอย่างไร",
+    "settingsPrivacyPolicySubtitle": "Media M8 จัดการข้อมูลของคุณอย่างไร",
     "settingsCheckForUpdates": "ตรวจสอบการอัปเดต",
-    "settingsCheckForUpdatesSubtitle": "ตรวจสอบ Moonfin รุ่นล่าสุด",
+    "settingsCheckForUpdatesSubtitle": "ตรวจสอบ Media M8 รุ่นล่าสุด",
     "settingsPoweredByFlutter": "ขับเคลื่อนโดยกระพือ",
     "settingsLicenseNoticesCount": "{count, plural, one {ประกาศลิขสิทธิ์ # รายการ} other {ประกาศลิขสิทธิ์ # รายการ}}",
     "@settingsLicenseNoticesCount": {

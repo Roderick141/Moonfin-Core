@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Prenosi/Moonfin — vidno drugim aplikacijam",
+    "downloadsVisibleToOtherApps": "Prenosi/Media M8 — vidno drugim aplikacijam",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Prenesena predstavnost bo shranjena v Prenosi/Moonfin v vaši napravi. Te datoteke bodo vidne drugim aplikacijam, kot je vaša galerija ali predvajalnik glasbe.\n\nObstoječi prenosi bodo ostali na trenutni lokaciji.",
+    "saveToDownloadsFolderDescription": "Prenesena predstavnost bo shranjena v Prenosi/Media M8 v vaši napravi. Te datoteke bodo vidne drugim aplikacijam, kot je vaša galerija ali predvajalnik glasbe.\n\nObstoječi prenosi bodo ostali na trenutni lokaciji.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Licence",
     "settingsOpenSourceLicenseNotices": "Obvestila o odprtokodnih licencah",
     "settingsPrivacyPolicy": "Politika zasebnosti",
-    "settingsPrivacyPolicySubtitle": "Kako Moonfin ravna z vašimi podatki",
+    "settingsPrivacyPolicySubtitle": "Kako Media M8 ravna z vašimi podatki",
     "settingsCheckForUpdates": "Preverite posodobitve",
-    "settingsCheckForUpdatesSubtitle": "Preverite najnovejšo izdajo Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Preverite najnovejšo izdajo Media M8",
     "settingsPoweredByFlutter": "Poganja Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# licenčno obvestilo} two {# licenčni obvestili} few {# licenčna obvestila} other {# licenčnih obvestil}}",
     "@settingsLicenseNoticesCount": {

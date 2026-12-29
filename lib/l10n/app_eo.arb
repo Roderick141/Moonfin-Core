@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Elŝutoj/Moonfin - videbla por aliaj programoj",
+    "downloadsVisibleToOtherApps": "Elŝutoj/Media M8 - videbla por aliaj programoj",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Elŝutitaj amaskomunikiloj estos konservitaj al Elŝutoj/Moonfin en via aparato. Ĉi tiuj dosieroj estos videblaj por aliaj programoj kiel via galerio aŭ muzikludanto.\n\nEkzistantaj elŝutoj restos en sia nuna loko.",
+    "saveToDownloadsFolderDescription": "Elŝutitaj amaskomunikiloj estos konservitaj al Elŝutoj/Media M8 en via aparato. Ĉi tiuj dosieroj estos videblaj por aliaj programoj kiel via galerio aŭ muzikludanto.\n\nEkzistantaj elŝutoj restos en sia nuna loko.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Licencoj",
     "settingsOpenSourceLicenseNotices": "Malfermfontaj licencaj avizoj",
     "settingsPrivacyPolicy": "Privateca Politiko",
-    "settingsPrivacyPolicySubtitle": "Kiel Moonfin pritraktas viajn datumojn",
+    "settingsPrivacyPolicySubtitle": "Kiel Media M8 pritraktas viajn datumojn",
     "settingsCheckForUpdates": "Kontrolu ĝisdatigojn",
-    "settingsCheckForUpdatesSubtitle": "Kontrolu la plej novan eldonon de Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Kontrolu la plej novan eldonon de Media M8",
     "settingsPoweredByFlutter": "Funkciigita de Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# licencavizo} other {# licencavizoj}}",
     "@settingsLicenseNoticesCount": {

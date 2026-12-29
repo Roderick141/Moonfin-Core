@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Allalaadimised/Moonfin – nähtav teistele rakendustele",
+    "downloadsVisibleToOtherApps": "Allalaadimised/Media M8 – nähtav teistele rakendustele",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Allalaaditud meedium salvestatakse teie seadme kausta Allalaadimised/Moonfin. Need failid on nähtavad teistele rakendustele, nagu teie galerii või muusikapleier.\n\nOlemasolevad allalaadimised jäävad oma praegusesse asukohta.",
+    "saveToDownloadsFolderDescription": "Allalaaditud meedium salvestatakse teie seadme kausta Allalaadimised/Media M8. Need failid on nähtavad teistele rakendustele, nagu teie galerii või muusikapleier.\n\nOlemasolevad allalaadimised jäävad oma praegusesse asukohta.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Litsentsid",
     "settingsOpenSourceLicenseNotices": "Avatud lähtekoodiga litsentsi teatised",
     "settingsPrivacyPolicy": "Privaatsuspoliitika",
-    "settingsPrivacyPolicySubtitle": "Kuidas Moonfin teie andmeid käsitleb",
+    "settingsPrivacyPolicySubtitle": "Kuidas Media M8 teie andmeid käsitleb",
     "settingsCheckForUpdates": "Kontrollige värskendusi",
-    "settingsCheckForUpdatesSubtitle": "Kontrollige uusimat Moonfini väljaannet",
+    "settingsCheckForUpdatesSubtitle": "Kontrollige uusimat Media M8-i väljaannet",
     "settingsPoweredByFlutter": "Töötab Flutteri baasil",
     "settingsLicenseNoticesCount": "{count, plural, one {# litsentsiteade} other {# litsentsiteadet}}",
     "@settingsLicenseNoticesCount": {

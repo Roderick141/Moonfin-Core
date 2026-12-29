@@ -3253,7 +3253,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "İndirilenler/Moonfin — diğer uygulamalar tarafından görülebilir",
+    "downloadsVisibleToOtherApps": "İndirilenler/Media M8 — diğer uygulamalar tarafından görülebilir",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3289,7 +3289,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "İndirilen medya cihazınızda İndirilenler/Moonfin klasörüne kaydedilecektir. Bu dosyalar galeriniz veya müzik çalarınız gibi diğer uygulamalar tarafından görülebilecektir.\n\nMevcut indirilenler mevcut konumlarında kalacaktır.",
+    "saveToDownloadsFolderDescription": "İndirilen medya cihazınızda İndirilenler/Media M8 klasörüne kaydedilecektir. Bu dosyalar galeriniz veya müzik çalarınız gibi diğer uygulamalar tarafından görülebilecektir.\n\nMevcut indirilenler mevcut konumlarında kalacaktır.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6535,9 +6535,9 @@
     "settingsLicenses": "Lisanslar",
     "settingsOpenSourceLicenseNotices": "Açık kaynak lisans bildirimleri",
     "settingsPrivacyPolicy": "Gizlilik Politikası",
-    "settingsPrivacyPolicySubtitle": "Moonfin verilerinizi nasıl işler",
+    "settingsPrivacyPolicySubtitle": "Media M8 verilerinizi nasıl işler",
     "settingsCheckForUpdates": "Güncellemeleri Kontrol Et",
-    "settingsCheckForUpdatesSubtitle": "En son Moonfin sürümünü kontrol edin",
+    "settingsCheckForUpdatesSubtitle": "En son Media M8 sürümünü kontrol edin",
     "settingsPoweredByFlutter": "Flutter tarafından desteklenmektedir",
     "settingsLicenseNoticesCount": "{count, plural, one {# lisans bildirimi} other {# lisans bildirimi}}",
     "@settingsLicenseNoticesCount": {

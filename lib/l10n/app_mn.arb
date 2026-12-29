@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Татаж авах/Moonfin — бусад апп-д харагдана",
+    "downloadsVisibleToOtherApps": "Татаж авах/Media M8 — бусад апп-д харагдана",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Татаж авсан медиа таны төхөөрөмж дээрх Татаж авсан файлууд/Moonfin хэсэгт хадгалагдах болно. Эдгээр файлууд нь таны галерей эсвэл хөгжим тоглуулагч зэрэг бусад програмуудад харагдах болно.\n\nОдоо байгаа татан авалтууд одоогийн байршилдаа хэвээр үлдэнэ.",
+    "saveToDownloadsFolderDescription": "Татаж авсан медиа таны төхөөрөмж дээрх Татаж авсан файлууд/Media M8 хэсэгт хадгалагдах болно. Эдгээр файлууд нь таны галерей эсвэл хөгжим тоглуулагч зэрэг бусад програмуудад харагдах болно.\n\nОдоо байгаа татан авалтууд одоогийн байршилдаа хэвээр үлдэнэ.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Лицензүүд",
     "settingsOpenSourceLicenseNotices": "Нээлттэй эхийн лицензийн мэдэгдэл",
     "settingsPrivacyPolicy": "Нууцлалын бодлого",
-    "settingsPrivacyPolicySubtitle": "Moonfin таны өгөгдлийг хэрхэн зохицуулдаг вэ",
+    "settingsPrivacyPolicySubtitle": "Media M8 таны өгөгдлийг хэрхэн зохицуулдаг вэ",
     "settingsCheckForUpdates": "Шинэчлэлтүүдийг шалгана уу",
-    "settingsCheckForUpdatesSubtitle": "Хамгийн сүүлийн үеийн Moonfin хувилбарыг шалгана уу",
+    "settingsCheckForUpdatesSubtitle": "Хамгийн сүүлийн үеийн Media M8 хувилбарыг шалгана уу",
     "settingsPoweredByFlutter": "Flutter-ээр дэмжигдсэн",
     "settingsLicenseNoticesCount": "{count, plural, one {# лицензийн мэдэгдэл} other {# лицензийн мэдэгдэл}}",
     "@settingsLicenseNoticesCount": {

@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Vipakuliwa/Moonfin — inaonekana kwa programu zingine",
+    "downloadsVisibleToOtherApps": "Vipakuliwa/Media M8 — inaonekana kwa programu zingine",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Midia iliyopakuliwa itahifadhiwa kwenye Vipakuliwa/Moonfin kwenye kifaa chako. Faili hizi zitaonekana kwa programu zingine kama vile ghala yako au kicheza muziki.\n\nVipakuliwa vilivyopo vitasalia katika eneo vilipo sasa.",
+    "saveToDownloadsFolderDescription": "Midia iliyopakuliwa itahifadhiwa kwenye Vipakuliwa/Media M8 kwenye kifaa chako. Faili hizi zitaonekana kwa programu zingine kama vile ghala yako au kicheza muziki.\n\nVipakuliwa vilivyopo vitasalia katika eneo vilipo sasa.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Leseni",
     "settingsOpenSourceLicenseNotices": "Notisi za leseni ya chanzo huria",
     "settingsPrivacyPolicy": "Sera ya Faragha",
-    "settingsPrivacyPolicySubtitle": "Jinsi Moonfin hushughulikia data yako",
+    "settingsPrivacyPolicySubtitle": "Jinsi Media M8 hushughulikia data yako",
     "settingsCheckForUpdates": "Angalia Usasisho",
-    "settingsCheckForUpdatesSubtitle": "Angalia toleo jipya zaidi la Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Angalia toleo jipya zaidi la Media M8",
     "settingsPoweredByFlutter": "Inaendeshwa na Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {ilani # ya leseni} other {ilani # za leseni}}",
     "@settingsLicenseNoticesCount": {

@@ -10,14 +10,10 @@ import re
 
 NAME = "Media M8"
 
-# These name the upstream project, its server repo or a real folder on disk.
+# A link to the upstream project, and its donation text, which nothing shows.
 KEEP_KEYS = {
     "sourceCodeUrl",
-    "downloadsVisibleToOtherApps",
-    "saveToDownloadsFolderDescription",
     "settingsSupportMoonfin",
-    "settingsPrivacyPolicySubtitle",
-    "settingsCheckForUpdatesSubtitle",
 }
 
 # M8 is read "mate", which ends in a vowel, so Korean particles change.
@@ -34,6 +30,13 @@ def rename(text, locale):
             lambda m: NAME + KOREAN[m[1]],
             text,
         )
+    if locale == "sr":
+        # Serbian spells the name out in Cyrillic.
+        text = re.sub(
+            r"Мунфин([а-я]*)",
+            lambda m: f"{NAME}-{m[1]}" if m[1] else NAME,
+            text,
+        )
     joiner = ":" if locale == "fi" else "-"
     # A case ending glued to the name reads better set apart: Moonfinu, M8-u.
     # Latin only, since other scripts already stand out from the name.
@@ -42,7 +45,11 @@ def rename(text, locale):
         lambda m: f"{NAME}{joiner}{m[1]}",
         text,
     )
-    return re.sub(r"[Mm]oonfin", NAME, text)
+    text = re.sub(r"[Mm]oonfin", NAME, text)
+    if locale == "sr":
+        # It also gives the Latin name in brackets, now a repeat.
+        text = re.sub(rf"({NAME}\S*) \({NAME}\)", r"\1", text)
+    return text
 
 
 def main():

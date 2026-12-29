@@ -91,7 +91,7 @@ class KidsAskApi {
 
   Future<KidsAskState> _call(String method, String path, [Object? body]) async {
     final ep = await moonbaseEndpoint(_client, _dio);
-    if (ep == null) throw StateError('This server has no Moonfin plugin');
+    if (ep == null) throw StateError('This server has no Media M8 plugin');
     try {
       final response = await _dio.request<Object?>(
         '${ep.base}/Moonfin/Notifications/KidsAsk$path',

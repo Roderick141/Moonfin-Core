@@ -861,7 +861,7 @@ class SiloItemsApi
     }
     final item = siloItemToBaseItemDto(json, images: images);
     if (item == null) {
-      throw StateError('Silo item $itemId has a type Moonfin cannot show');
+      throw StateError('Silo item $itemId has a type Media M8 cannot show');
     }
     _rememberSeries(item);
     if (item['Type'] == 'Episode' && item['SeasonId'] == null) {

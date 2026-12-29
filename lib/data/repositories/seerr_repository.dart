@@ -441,7 +441,7 @@ class SeerrRepository {
     final client = _httpClient;
     if (client == null) {
       throw StateError(
-        'Moonfin plugin proxy unavailable (no active Jellyfin session)',
+        'Media M8 plugin proxy unavailable (no active Jellyfin session)',
       );
     }
 

@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "ডাউনলোড/Moonfin — অন্যান্য অ্যাপে দৃশ্যমান",
+    "downloadsVisibleToOtherApps": "ডাউনলোড/Media M8 — অন্যান্য অ্যাপে দৃশ্যমান",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "ডাউনলোড করা মিডিয়া আপনার ডিভাইসে ডাউনলোড/Moonfin এ সংরক্ষণ করা হবে। এই ফাইলগুলি অন্যান্য অ্যাপ যেমন আপনার গ্যালারি বা মিউজিক প্লেয়ারে দৃশ্যমান হবে।\n\nবিদ্যমান ডাউনলোডগুলি তাদের বর্তমান অবস্থানে থাকবে৷",
+    "saveToDownloadsFolderDescription": "ডাউনলোড করা মিডিয়া আপনার ডিভাইসে ডাউনলোড/Media M8 এ সংরক্ষণ করা হবে। এই ফাইলগুলি অন্যান্য অ্যাপ যেমন আপনার গ্যালারি বা মিউজিক প্লেয়ারে দৃশ্যমান হবে।\n\nবিদ্যমান ডাউনলোডগুলি তাদের বর্তমান অবস্থানে থাকবে৷",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "লাইসেন্স",
     "settingsOpenSourceLicenseNotices": "ওপেন সোর্স লাইসেন্স বিজ্ঞপ্তি",
     "settingsPrivacyPolicy": "গোপনীয়তা নীতি",
-    "settingsPrivacyPolicySubtitle": "Moonfin কীভাবে আপনার ডেটা পরিচালনা করে",
+    "settingsPrivacyPolicySubtitle": "Media M8 কীভাবে আপনার ডেটা পরিচালনা করে",
     "settingsCheckForUpdates": "আপডেটের জন্য চেক করুন",
-    "settingsCheckForUpdatesSubtitle": "সর্বশেষ Moonfin রিলিজের জন্য চেক করুন",
+    "settingsCheckForUpdatesSubtitle": "সর্বশেষ Media M8 রিলিজের জন্য চেক করুন",
     "settingsPoweredByFlutter": "ফ্লটার দ্বারা চালিত",
     "settingsLicenseNoticesCount": "{count, plural, one {# লাইসেন্স নোটিশ} other {# লাইসেন্স নোটিশ}}",
     "@settingsLicenseNoticesCount": {

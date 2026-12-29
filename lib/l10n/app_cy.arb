@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Lawrlwythiadau / Moonfin - yn weladwy i apiau eraill",
+    "downloadsVisibleToOtherApps": "Lawrlwythiadau / Media M8 - yn weladwy i apiau eraill",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Bydd cyfryngau wedi'u lawrlwytho yn cael eu cadw i Lawrlwythiadau / Moonfin ar eich dyfais. Bydd y ffeiliau hyn yn weladwy i apiau eraill fel eich oriel neu chwaraewr cerddoriaeth.\n\nBydd lawrlwythiadau presennol yn aros yn eu lleoliad presennol.",
+    "saveToDownloadsFolderDescription": "Bydd cyfryngau wedi'u lawrlwytho yn cael eu cadw i Lawrlwythiadau / Media M8 ar eich dyfais. Bydd y ffeiliau hyn yn weladwy i apiau eraill fel eich oriel neu chwaraewr cerddoriaeth.\n\nBydd lawrlwythiadau presennol yn aros yn eu lleoliad presennol.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Trwyddedau",
     "settingsOpenSourceLicenseNotices": "Hysbysiadau trwydded ffynhonnell agored",
     "settingsPrivacyPolicy": "Polisi Preifatrwydd",
-    "settingsPrivacyPolicySubtitle": "Sut mae Moonfin yn trin eich data",
+    "settingsPrivacyPolicySubtitle": "Sut mae Media M8 yn trin eich data",
     "settingsCheckForUpdates": "Gwiriwch am Ddiweddariadau",
-    "settingsCheckForUpdatesSubtitle": "Gwiriwch am y datganiad Moonfin diweddaraf",
+    "settingsCheckForUpdatesSubtitle": "Gwiriwch am y datganiad Media M8 diweddaraf",
     "settingsPoweredByFlutter": "Wedi'i bweru gan Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# hysbysiad trwydded} zero {# o hysbysiadau trwydded} other {# hysbysiad trwydded}}",
     "@settingsLicenseNoticesCount": {

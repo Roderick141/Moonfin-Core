@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "डाउनलोड/Moonfin — अन्य ऐप्स के लिए दृश्यमान",
+    "downloadsVisibleToOtherApps": "डाउनलोड/Media M8 — अन्य ऐप्स के लिए दृश्यमान",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "डाउनलोड किया गया मीडिया आपके डिवाइस पर डाउनलोड/Moonfin में सहेजा जाएगा। ये फ़ाइलें आपकी गैलरी या म्यूज़िक प्लेयर जैसे अन्य ऐप्स पर दिखाई देंगी।\n\nमौजूदा डाउनलोड अपने वर्तमान स्थान पर बने रहेंगे.",
+    "saveToDownloadsFolderDescription": "डाउनलोड किया गया मीडिया आपके डिवाइस पर डाउनलोड/Media M8 में सहेजा जाएगा। ये फ़ाइलें आपकी गैलरी या म्यूज़िक प्लेयर जैसे अन्य ऐप्स पर दिखाई देंगी।\n\nमौजूदा डाउनलोड अपने वर्तमान स्थान पर बने रहेंगे.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "लाइसेंस",
     "settingsOpenSourceLicenseNotices": "ओपन-सोर्स लाइसेंस नोटिस",
     "settingsPrivacyPolicy": "गोपनीयता नीति",
-    "settingsPrivacyPolicySubtitle": "Moonfin आपके डेटा को कैसे संभालता है",
+    "settingsPrivacyPolicySubtitle": "Media M8 आपके डेटा को कैसे संभालता है",
     "settingsCheckForUpdates": "अद्यतन के लिए जाँच",
-    "settingsCheckForUpdatesSubtitle": "नवीनतम Moonfin रिलीज़ की जाँच करें",
+    "settingsCheckForUpdatesSubtitle": "नवीनतम Media M8 रिलीज़ की जाँच करें",
     "settingsPoweredByFlutter": "स्पंदन द्वारा संचालित",
     "settingsLicenseNoticesCount": "{count, plural, one {# लाइसेंस सूचना} other {# लाइसेंस सूचनाएँ}}",
     "@settingsLicenseNoticesCount": {
