@@ -24,7 +24,7 @@ double movieListColumnWidth(MovieListInfo info) => switch (info) {
 
 /// The room the title always keeps, and the texts under it.
 const _minTitleWidth = 200.0;
-const _minTextWidth = 120.0;
+const movieListMinTextWidth = 140.0;
 
 /// Which details stay when there isn't room for all, the first ones first.
 const _keepOrder = [
@@ -78,7 +78,7 @@ MovieListColumns fitMovieListColumns({
   final secondStart = secondWanted.intersection(_texts);
   final secondEnd = fit(
     secondWanted.difference(_texts),
-    room - (secondStart.isEmpty ? 0 : _minTextWidth),
+    room - (secondStart.isEmpty ? 0 : movieListMinTextWidth),
   );
   List<MovieListInfo> inOrder(Set<MovieListInfo> infos) => [
     for (final info in MovieListInfo.values)
