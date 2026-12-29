@@ -55,6 +55,8 @@ class _FakeMdbList extends Fake implements MdbListRepository {
 
 const _movieCount = 60;
 
+Key _row(int index) => ValueKey('movie-row-http://server-movie-$index');
+
 class _LibraryItemsApi extends Fake implements ItemsApi {
   _LibraryItemsApi(this.collectionType);
 
@@ -76,6 +78,20 @@ class _LibraryItemsApi extends Fake implements ItemsApi {
                 'Id': id,
                 'Overview': 'Summary of $id',
                 'Taglines': ['Tagline of $id'],
+                'PremiereDate': '1998-03-14T00:00:00.0000000Z',
+                'People': [
+                  {'Name': 'An Actor', 'Type': 'Actor'},
+                  {'Name': 'Dana Director', 'Type': 'Director'},
+                ],
+                'MediaStreams': [
+                  {
+                    'Type': 'Video',
+                    'Codec': 'h264',
+                    'Width': 1920,
+                    'Height': 800,
+                  },
+                  {'Type': 'Audio', 'Codec': 'dts', 'Channels': 6},
+                ],
               },
       );
     }
@@ -91,6 +107,8 @@ class _LibraryItemsApi extends Fake implements ItemsApi {
             'RunTimeTicks': const Duration(hours: 2, minutes: 5).inMicroseconds *
                 10,
             'CriticRating': 91,
+            'CommunityRating': 8.1,
+            'OfficialRating': 'PG',
             'Genres': ['Drama'],
             'UserData': {'Played': i == 1, 'IsFavorite': false},
           },
@@ -256,12 +274,103 @@ void main() {
     expect(find.text('91%'), findsWidgets);
     expect(find.text('Drama'), findsNothing);
 
-    await MovieListPreferences.toggleInfo(prefs, MovieListInfo.duration);
-    await MovieListPreferences.toggleInfo(prefs, MovieListInfo.genres);
+    await MovieListPreferences.toggleInfo(
+      prefs,
+      MovieListLine.first,
+      MovieListInfo.duration,
+    );
+    await MovieListPreferences.toggleInfo(
+      prefs,
+      MovieListLine.first,
+      MovieListInfo.genres,
+    );
     await settle(tester);
     expect(find.text('2h 5m'), findsNothing);
     expect(find.text('Drama'), findsWidgets);
   });
+
+  testWidgets('an extended list has a second line with its own details', (
+    tester,
+  ) async {
+    useLibrary('movies');
+    await pump(tester);
+    final compact = tester.getSize(find.byKey(_row(2))).height;
+    await prefs.set(MovieListPreferences.extended, true);
+    await settle(tester);
+    final row = tester.getRect(find.byKey(_row(2)));
+    expect(row.height, greaterThan(compact));
+    Rect inRow(String text) => tester.getRect(
+      find.descendant(of: find.byKey(_row(2)), matching: find.text(text)),
+    );
+    expect(inRow('Drama  ·  PG').top, greaterThan(inRow('Movie 2').top));
+    expect(inRow('Drama  ·  PG').left, inRow('Movie 2').left);
+    expect(inRow('91%').right, greaterThan(row.right - 30));
+
+    await MovieListPreferences.toggleInfo(
+      prefs,
+      MovieListLine.second,
+      MovieListInfo.genres,
+    );
+    await MovieListPreferences.toggleInfo(
+      prefs,
+      MovieListLine.second,
+      MovieListInfo.community,
+    );
+    await settle(tester);
+    expect(inRow('PG').left, inRow('Movie 2').left);
+    expect(inRow('8.1').right, inRow('91%').right);
+    expect(inRow('8.1').top, greaterThan(inRow('91%').top));
+  });
+
+  for (final layout in LibraryLayout.values) {
+    if (layout == LibraryLayout.grid) continue;
+    for (final extended in [false, true]) {
+      for (final size in const [Size(1150, 647), Size(2560, 900)]) {
+        testWidgets(
+          '${layout.name} fits ${size.width.toInt()} wide, extended $extended',
+          (tester) async {
+            await prefs.set(MovieListPreferences.layout('lib-1'), layout);
+            await prefs.set(MovieListPreferences.extended, extended);
+            await prefs.set(
+              MovieListPreferences.summary,
+              MovieListSummary.right,
+            );
+            useLibrary('movies');
+            await pump(tester, size: size);
+            await settle(tester);
+            expect(tester.takeException(), isNull);
+            expect(find.text('Summary of movie-0'), findsOneWidget);
+
+            final row = tester.getRect(find.byKey(_row(1)));
+            Rect inRow(String text) => tester.getRect(
+              find.descendant(
+                of: find.byKey(_row(1)),
+                matching: find.text(text),
+              ),
+            );
+            expect(inRow('Movie 1').left, lessThan(row.left + 100));
+            final facts = layout != LibraryLayout.list;
+            expect(find.text('1080p'), facts ? findsOneWidget : findsNothing);
+            expect(find.text('H.264'), facts ? findsOneWidget : findsNothing);
+            if (layout == LibraryLayout.infoPanel) {
+              expect(find.text('Dana Director'), findsOneWidget);
+            }
+            // The details a row has are at its end, never under the title.
+            if (find.text('2h 5m').evaluate().length > 1) {
+              expect(inRow('2h 5m').left, greaterThan(row.center.dx));
+            }
+
+            await tester.tap(find.text('Movie 1').first);
+            await settle(tester);
+            await tester.sendKeyEvent(LogicalKeyboardKey.arrowDown);
+            await settle(tester);
+            expect(primaryFocus?.debugLabel, 'grid_item:2');
+            expect(find.text('Summary of movie-2'), findsOneWidget);
+          },
+        );
+      }
+    }
+  }
 
   testWidgets('looks up scores for the rows on screen only', (tester) async {
     await prefs.set(UserPreferences.enableAdditionalRatings, true);
@@ -314,7 +423,7 @@ void main() {
       LibraryLayout.grid,
     );
     useLibrary('movies');
-    await pump(tester, size: const Size(1280, 1400));
+    await pump(tester, size: const Size(1280, 1700));
     expect(find.byType(MovieListView), findsNothing);
 
     await tester.tap(find.byIcon(Icons.settings).first);
@@ -331,8 +440,28 @@ void main() {
     await tester.tap(find.text('Age Rating'));
     await settle(tester);
     expect(
-      MovieListPreferences.info(prefs),
+      MovieListPreferences.info(prefs, MovieListLine.first),
       contains(MovieListInfo.ageRating),
     );
+    expect(find.text('Second Line'), findsNothing);
+
+    await tester.tap(find.text('Extended List'));
+    await settle(tester);
+    expect(prefs.get(MovieListPreferences.extended), isTrue);
+    await tester.scrollUntilVisible(
+      find.text('Second Line'),
+      100,
+      scrollable: find.descendant(
+        of: find.byType(Dialog),
+        matching: find.byType(Scrollable),
+      ),
+    );
+    await tester.tap(find.text('Fanart'));
+    await settle(tester);
+    expect(
+      prefs.get(MovieListPreferences.layout('lib-1')),
+      LibraryLayout.fanart,
+    );
+    expect(find.text('Summary Position'), findsNothing);
   });
 }

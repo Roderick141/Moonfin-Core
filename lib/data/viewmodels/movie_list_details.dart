@@ -2,9 +2,21 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 
+import '../../playback/playback_info_sections.dart' show videoCodecName;
+import '../../util/audio_labels.dart';
 import '../models/aggregated_item.dart';
+import '../utils/video_range_label.dart';
 
-typedef MovieSummary = ({String? tagline, String? overview});
+/// What the list shows about the selected movie besides what its row has.
+typedef MovieSummary = ({
+  String? tagline,
+  String? overview,
+  String? director,
+  DateTime? premiereDate,
+
+  /// The file's resolution, codecs and channels, like "1080p" and "H.264".
+  List<String> media,
+});
 
 /// What the movie list reads after the library itself: the summary of the
 /// selected movie and the looked up ratings of the rows on screen. Both wait
@@ -50,12 +62,38 @@ class MovieListDetails extends ChangeNotifier {
         rawData: await fetchItem(item),
       );
       // Kept under its own movie, so a late answer never shows for another.
-      _summaries[_key(item)] = (tagline: read.tagline, overview: read.overview);
+      _summaries[_key(item)] = _summaryFrom(read);
       if (!_disposed) notifyListeners();
     } catch (e) {
       // Selecting the movie again retries.
       debugPrint('Failed to load the movie summary: $e');
     }
+  }
+
+  static MovieSummary _summaryFrom(AggregatedItem item) {
+    final directors = [
+      for (final person in item.people)
+        if (person['Type'] == 'Director')
+          if (person['Name'] case final String name when name.isNotEmpty) name,
+    ];
+    final video = item.videoCodec;
+    final stream = item.mediaStreams
+        .where((stream) => stream['Type'] == 'Video')
+        .firstOrNull;
+    final range = stream == null ? null : videoRangeLabel(stream);
+    return (
+      tagline: item.tagline,
+      overview: item.overview,
+      director: directors.isEmpty ? null : directors.join(', '),
+      premiereDate: item.premiereDate,
+      media: [
+        ?item.videoResolution,
+        if (range != null && range != 'SDR') range,
+        if (video != null && video.isNotEmpty) videoCodecName(video),
+        ?audioLabelFromProfileCodec(item.audioProfile, item.audioCodec),
+        ?item.channelLayout,
+      ],
+    );
   }
 
   /// Looks up the ratings of [items], dropping rows that scrolled away before

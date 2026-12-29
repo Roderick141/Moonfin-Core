@@ -1338,10 +1338,17 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
             child: BrowseBackdrop(
               url: _backdrop,
               enabled: !isMobile && !hideBackdrops,
+              // Rows of text need a calmer backdrop than cards do.
+              shadeAlpha: _usesMovieList ? 175 : 115,
               imageBuilder: (url) =>
                   HomeBackdrop(url: url, blurAmount: blurAmount),
             ),
           ),
+          // The docked panel already stands where this one would.
+          if (_usesMovieList && !isMobile && style != LibraryStyle.docked)
+            Positioned.fill(
+              child: MovieListSidePanel(libraryId: widget.libraryId),
+            ),
           if (_isJumpingToLetter)
             Positioned.fill(
               child: Container(
@@ -1596,6 +1603,7 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
     _scheduleViewportFillCheck();
     final compact = _isCompact(context);
     final list = MovieListView(
+      libraryId: widget.libraryId,
       items: items,
       loadingMore: _vm.loadingMore,
       scrollController: _scrollController,
