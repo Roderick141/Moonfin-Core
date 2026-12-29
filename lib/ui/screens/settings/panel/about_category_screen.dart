@@ -83,16 +83,6 @@ class _AboutCategoryScreen extends StatelessWidget {
                   title: l10n.settingsLicenses,
                 ),
               ),
-              _TvSettingsListTile(
-                leading: const Icon(Icons.privacy_tip),
-                title: Text(l10n.settingsPrivacyPolicy),
-                subtitle: Text(l10n.settingsPrivacyPolicySubtitle),
-                onTap: () => showQrOrLaunch(
-                  context,
-                  url: 'https://moonfin.io/privacy',
-                  title: l10n.settingsPrivacyPolicy,
-                ),
-              ),
             ],
           ),
         ],
