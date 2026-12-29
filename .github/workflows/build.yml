@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       run_all:
-        description: Run all platform jobs
+        description: Run all platform jobs (Apple only if APPLE_BUILDS is on)
         type: boolean
         default: true
       android:
@@ -101,6 +101,12 @@ jobs:
           # Flipped to 'false' the day the merge queue goes on. Until then every
           # pull request push builds every platform, as before.
           PLATFORM_BUILDS_ON_PUSH: 'true'
+          # 'false' leaves iOS, macOS, tvOS and the Apple tests out of every
+          # run, except a pull request with the ci:apple label, or a manual run
+          # that ticks the platform itself or uploads to TestFlight. This fork
+          # has no use for them and rarely gets an xcode-27 runner. 'true'
+          # builds them like the rest.
+          APPLE_BUILDS: 'false'
           EVENT: ${{ github.event_name }}
           REF: ${{ github.ref }}
           LABELS: ${{ toJSON(github.event.pull_request.labels.*.name) }}
@@ -115,11 +121,15 @@ jobs:
           everywhere = event == 'merge_group' or ref.startswith('refs/tags/')
           on_push = os.environ['PLATFORM_BUILDS_ON_PUSH'] == 'true' and event == 'pull_request'
           testflight = inputs.get('distribution') == 'testflight'
+          apple_builds = os.environ['APPLE_BUILDS'] == 'true'
 
           # dispatch_inputs: the manual-run inputs that select the job. apple:
           # the job also runs for a TestFlight upload, which skips every other
           # platform.
           def want(label, dispatch_inputs, apple=False):
+              if apple and not apple_builds and not testflight:
+                  return f'ci:{label}' in labels or any(
+                      inputs.get(i) for i in dispatch_inputs if i != 'run_all')
               if event == 'workflow_dispatch':
                   return any(inputs.get(i) for i in dispatch_inputs) and (apple or not testflight)
               return everywhere or on_push or 'ci:full' in labels or f'ci:{label}' in labels
@@ -658,15 +668,16 @@ jobs:
       # GitHub can take a few seconds to list a new upload, and SignPath fails
       # for good if it asks before then.
       - name: Wait for GitHub to list the installer
-        if: startsWith(github.ref, 'refs/tags/')
+        if: startsWith(github.ref, 'refs/tags/') && vars.SIGNPATH_ORGANIZATION_ID != ''
         shell: pwsh
         run: Start-Sleep -Seconds 60
 
       # Tags only, so a pull request neither spends a signing request nor needs
       # the token. Inno Setup packs moonfin.exe and its DLLs before this runs,
-      # so the installer is signed but the files it carries are not.
+      # so the installer is signed but the files it carries are not. Without
+      # SignPath set up, as in a fork, the release gets the unsigned installer.
       - name: Sign installer
-        if: startsWith(github.ref, 'refs/tags/')
+        if: startsWith(github.ref, 'refs/tags/') && vars.SIGNPATH_ORGANIZATION_ID != ''
         uses: SignPath/github-action-submit-signing-request@v2
         with:
           api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
@@ -681,7 +692,7 @@ jobs:
       # Overwrites the unsigned upload, so the release job sees one artifact per
       # architecture rather than two carrying the same filename.
       - name: Replace with the signed installer
-        if: startsWith(github.ref, 'refs/tags/')
+        if: startsWith(github.ref, 'refs/tags/') && vars.SIGNPATH_ORGANIZATION_ID != ''
         uses: actions/upload-artifact@v6
         with:
           name: windows-exe
@@ -795,15 +806,16 @@ jobs:
       # GitHub can take a few seconds to list a new upload, and SignPath fails
       # for good if it asks before then.
       - name: Wait for GitHub to list the installer
-        if: startsWith(github.ref, 'refs/tags/')
+        if: startsWith(github.ref, 'refs/tags/') && vars.SIGNPATH_ORGANIZATION_ID != ''
         shell: pwsh
         run: Start-Sleep -Seconds 60
 
       # Tags only, so a pull request neither spends a signing request nor needs
       # the token. Inno Setup packs moonfin.exe and its DLLs before this runs,
-      # so the installer is signed but the files it carries are not.
+      # so the installer is signed but the files it carries are not. Without
+      # SignPath set up, as in a fork, the release gets the unsigned installer.
       - name: Sign installer
-        if: startsWith(github.ref, 'refs/tags/')
+        if: startsWith(github.ref, 'refs/tags/') && vars.SIGNPATH_ORGANIZATION_ID != ''
         uses: SignPath/github-action-submit-signing-request@v2
         with:
           api-token: ${{ secrets.SIGNPATH_API_TOKEN }}
@@ -818,7 +830,7 @@ jobs:
       # Overwrites the unsigned upload, so the release job sees one artifact per
       # architecture rather than two carrying the same filename.
       - name: Replace with the signed installer
-        if: startsWith(github.ref, 'refs/tags/')
+        if: startsWith(github.ref, 'refs/tags/') && vars.SIGNPATH_ORGANIZATION_ID != ''
         uses: actions/upload-artifact@v6
         with:
           name: windows-arm64-exe
@@ -859,6 +871,7 @@ jobs:
             appimagetool_arch: aarch64
             artifact_prefix: Moonfin_LinuxARM64
     runs-on: ${{ matrix.runner }}
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v5
 
@@ -878,9 +891,15 @@ jobs:
             --branch "$FLUTTER_VERSION" --depth 1 "$HOME/flutter"
           echo "$HOME/flutter/bin" >> "$GITHUB_PATH"
 
+      # A stalled package mirror once hung this step for over half an hour, so
+      # apt gives up on a dead connection and tries again, and the step has a
+      # limit of its own.
       - name: Install system build dependencies
+        timeout-minutes: 15
         run: |
           set -euo pipefail
+          printf 'Acquire::Retries "5";\nAcquire::http::Timeout "30";\nAcquire::https::Timeout "30";\n' \
+            | sudo tee /etc/apt/apt.conf.d/99-ci-timeouts > /dev/null
           sudo apt-get update
           sudo apt-get install -y \
             clang cmake ninja-build pkg-config \
@@ -1261,9 +1280,14 @@ jobs:
           path: outcomes.json
 
   # GitHub Release
+  # A platform left out by plan is skipped, which must not skip the release
+  # too, so this checks for failed and cancelled jobs itself.
   release:
-    if: startsWith(github.ref, 'refs/tags/')
-    needs: [android, ios, macos, tvos, windows, windows-arm64, linux]
+    if: >-
+      !cancelled() && startsWith(github.ref, 'refs/tags/') &&
+      needs.plan.result == 'success' &&
+      !contains(needs.*.result, 'failure') && !contains(needs.*.result, 'cancelled')
+    needs: [plan, android, ios, macos, tvos, windows, windows-arm64, linux]
     runs-on: ubuntu-26.04
     permissions:
       contents: write
