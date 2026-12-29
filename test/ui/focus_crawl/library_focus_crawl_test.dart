@@ -328,6 +328,21 @@ void main() {
       }
     }
 
+    for (final style in LibraryStyle.values) {
+      for (final layout in LibraryLayout.values.skip(2)) {
+        testWidgets('${style.name} as ${layout.name}', (tester) async {
+          await prefs.set(UserPreferences.libraryStyle, style);
+          await prefs.set(MovieListPreferences.layout('lib-1'), layout);
+          await prefs.set(MovieListPreferences.extended, true);
+          await _crawlAndLeave(
+            tester,
+            ThemeRegistry.builtInIds.first,
+            const LibraryBrowseScreen(libraryId: 'lib-1'),
+          );
+        });
+      }
+    }
+
     // Docked has nothing above the grid but the group chips, so it has to hand
     // focus to them itself.
     for (final style in LibraryStyle.values) {

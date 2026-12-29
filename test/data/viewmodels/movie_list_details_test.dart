@@ -29,14 +29,53 @@ void main() {
       expect(read, isEmpty);
       async.elapse(MovieListDetails.settle);
       expect(read, ['m2']);
-      expect(details.summaryOf(_movie(2)), (
-        tagline: 'Tag',
-        overview: 'About m2',
-      ));
+      final summary = details.summaryOf(_movie(2));
+      expect(summary?.tagline, 'Tag');
+      expect(summary?.overview, 'About m2');
+      expect(summary?.director, isNull);
+      expect(summary?.media, isEmpty);
 
       details.select(_movie(2));
       async.elapse(MovieListDetails.settle);
       expect(read, ['m2']);
+      details.dispose();
+    });
+  });
+
+  test('reads the director, the release date and the file', () {
+    fakeAsync((async) {
+      final details = MovieListDetails(
+        fetchItem: (_) async => {
+          'PremiereDate': '1998-03-14T00:00:00.0000000Z',
+          'People': [
+            {'Name': 'Actor', 'Type': 'Actor'},
+            {'Name': 'One', 'Type': 'Director'},
+            {'Name': 'Two', 'Type': 'Director'},
+          ],
+          'MediaStreams': [
+            {
+              'Type': 'Video',
+              'Codec': 'hevc',
+              'Width': 3840,
+              'Height': 1600,
+              'VideoRangeType': 'HDR10',
+            },
+            {
+              'Type': 'Audio',
+              'Codec': 'dts',
+              'Profile': 'DTS-HD MA',
+              'Channels': 8,
+            },
+          ],
+        },
+        fetchRatings: (_) async => null,
+      );
+      details.select(_movie(0));
+      async.elapse(MovieListDetails.settle);
+      final summary = details.summaryOf(_movie(0))!;
+      expect(summary.director, 'One, Two');
+      expect(summary.premiereDate?.year, 1998);
+      expect(summary.media, ['4K', 'HDR10', 'HEVC', 'DTS-HD MA', '7.1']);
       details.dispose();
     });
   });

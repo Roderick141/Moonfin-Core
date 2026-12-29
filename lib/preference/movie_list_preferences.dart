@@ -2,12 +2,33 @@ import 'package:jellyfin_preference/jellyfin_preference.dart';
 
 import 'user_preferences.dart';
 
-/// How a movie library lays its titles out.
-enum LibraryLayout { grid, list }
+/// How a movie library lays its titles out. All but the grid are lists, which
+/// differ in what stands around the rows.
+enum LibraryLayout {
+  grid,
 
-/// Where the list layout puts the selected movie's summary. A narrow window
-/// always has it at the bottom.
+  /// The poster beside the list, and the summary where [MovieListSummary] says.
+  list,
+
+  /// Wide artwork, the director, the genres and the summary beside the list.
+  infoPanel,
+
+  /// Rows out to the edge of the screen, beside a dark panel with the poster.
+  wide,
+
+  /// A narrow list beside large artwork.
+  fanart,
+
+  /// The summary, the list and a large poster.
+  threeColumns,
+}
+
+/// Where [LibraryLayout.list] puts the selected movie's summary. A narrow
+/// window always has it at the bottom.
 enum MovieListSummary { bottom, right }
+
+/// The lines of a list row. The second is only there in an extended list.
+enum MovieListLine { first, second }
 
 /// What a list row can show beside the title, in the order it's drawn.
 enum MovieListInfo {
@@ -40,22 +61,43 @@ abstract final class MovieListPreferences {
     values: MovieListSummary.values,
   );
 
-  static final _info = Preference(
+  /// Whether rows have a second line.
+  static final extended = Preference(
+    key: 'pref_movie_list_extended',
+    defaultValue: false,
+  );
+
+  static final _firstLine = Preference(
     key: 'pref_movie_list_info',
     defaultValue: 'year,duration,watched,imdb,tomatoes',
   );
 
-  static Set<MovieListInfo> info(UserPreferences prefs) {
-    final names = prefs.get(_info).split(',').toSet();
+  static final _secondLine = Preference(
+    key: 'pref_movie_list_second_line',
+    defaultValue: 'genres,ageRating',
+  );
+
+  static Preference<String> _line(MovieListLine line) => switch (line) {
+    MovieListLine.first => _firstLine,
+    MovieListLine.second => _secondLine,
+  };
+
+  /// What is turned on for [line], also for a second line that isn't shown.
+  static Set<MovieListInfo> info(UserPreferences prefs, MovieListLine line) {
+    final names = prefs.get(_line(line)).split(',').toSet();
     return {
       for (final info in MovieListInfo.values)
         if (names.contains(info.name)) info,
     };
   }
 
-  static Future<void> toggleInfo(UserPreferences prefs, MovieListInfo value) {
-    final shown = info(prefs);
+  static Future<void> toggleInfo(
+    UserPreferences prefs,
+    MovieListLine line,
+    MovieListInfo value,
+  ) {
+    final shown = info(prefs, line);
     if (!shown.remove(value)) shown.add(value);
-    return prefs.set(_info, shown.map((info) => info.name).join(','));
+    return prefs.set(_line(line), shown.map((info) => info.name).join(','));
   }
 }

@@ -21122,6 +21122,22 @@
     "@movieListLayoutList": {
         "description": "Library display dialog: shows the movies as a list of titles"
     },
+    "movieListLayoutInfoPanel": "Info Panel",
+    "@movieListLayoutInfoPanel": {
+        "description": "Library display dialog: a list beside wide artwork, the director, the genres and the summary"
+    },
+    "movieListLayoutWide": "Wide List",
+    "@movieListLayoutWide": {
+        "description": "Library display dialog: a list out to the edge of the screen"
+    },
+    "movieListLayoutFanart": "Fanart",
+    "@movieListLayoutFanart": {
+        "description": "Library display dialog: a narrow list beside large artwork"
+    },
+    "movieListLayoutThreeColumns": "Three Columns",
+    "@movieListLayoutThreeColumns": {
+        "description": "Library display dialog: the summary, the list and a large poster side by side"
+    },
     "movieListSummary": "Summary Position",
     "@movieListSummary": {
         "description": "Library display dialog: where the movie list shows the selected movie's summary"
@@ -21134,9 +21150,25 @@
     "@movieListSummaryRight": {
         "description": "Library display dialog: the summary is to the right of the movie list"
     },
-    "movieListInfo": "Information",
-    "@movieListInfo": {
-        "description": "Library display dialog: heading over the details each movie list row can show"
+    "movieListFirstLine": "First Line",
+    "@movieListFirstLine": {
+        "description": "Library display dialog: heading over the details beside each title in the movie list"
+    },
+    "movieListSecondLine": "Second Line",
+    "@movieListSecondLine": {
+        "description": "Library display dialog: heading over the details under each title in the movie list"
+    },
+    "movieListExtended": "Extended List",
+    "@movieListExtended": {
+        "description": "Library display dialog: gives each movie in the list a second line"
+    },
+    "movieListFitNote": "Details that don't fit beside the title are left out.",
+    "@movieListFitNote": {
+        "description": "Library display dialog: note under the movie list details, without a second line"
+    },
+    "movieListFitNoteExtended": "Details that don't fit beside the title move to the second line.",
+    "@movieListFitNoteExtended": {
+        "description": "Library display dialog: note under the movie list details, with a second line"
     },
     "movieListYear": "Year",
     "@movieListYear": {
