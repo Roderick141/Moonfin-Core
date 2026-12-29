@@ -5013,7 +5013,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get downloadsVisibleToOtherApps =>
-      'Descargas/Moonfin — visible para otras apps';
+      'Descargas/Media M8 — visible para otras apps';
 
   @override
   String get dangerZone => 'Zona peligrosa';
@@ -5044,7 +5044,7 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get saveToDownloadsFolderDescription =>
-      'El contenido descargado se guardará en Descargas/Moonfin en tu dispositivo. Estos archivos serán visibles para otras aplicaciones como tu galería o reproductor de música.\n\nLa descargas existentes permanecerán en sus respectivas ubicaciones.';
+      'El contenido descargado se guardará en Descargas/Media M8 en tu dispositivo. Estos archivos serán visibles para otras aplicaciones como tu galería o reproductor de música.\n\nLa descargas existentes permanecerán en sus respectivas ubicaciones.';
 
   @override
   String get transcodingTimeRemainingUnavailable =>
@@ -12932,14 +12932,14 @@ class AppLocalizationsEs extends AppLocalizations {
   String get settingsPrivacyPolicy => 'política de privacidad';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'Cómo maneja Moonfin tus datos';
+  String get settingsPrivacyPolicySubtitle => 'Cómo maneja Media M8 tus datos';
 
   @override
   String get settingsCheckForUpdates => 'Buscar actualizaciones';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'Busque la última versión de Moonfin';
+      'Busque la última versión de Media M8';
 
   @override
   String get settingsBoth => 'Ambos';
@@ -20701,6 +20701,40 @@ class AppLocalizationsEs extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'Re-run audio detection and reset to the recommended settings.';
+
+  @override
+  String get movieListLayoutGrid => 'Grid';
+
+  @override
+  String get movieListLayoutList => 'List';
+
+  @override
+  String get movieListSummary => 'Summary Position';
+
+  @override
+  String get movieListSummaryBottom => 'Bottom';
+
+  @override
+  String get movieListSummaryRight => 'Right';
+
+  @override
+  String get movieListInfo => 'Information';
+
+  @override
+  String get movieListYear => 'Year';
+
+  @override
+  String get movieListAgeRating => 'Age Rating';
+
+  @override
+  String get movieListWatchedStatus => 'Watched Status';
+
+  @override
+  String get movieListLookupNote =>
+      'IMDb and Rotten Tomatoes audience scores need the Media M8 server plugin with an MDBList key, and Additional Ratings turned on.';
+
+  @override
+  String get movieListNoSummary => 'No summary available.';
 }
 
 /// The translations for Spanish Castilian, as used in Latin America and the Caribbean (`es_419`).
@@ -23472,7 +23506,7 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
 
   @override
   String get downloadsVisibleToOtherApps =>
-      'Descargas/Moonfin: visible para otras aplicaciones';
+      'Descargas/Media M8: visible para otras aplicaciones';
 
   @override
   String get dangerZone => 'Zona de peligro';
@@ -23503,7 +23537,7 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
 
   @override
   String get saveToDownloadsFolderDescription =>
-      'Los medios descargados se guardarán en Descargas/Moonfin en su dispositivo. Estos archivos serán visibles para otras aplicaciones como tu galería o reproductor de música.\n\nLas descargas existentes permanecerán en su ubicación actual.';
+      'Los medios descargados se guardarán en Descargas/Media M8 en su dispositivo. Estos archivos serán visibles para otras aplicaciones como tu galería o reproductor de música.\n\nLas descargas existentes permanecerán en su ubicación actual.';
 
   @override
   String get enable => 'Permitir';
@@ -27520,14 +27554,14 @@ class AppLocalizationsEs419 extends AppLocalizationsEs {
   String get settingsPrivacyPolicy => 'política de privacidad';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'Cómo maneja Moonfin tus datos';
+  String get settingsPrivacyPolicySubtitle => 'Cómo maneja Media M8 tus datos';
 
   @override
   String get settingsCheckForUpdates => 'Buscar actualizaciones';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'Busque la última versión de Moonfin';
+      'Busque la última versión de Media M8';
 
   @override
   String get settingsBoth => 'Ambos';
@@ -33638,7 +33672,7 @@ class AppLocalizationsEsAr extends AppLocalizationsEs {
 
   @override
   String get downloadsVisibleToOtherApps =>
-      'Descargas/Moonfin — visible para otras aplicaciones';
+      'Descargas/Media M8 — visible para otras aplicaciones';
 
   @override
   String get dangerZone => 'Zona de peligro';
@@ -33669,7 +33703,7 @@ class AppLocalizationsEsAr extends AppLocalizationsEs {
 
   @override
   String get saveToDownloadsFolderDescription =>
-      'El contenido descargado se guardará en Descargas/Moonfin en tu dispositivo. Estos archivos serán visibles para otras aplicaciones, como tu galería o reproductor de música.\n\nLas descargas existentes permanecerán en su ubicación actual.';
+      'El contenido descargado se guardará en Descargas/Media M8 en tu dispositivo. Estos archivos serán visibles para otras aplicaciones, como tu galería o reproductor de música.\n\nLas descargas existentes permanecerán en su ubicación actual.';
 
   @override
   String get transcodingTimeRemainingUnavailable =>
@@ -41610,14 +41644,15 @@ class AppLocalizationsEsAr extends AppLocalizationsEs {
   String get settingsPrivacyPolicy => 'Política de privacidad';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'Cómo gestiona Moonfin tus datos';
+  String get settingsPrivacyPolicySubtitle =>
+      'Cómo gestiona Media M8 tus datos';
 
   @override
   String get settingsCheckForUpdates => 'Buscar actualizaciones';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'Buscá la última versión de Moonfin';
+      'Buscá la última versión de Media M8';
 
   @override
   String get settingsBoth => 'Ambos';
@@ -51972,7 +52007,7 @@ class AppLocalizationsEsDo extends AppLocalizationsEs {
 
   @override
   String get downloadsVisibleToOtherApps =>
-      'Descargas/Moonfin: visible para otras aplicaciones';
+      'Descargas/Media M8: visible para otras aplicaciones';
 
   @override
   String get dangerZone => 'Zona de peligro';
@@ -52003,7 +52038,7 @@ class AppLocalizationsEsDo extends AppLocalizationsEs {
 
   @override
   String get saveToDownloadsFolderDescription =>
-      'Los medios descargados se guardarán en Descargas/Moonfin en su dispositivo. Estos archivos serán visibles para otras aplicaciones como tu galería o reproductor de música.\n\nLas descargas existentes permanecerán en su ubicación actual.';
+      'Los medios descargados se guardarán en Descargas/Media M8 en su dispositivo. Estos archivos serán visibles para otras aplicaciones como tu galería o reproductor de música.\n\nLas descargas existentes permanecerán en su ubicación actual.';
 
   @override
   String get enable => 'Permitir';
@@ -55988,14 +56023,14 @@ class AppLocalizationsEsDo extends AppLocalizationsEs {
   String get settingsPrivacyPolicy => 'política de privacidad';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'Cómo maneja Moonfin tus datos';
+  String get settingsPrivacyPolicySubtitle => 'Cómo maneja Media M8 tus datos';
 
   @override
   String get settingsCheckForUpdates => 'Buscar actualizaciones';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'Busque la última versión de Moonfin';
+      'Busque la última versión de Media M8';
 
   @override
   String get settingsBoth => 'Ambos';
@@ -59748,7 +59783,7 @@ class AppLocalizationsEsMx extends AppLocalizationsEs {
 
   @override
   String get downloadsVisibleToOtherApps =>
-      'Descargas/Moonfin: visible para otras aplicaciones';
+      'Descargas/Media M8: visible para otras aplicaciones';
 
   @override
   String get dangerZone => 'Zona de peligro';
@@ -59779,7 +59814,7 @@ class AppLocalizationsEsMx extends AppLocalizationsEs {
 
   @override
   String get saveToDownloadsFolderDescription =>
-      'Los medios descargados se guardarán en Descargas/Moonfin en su dispositivo. Estos archivos serán visibles para otras aplicaciones como tu galería o reproductor de música.\n\nLas descargas existentes permanecerán en su ubicación actual.';
+      'Los medios descargados se guardarán en Descargas/Media M8 en su dispositivo. Estos archivos serán visibles para otras aplicaciones como tu galería o reproductor de música.\n\nLas descargas existentes permanecerán en su ubicación actual.';
 
   @override
   String get enable => 'Permitir';
@@ -63774,14 +63809,14 @@ class AppLocalizationsEsMx extends AppLocalizationsEs {
   String get settingsPrivacyPolicy => 'política de privacidad';
 
   @override
-  String get settingsPrivacyPolicySubtitle => 'Cómo maneja Moonfin tus datos';
+  String get settingsPrivacyPolicySubtitle => 'Cómo maneja Media M8 tus datos';
 
   @override
   String get settingsCheckForUpdates => 'Buscar actualizaciones';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'Busque la última versión de Moonfin';
+      'Busque la última versión de Media M8';
 
   @override
   String get settingsBoth => 'Ambos';

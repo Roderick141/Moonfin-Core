@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "چۈشۈرۈش / Moonfin - باشقا ئەپلەرگە كۆرۈنىدۇ",
+    "downloadsVisibleToOtherApps": "چۈشۈرۈش / Media M8 - باشقا ئەپلەرگە كۆرۈنىدۇ",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "چۈشۈرۈلگەن مېدىيا ئۈسكۈنىڭىزدىكى چۈشۈرۈش / Moonfin غا ساقلىنىدۇ. بۇ ھۆججەتلەر سىزنىڭ رەسىم ئامبىرىڭىز ياكى مۇزىكا قويغۇچ قاتارلىق باشقا ئەپلەرگە كۆرۈنىدۇ.\n\nھازىر بار بولغان چۈشۈرۈشلەر ھازىرقى ئورنىدا قالىدۇ.",
+    "saveToDownloadsFolderDescription": "چۈشۈرۈلگەن مېدىيا ئۈسكۈنىڭىزدىكى چۈشۈرۈش / Media M8 غا ساقلىنىدۇ. بۇ ھۆججەتلەر سىزنىڭ رەسىم ئامبىرىڭىز ياكى مۇزىكا قويغۇچ قاتارلىق باشقا ئەپلەرگە كۆرۈنىدۇ.\n\nھازىر بار بولغان چۈشۈرۈشلەر ھازىرقى ئورنىدا قالىدۇ.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "ئىجازەتنامە",
     "settingsOpenSourceLicenseNotices": "ئوچۇق كودلۇق ئىجازەتنامە ئۇقتۇرۇشى",
     "settingsPrivacyPolicy": "مەخپىيەتلىك تۈزۈمى",
-    "settingsPrivacyPolicySubtitle": "Moonfin سانلىق مەلۇماتلىرىڭىزنى قانداق بىر تەرەپ قىلىدۇ",
+    "settingsPrivacyPolicySubtitle": "Media M8 سانلىق مەلۇماتلىرىڭىزنى قانداق بىر تەرەپ قىلىدۇ",
     "settingsCheckForUpdates": "يېڭىلانمىلارنى تەكشۈرۈڭ",
-    "settingsCheckForUpdatesSubtitle": "Moonfin نىڭ ئەڭ يېڭى تارقىتىلغانلىقىنى تەكشۈرۈڭ",
+    "settingsCheckForUpdatesSubtitle": "Media M8 نىڭ ئەڭ يېڭى تارقىتىلغانلىقىنى تەكشۈرۈڭ",
     "settingsPoweredByFlutter": "Flutter تەرىپىدىن ئىشلەنگەن",
     "settingsLicenseNoticesCount": "{count, plural, one {# ئىجازەتنامە ئۇقتۇرۇشى} other {# ئىجازەتنامە ئۇقتۇرۇشى}}",
     "@settingsLicenseNoticesCount": {

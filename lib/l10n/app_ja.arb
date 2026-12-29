@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "ダウンロード/Moonfin — 他のアプリに表示されます",
+    "downloadsVisibleToOtherApps": "ダウンロード/Media M8 — 他のアプリに表示されます",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "ダウンロードしたメディアは、デバイスの Downloads/Moonfin に保存されます。これらのファイルは、ギャラリーや音楽プレーヤーなどの他のアプリに表示されます。\n\n既存のダウンロードは現在の場所に残ります。",
+    "saveToDownloadsFolderDescription": "ダウンロードしたメディアは、デバイスの Downloads/Media M8 に保存されます。これらのファイルは、ギャラリーや音楽プレーヤーなどの他のアプリに表示されます。\n\n既存のダウンロードは現在の場所に残ります。",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "ライセンス",
     "settingsOpenSourceLicenseNotices": "オープンソースライセンスに関する通知",
     "settingsPrivacyPolicy": "プライバシーポリシー",
-    "settingsPrivacyPolicySubtitle": "Moonfin によるデータの処理方法",
+    "settingsPrivacyPolicySubtitle": "Media M8 によるデータの処理方法",
     "settingsCheckForUpdates": "アップデートをチェックする",
-    "settingsCheckForUpdatesSubtitle": "最新の Moonfin リリースを確認してください",
+    "settingsCheckForUpdatesSubtitle": "最新の Media M8 リリースを確認してください",
     "settingsPoweredByFlutter": "フラッター搭載",
     "settingsLicenseNoticesCount": "{count, plural, one {# 件のライセンス表記} other {# 件のライセンス表記}}",
     "@settingsLicenseNoticesCount": {

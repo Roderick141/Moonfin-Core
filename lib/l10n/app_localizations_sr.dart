@@ -244,7 +244,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String appVersionFooter(String version) {
-    return 'Мунфин, верзија $version';
+    return 'Media M8, верзија $version';
   }
 
   @override
@@ -296,7 +296,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get secureStorageUnavailableMessage =>
-      'Мунфин није могао да приступи системском привеску за кључеве. Можете наставити са пријавом, али безбедно чување токена можда неће бити доступно док се привезак за кључеве не откључа.';
+      'Media M8 није могао да приступи системском привеску за кључеве. Можете наставити са пријавом, али безбедно чување токена можда неће бити доступно док се привезак за кључеве не откључа.';
 
   @override
   String get ok => 'У реду';
@@ -309,7 +309,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get detailScreenStyleSubtitle =>
-      'Класични је изворни, центрирани изглед Мунфина. Савремени је прилагодљив, филмски изглед. У центру пажње најпре истиче главни садржај, уз искачуће картице. Нови је приказ преко целог екрана са одељцима поређаним један испод другог. Минималистички приказује графички приказ садржаја, једно дугме за репродукцију и епизоде.';
+      'Класични је изворни, центрирани изглед Media M8-а. Савремени је прилагодљив, филмски изглед. У центру пажње најпре истиче главни садржај, уз искачуће картице. Нови је приказ преко целог екрана са одељцима поређаним један испод другог. Минималистички приказује графички приказ садржаја, једно дугме за репродукцију и епизоде.';
 
   @override
   String detailScreenStyleTreeDescription(String themeName) {
@@ -602,10 +602,10 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get recommendationSystemSubtitle =>
-      'Користите алгоритам Мунфинових препорука заснован на локалној библиотеци, серверски механизам препорука Џелифина (Jellyfin) или онлајн метрике сличности ТМДБ-а (TMDb). Напомена: за онлајн препоруке потребна је интеграција са Сиром (Seerr).';
+      'Користите алгоритам Media M8-ових препорука заснован на локалној библиотеци, серверски механизам препорука Џелифина (Jellyfin) или онлајн метрике сличности ТМДБ-а (TMDb). Напомена: за онлајн препоруке потребна је интеграција са Сиром (Seerr).';
 
   @override
-  String get recommendationSystemMoonfin => 'Мунфинове препоруке';
+  String get recommendationSystemMoonfin => 'Media M8-ове препоруке';
 
   @override
   String get recommendationSystemJellyfin => 'Препоруке сервера';
@@ -622,7 +622,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get recommendationsApplyParentalRatingCapSubtitle =>
-      'Ограничите Мунфинове препоруке према узрасној класификацији изабраног медијског садржаја';
+      'Ограничите Media M8-ове препоруке према узрасној класификацији изабраног медијског садржаја';
 
   @override
   String get interfaceStyle => 'Стил интерфејса';
@@ -688,7 +688,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get interfaceLayoutSubtitle =>
-      'Ручно изаберите распоред ако је овај уређај погрешно препознат. Поново покрените Мунфин да би измене ступиле на снагу.';
+      'Ручно изаберите распоред ако је овај уређај погрешно препознат. Поново покрените Media M8 да би измене ступиле на снагу.';
 
   @override
   String get interfaceLayoutAutomatic => 'Аутоматски';
@@ -773,14 +773,14 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get customThemeSubtitle =>
-      'Прилагођене теме мењају изглед елемената широм апликације Мунфин (Media M8). Изаберите једну од понуђених опција према свом укусу.';
+      'Прилагођене теме мењају изглед елемената широм апликације Media M8. Изаберите једну од понуђених опција према свом укусу.';
 
   @override
   String get keyboardStyle => 'Стил тастатуре';
 
   @override
   String get keyboardStyleDescription =>
-      'Нативна користи тастатуру вашег телевизора. Класична је оригинална Мунфин тастатура. Стаклена је панел од мат стакла са већим тастерима. Усидрена испуњава доњи део екрана и приказује оно што куцате изнад тастера.';
+      'Нативна користи тастатуру вашег телевизора. Класична је оригинална Media M8 тастатура. Стаклена је панел од мат стакла са већим тастерима. Усидрена испуњава доњи део екрана и приказује оно што куцате изнад тастера.';
 
   @override
   String get keyboardStyleNative => 'Нативна';
@@ -814,11 +814,11 @@ class AppLocalizationsSr extends AppLocalizations {
       'Омогућава повезаном контролеру за игре да помера фокус и бира ставке';
 
   @override
-  String get themeMoonfin => 'Мунфин (Media M8)';
+  String get themeMoonfin => 'Media M8';
 
   @override
   String get themeMoonfinSubtitle =>
-      'Оригинални, једноставни подразумевани изглед Мунфина.';
+      'Оригинални, једноставни подразумевани изглед Media M8-а.';
 
   @override
   String get themeNeonPulse => 'Неонски пулс';
@@ -915,7 +915,7 @@ class AppLocalizationsSr extends AppLocalizations {
   }
 
   @override
-  String get exitApp => 'Желите ли да изађете из Мунфина?';
+  String get exitApp => 'Желите ли да изађете из Media M8-а?';
 
   @override
   String get exitAppConfirmation => 'Да ли сте сигурни да желите да изађете?';
@@ -2140,7 +2140,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get carSignInPrompt =>
-      'Пријавите се у апликацију Мунфин (Media M8) на телефону';
+      'Пријавите се у апликацију Media M8 на телефону';
 
   @override
   String get carServerUnreachable => 'Није могуће повезати се са сервером';
@@ -3520,7 +3520,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get loadingAnimationDescription =>
-      'Прилагодите анимације учитавања које се користе широм Мунфина (Media M8)';
+      'Прилагодите анимације учитавања које се користе широм Media M8-а';
 
   @override
   String get loadingAnimationConfiguration => 'Подешавање анимације учитавања';
@@ -3529,7 +3529,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get loadingAnimationImage => 'Слика';
 
   @override
-  String get loadingAnimationImageMoonfinLogo => 'Лого Мунфина (Media M8)';
+  String get loadingAnimationImageMoonfinLogo => 'Лого Media M8-а';
 
   @override
   String get loadingAnimationImageSpinner => 'Ротирајући индикатор';
@@ -3541,7 +3541,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get loadingAnimationImageMoonPhases => 'Месечеве мене';
 
   @override
-  String get loadingAnimationImageMoonfinPhases => 'Мене Мунфина (Media M8)';
+  String get loadingAnimationImageMoonfinPhases => 'Мене Media M8-а';
 
   @override
   String get loadingAnimationImageNeonfinPhases => 'Мене Неонфина (Neonfin)';
@@ -4723,7 +4723,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get notSetMpvConf =>
-      'Није подешено. Мунфин (Media M8) ће покушати да пронађе подразумевану датотеку mpv.conf у фасциклама апликације или података.';
+      'Није подешено. Media M8 ће покушати да пронађе подразумевану датотеку mpv.conf у фасциклама апликације или података.';
 
   @override
   String get selectMpvConf => 'Изабери mpv.conf';
@@ -5024,14 +5024,14 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get downloadLocationLimitedByAndroid =>
-      'Андроид (Android) дозвољава Мунфину (Media M8) да уписује само у фасцикле које припадају апликацији, а овај уређај нема преносиво складиште. Укључите опцију „Сачувај у фасциклу за преузимања“ изнад да би преузимања била на месту доступном другим апликацијама.';
+      'Андроид (Android) дозвољава Media M8-у да уписује само у фасцикле које припадају апликацији, а овај уређај нема преносиво складиште. Укључите опцију „Сачувај у фасциклу за преузимања“ изнад да би преузимања била на месту доступном другим апликацијама.';
 
   @override
   String get saveToDownloadsFolder => 'Сачувај у фасциклу за преузимања';
 
   @override
   String get downloadsVisibleToOtherApps =>
-      'Downloads/Moonfin — видљиво другим апликацијама';
+      'Downloads/Media M8 — видљиво другим апликацијама';
 
   @override
   String get dangerZone => 'Зона опасности';
@@ -5062,7 +5062,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get saveToDownloadsFolderDescription =>
-      'Преузети медијски садржај биће сачуван у фасцикли Downloads/Moonfin на вашем уређају. Те датотеке биће видљиве другим апликацијама, као што су галерија или музички плејер.\n\nПостојећа преузимања остаће на тренутној локацији.';
+      'Преузети медијски садржај биће сачуван у фасцикли Downloads/Media M8 на вашем уређају. Те датотеке биће видљиве другим апликацијама, као што су галерија или музички плејер.\n\nПостојећа преузимања остаће на тренутној локацији.';
 
   @override
   String get transcodingTimeRemainingUnavailable =>
@@ -5356,7 +5356,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get libraryVisibilityDescription =>
-      'Укључите или искључите видљивост сваке библиотеке на почетној страници. Поново покрените Мунфин (Media M8) да би промене ступиле на снагу.';
+      'Укључите или искључите видљивост сваке библиотеке на почетној страници. Поново покрените Media M8 да би промене ступиле на снагу.';
 
   @override
   String get showInNavigation => 'Прикажи у навигацији';
@@ -5427,7 +5427,7 @@ class AppLocalizationsSr extends AppLocalizations {
       'Show the top half of the first row along the bottom of the media bar';
 
   @override
-  String get mediaBarModeMoonfin => 'Мунфин (Media M8)';
+  String get mediaBarModeMoonfin => 'Media M8';
 
   @override
   String get mediaBarModeMakd => 'МакД (MakD)';
@@ -5900,7 +5900,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get screensaverBackdropBlack => 'Црна';
 
   @override
-  String get screensaverBackdropMoonfin => 'Мунфин (Media M8)';
+  String get screensaverBackdropMoonfin => 'Media M8';
 
   @override
   String get screensaverBackdropCalm => 'Смирена';
@@ -5915,7 +5915,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get screensaverAdditionalComponent => 'Додатна компонента';
 
   @override
-  String get screensaverComponentMoonfinLogo => 'Лого Мунфина (Media M8)';
+  String get screensaverComponentMoonfinLogo => 'Лого Media M8-а';
 
   @override
   String get screensaverComponentRunner => 'Покретни елемент';
@@ -6661,7 +6661,7 @@ class AppLocalizationsSr extends AppLocalizations {
   String get cancelRequest4k => 'Откажи захтев за 4К резолуцију';
 
   @override
-  String get playInMoonfin => 'Пусти у Мунфину (Media M8)';
+  String get playInMoonfin => 'Пусти у Media M8-у';
 
   @override
   String get requestedByLabel => 'Затражио/ла';
@@ -6728,7 +6728,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get itemNotFoundInLibrary =>
-      'Ставка није пронађена у вашој библиотеци Мунфина (Media M8)';
+      'Ставка није пронађена у вашој библиотеци Media M8-а';
 
   @override
   String get errorSearchingLibrary => 'Грешка при претрази библиотеке';
@@ -8810,7 +8810,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get adminServerRebootMessage =>
-      'Поновно покретање сервера је у току, поново покрените Мунфин (Media M8)';
+      'Поновно покретање сервера је у току, поново покрените Media M8';
 
   @override
   String get adminActiveSessions => 'Активне сесије';
@@ -12772,7 +12772,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get settingsLibraryVisibilitySubtitle =>
-      'Укључите или искључите видљивост сваке библиотеке на почетној страници. Поново покрените Мунфин (Media M8) да би промене ступиле на снагу.';
+      'Укључите или искључите видљивост сваке библиотеке на почетној страници. Поново покрените Media M8 да би промене ступиле на снагу.';
 
   @override
   String get settingsMediaBarAndLocalPreviews =>
@@ -12917,14 +12917,14 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get settingsPrivacyPolicySubtitle =>
-      'Како Мунфин (Moonfin) поступа са вашим подацима';
+      'Како Media M8 поступа са вашим подацима';
 
   @override
   String get settingsCheckForUpdates => 'Провери да ли постоје ажурирања';
 
   @override
   String get settingsCheckForUpdatesSubtitle =>
-      'Проверите да ли је доступно најновије издање Мунфина (Moonfin)';
+      'Проверите да ли је доступно најновије издање Media M8-а';
 
   @override
   String get settingsBoth => 'Обоје';
@@ -13691,7 +13691,7 @@ class AppLocalizationsSr extends AppLocalizations {
       'Choose recommendation source (Media M8 Recommends custom local algorithm, Server Recommends from your media server, or TMDb\'s similarity metrics. Note: Online recommendations require Seerr integration).';
 
   @override
-  String get sinceYouWatchedSourceLocal => 'Мунфинове препоруке';
+  String get sinceYouWatchedSourceLocal => 'Media M8-ове препоруке';
 
   @override
   String get sinceYouWatchedSourceServer => 'Препоруке сервера';
@@ -16390,7 +16390,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get impellerRenderingSubtitle =>
-      'Импелер је савремени Флатеров ГПУ рендерер који обезбеђује глаткије анимације и мање застајања. На неким ТВ-кутијама и старијим графичким процесорима може изазвати грешке у приказу или црну слику; искључите га ако наиђете на такве проблеме. Аутоматски режим бира најприкладније подразумевано подешавање за ваш уређај. Поново покрените Мунфин да би промене ступиле на снагу.';
+      'Импелер је савремени Флатеров ГПУ рендерер који обезбеђује глаткије анимације и мање застајања. На неким ТВ-кутијама и старијим графичким процесорима може изазвати грешке у приказу или црну слику; искључите га ако наиђете на такве проблеме. Аутоматски режим бира најприкладније подразумевано подешавање за ваш уређај. Поново покрените Media M8 да би промене ступиле на снагу.';
 
   @override
   String get impellerAuto => 'Аутоматски';
@@ -16406,7 +16406,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get impellerRestartMessage =>
-      'Мунфин треба поново покренути да би се променио механизам за приказивање. Затворите апликацију сада, па је поново отворите да би промена ступила на снагу.';
+      'Media M8 треба поново покренути да би се променио механизам за приказивање. Затворите апликацију сада, па је поново отворите да би промена ступила на снагу.';
 
   @override
   String get impellerCloseNow => 'Затвори апликацију сада';
@@ -17276,7 +17276,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get autoDownloadTranscodedForegroundNote =>
-      'Транскодирани квалитети преузимају се само док је Мунфин (Media M8) отворен. Оригинални квалитет се преузима и у позадини.';
+      'Транскодирани квалитети преузимају се само док је Media M8 отворен. Оригинални квалитет се преузима и у позадини.';
 
   @override
   String get autoDownloadTranscodedRunningNote =>
@@ -17284,7 +17284,7 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get autoDownloadForegroundOnly =>
-      'Преузима се само док је Мунфин (Media M8) отворен';
+      'Преузима се само док је Media M8 отворен';
 
   @override
   String get autoDownloadQualityTitle => 'Квалитет аутоматског преузимања';
@@ -17395,15 +17395,15 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get autoDownloadBackgroundRefreshSubtitle =>
-      'Дозволи систему да повремено проверава има ли нових епизода док је Мунфин (Media M8) затворен';
+      'Дозволи систему да повремено проверава има ли нових епизода док је Media M8 затворен';
 
   @override
   String get autoDownloadBackgroundRefreshDenied =>
-      'Освежавање апликације у позадини је онемогућено за Мунфин (Media M8). Омогућите га у подешавањима иОС-а (iOS).';
+      'Освежавање апликације у позадини је онемогућено за Media M8. Омогућите га у подешавањима иОС-а (iOS).';
 
   @override
   String get autoDownloadBackgroundRestrictedAndroid =>
-      'Употреба Мунфина (Media M8) у позадини ограничена је у подешавањима Андроида (Android).';
+      'Употреба Media M8-а у позадини ограничена је у подешавањима Андроида (Android).';
 
   @override
   String get autoDownloadCheckNow => 'Провери сада';
@@ -17614,13 +17614,13 @@ class AppLocalizationsSr extends AppLocalizations {
 
   @override
   String get topShelfDescription =>
-      'Садржај који се приказује изнад иконе Мунфина (Media M8) на почетном екрану Епл ТВ-а (Apple TV) када је изабрана. Ово подешавање важи само за овај уређај.';
+      'Садржај који се приказује изнад иконе Media M8-а на почетном екрану Епл ТВ-а (Apple TV) када је изабрана. Ово подешавање важи само за овај уређај.';
 
   @override
   String get topShelfLatestMedia => 'Најновији садржаји';
 
   @override
-  String get topShelfAppBanner => 'Банер Мунфина (Media M8)';
+  String get topShelfAppBanner => 'Банер Media M8-а';
 
   @override
   String get keepVideoClearOfDynamicIsland =>
@@ -20644,4 +20644,38 @@ class AppLocalizationsSr extends AppLocalizations {
   @override
   String get audioRedetectSubtitle =>
       'Re-run audio detection and reset to the recommended settings.';
+
+  @override
+  String get movieListLayoutGrid => 'Grid';
+
+  @override
+  String get movieListLayoutList => 'List';
+
+  @override
+  String get movieListSummary => 'Summary Position';
+
+  @override
+  String get movieListSummaryBottom => 'Bottom';
+
+  @override
+  String get movieListSummaryRight => 'Right';
+
+  @override
+  String get movieListInfo => 'Information';
+
+  @override
+  String get movieListYear => 'Year';
+
+  @override
+  String get movieListAgeRating => 'Age Rating';
+
+  @override
+  String get movieListWatchedStatus => 'Watched Status';
+
+  @override
+  String get movieListLookupNote =>
+      'IMDb and Rotten Tomatoes audience scores need the Media M8 server plugin with an MDBList key, and Additional Ratings turned on.';
+
+  @override
+  String get movieListNoSummary => 'No summary available.';
 }

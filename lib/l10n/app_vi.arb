@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Tải xuống/Moonfin - hiển thị với các ứng dụng khác",
+    "downloadsVisibleToOtherApps": "Tải xuống/Media M8 - hiển thị với các ứng dụng khác",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Phương tiện đã tải xuống sẽ được lưu vào Tải xuống/Moonfin trên thiết bị của bạn. Các tệp này sẽ hiển thị với các ứng dụng khác như thư viện hoặc trình phát nhạc của bạn.\n\nCác bản tải xuống hiện tại sẽ vẫn ở vị trí hiện tại của chúng.",
+    "saveToDownloadsFolderDescription": "Phương tiện đã tải xuống sẽ được lưu vào Tải xuống/Media M8 trên thiết bị của bạn. Các tệp này sẽ hiển thị với các ứng dụng khác như thư viện hoặc trình phát nhạc của bạn.\n\nCác bản tải xuống hiện tại sẽ vẫn ở vị trí hiện tại của chúng.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Giấy phép",
     "settingsOpenSourceLicenseNotices": "Thông báo giấy phép nguồn mở",
     "settingsPrivacyPolicy": "Chính sách bảo mật",
-    "settingsPrivacyPolicySubtitle": "Cách Moonfin xử lý dữ liệu của bạn",
+    "settingsPrivacyPolicySubtitle": "Cách Media M8 xử lý dữ liệu của bạn",
     "settingsCheckForUpdates": "Kiểm tra cập nhật",
-    "settingsCheckForUpdatesSubtitle": "Kiểm tra bản phát hành Moonfin mới nhất",
+    "settingsCheckForUpdatesSubtitle": "Kiểm tra bản phát hành Media M8 mới nhất",
     "settingsPoweredByFlutter": "Được cung cấp bởi Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# thông báo giấy phép} other {# thông báo giấy phép}}",
     "@settingsLicenseNoticesCount": {

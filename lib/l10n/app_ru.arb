@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Загрузки/Moonfin — видны другим приложениям",
+    "downloadsVisibleToOtherApps": "Загрузки/Media M8 — видны другим приложениям",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Скачанные медиафайлы будут сохраняться в папку «Загрузки/Moonfin» на устройстве. Они станут видны другим приложениям, например галерее или музыкальному плееру.\n\nУже скачанные файлы останутся на прежнем месте.",
+    "saveToDownloadsFolderDescription": "Скачанные медиафайлы будут сохраняться в папку «Загрузки/Media M8» на устройстве. Они станут видны другим приложениям, например галерее или музыкальному плееру.\n\nУже скачанные файлы останутся на прежнем месте.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Лицензии",
     "settingsOpenSourceLicenseNotices": "Лицензии программного обеспечения с открытым исходным кодом",
     "settingsPrivacyPolicy": "Политика конфиденциальности",
-    "settingsPrivacyPolicySubtitle": "Как Moonfin обрабатывает ваши данные",
+    "settingsPrivacyPolicySubtitle": "Как Media M8 обрабатывает ваши данные",
     "settingsCheckForUpdates": "Проверить обновления",
-    "settingsCheckForUpdatesSubtitle": "Проверить наличие новой версии Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Проверить наличие новой версии Media M8",
     "settingsPoweredByFlutter": "При поддержке Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# лицензионное уведомление} few {# лицензионных уведомления} many {# лицензионных уведомлений} other {# лицензионных уведомления}}",
     "@settingsLicenseNoticesCount": {

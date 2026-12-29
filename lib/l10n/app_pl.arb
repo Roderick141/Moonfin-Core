@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Pobrane/Moonfin — widoczne dla innych aplikacji",
+    "downloadsVisibleToOtherApps": "Pobrane/Media M8 — widoczne dla innych aplikacji",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Pobrane materiały zostaną zapisane w folderze Pobrane/Moonfin na Twoim urządzeniu. Pliki będą widoczne także w innych aplikacjach, np. galerii lub odtwarzaczu muzyki.\n\nIstniejące pobrania pozostaną w obecnej lokalizacji.",
+    "saveToDownloadsFolderDescription": "Pobrane materiały zostaną zapisane w folderze Pobrane/Media M8 na Twoim urządzeniu. Pliki będą widoczne także w innych aplikacjach, np. galerii lub odtwarzaczu muzyki.\n\nIstniejące pobrania pozostaną w obecnej lokalizacji.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Licencje",
     "settingsOpenSourceLicenseNotices": "Informacje o licencjach open source",
     "settingsPrivacyPolicy": "Polityka prywatności",
-    "settingsPrivacyPolicySubtitle": "Jak Moonfin obchodzi się z Twoimi danymi",
+    "settingsPrivacyPolicySubtitle": "Jak Media M8 obchodzi się z Twoimi danymi",
     "settingsCheckForUpdates": "Sprawdź aktualizacje",
-    "settingsCheckForUpdatesSubtitle": "Sprawdź najnowszą wersję Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Sprawdź najnowszą wersję Media M8",
     "settingsPoweredByFlutter": "Oparte na Flutterze",
     "settingsLicenseNoticesCount": "{count, plural, one {# informacja licencyjna} few {# informacje licencyjne} many {# informacji licencyjnych} other {# informacji licencyjnej}}",
     "@settingsLicenseNoticesCount": {

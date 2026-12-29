@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Baixades/Moonfin: visible per a altres aplicacions",
+    "downloadsVisibleToOtherApps": "Baixades/Media M8: visible per a altres aplicacions",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Els mitjans baixats es desaran a Baixades/Moonfin al vostre dispositiu. Aquests fitxers seran visibles per a altres aplicacions, com ara la galeria o el reproductor de música.\n\nLes baixades existents es mantindran a la seva ubicació actual.",
+    "saveToDownloadsFolderDescription": "Els mitjans baixats es desaran a Baixades/Media M8 al vostre dispositiu. Aquests fitxers seran visibles per a altres aplicacions, com ara la galeria o el reproductor de música.\n\nLes baixades existents es mantindran a la seva ubicació actual.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Llicències",
     "settingsOpenSourceLicenseNotices": "Avisos de llicència de codi obert",
     "settingsPrivacyPolicy": "Política de privadesa",
-    "settingsPrivacyPolicySubtitle": "Com Moonfin gestiona les vostres dades",
+    "settingsPrivacyPolicySubtitle": "Com Media M8 gestiona les vostres dades",
     "settingsCheckForUpdates": "Comproveu si hi ha actualitzacions",
-    "settingsCheckForUpdatesSubtitle": "Comproveu l'últim llançament de Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Comproveu l'últim llançament de Media M8",
     "settingsPoweredByFlutter": "Desenvolupat per Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# avís de llicència} other {# avisos de llicència}}",
     "@settingsLicenseNoticesCount": {

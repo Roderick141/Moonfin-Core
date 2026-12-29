@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Nedlastinger/Moonfin — synlig for andre apper",
+    "downloadsVisibleToOtherApps": "Nedlastinger/Media M8 — synlig for andre apper",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Nedlastede medier vil bli lagret i Nedlastinger/Moonfin på enheten din. Disse filene vil være synlige for andre apper som galleriet eller musikkspilleren.\n\nEksisterende nedlastinger forblir på deres nåværende plassering.",
+    "saveToDownloadsFolderDescription": "Nedlastede medier vil bli lagret i Nedlastinger/Media M8 på enheten din. Disse filene vil være synlige for andre apper som galleriet eller musikkspilleren.\n\nEksisterende nedlastinger forblir på deres nåværende plassering.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Lisenser",
     "settingsOpenSourceLicenseNotices": "Lisensmerknader for åpen kildekode",
     "settingsPrivacyPolicy": "Personvernerklæring",
-    "settingsPrivacyPolicySubtitle": "Hvordan Moonfin håndterer dataene dine",
+    "settingsPrivacyPolicySubtitle": "Hvordan Media M8 håndterer dataene dine",
     "settingsCheckForUpdates": "Se etter oppdateringer",
-    "settingsCheckForUpdatesSubtitle": "Se etter den siste Moonfin-utgivelsen",
+    "settingsCheckForUpdatesSubtitle": "Se etter den siste Media M8-utgivelsen",
     "settingsPoweredByFlutter": "Drevet av Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# lisensmerknad} other {# lisensmerknader}}",
     "@settingsLicenseNoticesCount": {

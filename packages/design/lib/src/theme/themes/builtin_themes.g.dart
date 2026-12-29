@@ -7,7 +7,7 @@ const Map<String, String> builtInThemeJson = {
 {
   "schemaVersion": 2,
   "id": "moonfin",
-  "displayName": "Moonfin",
+  "displayName": "Media M8",
   "colors": {
     "background": "#FF101010",
     "onBackground": "#FFFFFFFF",

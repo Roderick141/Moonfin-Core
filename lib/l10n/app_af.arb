@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Aflaaie/Moonfin — sigbaar vir ander toepassings",
+    "downloadsVisibleToOtherApps": "Aflaaie/Media M8 — sigbaar vir ander toepassings",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Afgelaaide media sal na Downloads/Moonfin op jou toestel gestoor word. Hierdie lêers sal sigbaar wees vir ander programme soos jou gallery of musiekspeler.\n\nBestaande aflaaie sal op hul huidige ligging bly.",
+    "saveToDownloadsFolderDescription": "Afgelaaide media sal na Downloads/Media M8 op jou toestel gestoor word. Hierdie lêers sal sigbaar wees vir ander programme soos jou gallery of musiekspeler.\n\nBestaande aflaaie sal op hul huidige ligging bly.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Lisensies",
     "settingsOpenSourceLicenseNotices": "Oopbron lisensie kennisgewings",
     "settingsPrivacyPolicy": "Privaatheidsbeleid",
-    "settingsPrivacyPolicySubtitle": "Hoe Moonfin jou data hanteer",
+    "settingsPrivacyPolicySubtitle": "Hoe Media M8 jou data hanteer",
     "settingsCheckForUpdates": "Kyk vir opdaterings",
-    "settingsCheckForUpdatesSubtitle": "Kyk vir die nuutste Moonfin-vrystelling",
+    "settingsCheckForUpdatesSubtitle": "Kyk vir die nuutste Media M8-vrystelling",
     "settingsPoweredByFlutter": "Aangedryf deur Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# lisensiekennisgewing} other {# lisensiekennisgewings}}",
     "@settingsLicenseNoticesCount": {

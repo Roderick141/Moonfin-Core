@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Shkarkime/Moonfin — i dukshëm për aplikacionet e tjera",
+    "downloadsVisibleToOtherApps": "Shkarkime/Media M8 — i dukshëm për aplikacionet e tjera",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Media e shkarkuar do të ruhet te Shkarkimet/Moonfin në pajisjen tuaj. Këta skedarë do të jenë të dukshëm për aplikacionet e tjera, si p.sh. galeria ose luajtësi muzikor.\n\nShkarkimet ekzistuese do të mbeten në vendndodhjen e tyre aktuale.",
+    "saveToDownloadsFolderDescription": "Media e shkarkuar do të ruhet te Shkarkimet/Media M8 në pajisjen tuaj. Këta skedarë do të jenë të dukshëm për aplikacionet e tjera, si p.sh. galeria ose luajtësi muzikor.\n\nShkarkimet ekzistuese do të mbeten në vendndodhjen e tyre aktuale.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Licencat",
     "settingsOpenSourceLicenseNotices": "Njoftimet e licencës me burim të hapur",
     "settingsPrivacyPolicy": "Politika e privatësisë",
-    "settingsPrivacyPolicySubtitle": "Si i trajton Moonfin të dhënat tuaja",
+    "settingsPrivacyPolicySubtitle": "Si i trajton Media M8 të dhënat tuaja",
     "settingsCheckForUpdates": "Kontrolloni për përditësime",
-    "settingsCheckForUpdatesSubtitle": "Kontrolloni për versionin më të fundit të Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Kontrolloni për versionin më të fundit të Media M8",
     "settingsPoweredByFlutter": "Mundësuar nga Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# njoftim licence} other {# njoftime licencash}}",
     "@settingsLicenseNoticesCount": {

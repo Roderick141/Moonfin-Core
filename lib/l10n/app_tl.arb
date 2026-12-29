@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Mga Download/Moonfin — nakikita ng ibang mga app",
+    "downloadsVisibleToOtherApps": "Mga Download/Media M8 — nakikita ng ibang mga app",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Ise-save ang na-download na media sa Downloads/Moonfin sa iyong device. Ang mga file na ito ay makikita ng ibang mga app gaya ng iyong gallery o music player.\n\nAng mga kasalukuyang pag-download ay mananatili sa kanilang kasalukuyang lokasyon.",
+    "saveToDownloadsFolderDescription": "Ise-save ang na-download na media sa Downloads/Media M8 sa iyong device. Ang mga file na ito ay makikita ng ibang mga app gaya ng iyong gallery o music player.\n\nAng mga kasalukuyang pag-download ay mananatili sa kanilang kasalukuyang lokasyon.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Mga lisensya",
     "settingsOpenSourceLicenseNotices": "Open-source na mga paunawa sa lisensya",
     "settingsPrivacyPolicy": "Patakaran sa Privacy",
-    "settingsPrivacyPolicySubtitle": "Paano pinangangasiwaan ng Moonfin ang iyong data",
+    "settingsPrivacyPolicySubtitle": "Paano pinangangasiwaan ng Media M8 ang iyong data",
     "settingsCheckForUpdates": "Tingnan ang Mga Update",
-    "settingsCheckForUpdatesSubtitle": "Tingnan ang pinakabagong release ng Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Tingnan ang pinakabagong release ng Media M8",
     "settingsPoweredByFlutter": "Pinapatakbo ng Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# license notice} other {# na license notice}}",
     "@settingsLicenseNoticesCount": {

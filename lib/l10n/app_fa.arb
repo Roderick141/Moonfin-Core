@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "دانلودها/Moonfin — قابل مشاهده برای سایر برنامه ها",
+    "downloadsVisibleToOtherApps": "دانلودها/Media M8 — قابل مشاهده برای سایر برنامه ها",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "رسانه دانلود شده در Downloads/Moonfin در دستگاه شما ذخیره خواهد شد. این فایل ها برای سایر برنامه ها مانند گالری یا پخش کننده موسیقی شما قابل مشاهده خواهند بود.\n\nدانلودهای موجود در مکان فعلی خود باقی خواهند ماند.",
+    "saveToDownloadsFolderDescription": "رسانه دانلود شده در Downloads/Media M8 در دستگاه شما ذخیره خواهد شد. این فایل ها برای سایر برنامه ها مانند گالری یا پخش کننده موسیقی شما قابل مشاهده خواهند بود.\n\nدانلودهای موجود در مکان فعلی خود باقی خواهند ماند.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "مجوزها",
     "settingsOpenSourceLicenseNotices": "اعلامیه های مجوز منبع باز",
     "settingsPrivacyPolicy": "سیاست حفظ حریم خصوصی",
-    "settingsPrivacyPolicySubtitle": "چگونه Moonfin داده‌های شما را مدیریت می‌کند",
+    "settingsPrivacyPolicySubtitle": "چگونه Media M8 داده‌های شما را مدیریت می‌کند",
     "settingsCheckForUpdates": "به روز رسانی ها را بررسی کنید",
-    "settingsCheckForUpdatesSubtitle": "آخرین نسخه Moonfin را بررسی کنید",
+    "settingsCheckForUpdatesSubtitle": "آخرین نسخه Media M8 را بررسی کنید",
     "settingsPoweredByFlutter": "پشتیبانی شده توسط فلاتر",
     "settingsLicenseNoticesCount": "{count, plural, one {# اعلان مجوز} other {# اعلان مجوز}}",
     "@settingsLicenseNoticesCount": {

@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Lataukset/Moonfin – näkyy muille sovelluksille",
+    "downloadsVisibleToOtherApps": "Lataukset/Media M8 – näkyy muille sovelluksille",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Ladattu media tallennetaan laitteesi Downloads/Moonfin kansioon. Nämä tiedostot näkyvät muille sovelluksille, kuten galleriallesi tai musiikkisoittimellesi.\n\nNykyiset lataukset säilyvät nykyisessä paikassaan.",
+    "saveToDownloadsFolderDescription": "Ladattu media tallennetaan laitteesi Downloads/Media M8 kansioon. Nämä tiedostot näkyvät muille sovelluksille, kuten galleriallesi tai musiikkisoittimellesi.\n\nNykyiset lataukset säilyvät nykyisessä paikassaan.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6521,9 +6521,9 @@
     "settingsLicenses": "Lisenssit",
     "settingsOpenSourceLicenseNotices": "Avoimen lähdekoodin lisenssi ilmoitukset",
     "settingsPrivacyPolicy": "Tietosuojakäytäntö",
-    "settingsPrivacyPolicySubtitle": "Kuinka Moonfin käsittelee tietojasi",
+    "settingsPrivacyPolicySubtitle": "Kuinka Media M8 käsittelee tietojasi",
     "settingsCheckForUpdates": "Tarkista päivitykset",
-    "settingsCheckForUpdatesSubtitle": "Tarkista viimeisin Moonfin julkaisu",
+    "settingsCheckForUpdatesSubtitle": "Tarkista viimeisin Media M8 julkaisu",
     "settingsPoweredByFlutter": "Toteutettu Flutter-alustalla",
     "settingsLicenseNoticesCount": "{count, plural, one {# lisenssi-ilmoitus} other {# lisenssi-ilmoitusta}}",
     "@settingsLicenseNoticesCount": {

@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Λήψεις/Moonfin — ορατές σε άλλες εφαρμογές",
+    "downloadsVisibleToOtherApps": "Λήψεις/Media M8 — ορατές σε άλλες εφαρμογές",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Τα ληφθέντα πολυμέσα θα αποθηκευτούν στο Downloads/Moonfin στη συσκευή σας. Αυτά τα αρχεία θα είναι ορατά σε άλλες εφαρμογές, όπως η γκαλερί ή το πρόγραμμα αναπαραγωγής μουσικής.\n\nΟι υπάρχουσες λήψεις θα παραμείνουν στην τρέχουσα θέση τους.",
+    "saveToDownloadsFolderDescription": "Τα ληφθέντα πολυμέσα θα αποθηκευτούν στο Downloads/Media M8 στη συσκευή σας. Αυτά τα αρχεία θα είναι ορατά σε άλλες εφαρμογές, όπως η γκαλερί ή το πρόγραμμα αναπαραγωγής μουσικής.\n\nΟι υπάρχουσες λήψεις θα παραμείνουν στην τρέχουσα θέση τους.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "Άδειες",
     "settingsOpenSourceLicenseNotices": "Ειδοποιήσεις άδειας ανοιχτού κώδικα",
     "settingsPrivacyPolicy": "Πολιτική Απορρήτου",
-    "settingsPrivacyPolicySubtitle": "Πώς χειρίζεται ο Moonfin τα δεδομένα σας",
+    "settingsPrivacyPolicySubtitle": "Πώς χειρίζεται ο Media M8 τα δεδομένα σας",
     "settingsCheckForUpdates": "Ελέγξτε για Ενημερώσεις",
-    "settingsCheckForUpdatesSubtitle": "Ελέγξτε για την πιο πρόσφατη έκδοση Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Ελέγξτε για την πιο πρόσφατη έκδοση Media M8",
     "settingsPoweredByFlutter": "Με την υποστήριξη του Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# ειδοποίηση άδειας} other {# ειδοποιήσεις άδειας}}",
     "@settingsLicenseNoticesCount": {

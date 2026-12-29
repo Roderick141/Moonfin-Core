@@ -337,7 +337,7 @@ class LogService extends ChangeNotifier {
     }
     return switch (client.serverType) {
       ServerType.emby =>
-        'This Emby server needs the Moonfin plugin, with client log upload '
+        'This Emby server needs the Media M8 plugin, with client log upload '
             'turned on.',
       ServerType.plex || ServerType.silo =>
         'This server needs Moonbase, with client log upload turned on.',

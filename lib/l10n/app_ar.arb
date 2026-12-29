@@ -3307,7 +3307,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Downloads/Moonfin — مرئي للتطبيقات الأخرى",
+    "downloadsVisibleToOtherApps": "Downloads/Media M8 — مرئي للتطبيقات الأخرى",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3343,7 +3343,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "ستُحفظ الوسائط المُنزَّلة في مجلد Downloads/Moonfin على جهازك، وستكون هذه الملفات مرئية لتطبيقات أخرى مثل معرض الصور أو مشغّل الموسيقى.\n\nأما التنزيلات الموجودة فستبقى في موقعها الحالي.",
+    "saveToDownloadsFolderDescription": "ستُحفظ الوسائط المُنزَّلة في مجلد Downloads/Media M8 على جهازك، وستكون هذه الملفات مرئية لتطبيقات أخرى مثل معرض الصور أو مشغّل الموسيقى.\n\nأما التنزيلات الموجودة فستبقى في موقعها الحالي.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6522,9 +6522,9 @@
     "settingsLicenses": "التراخيص",
     "settingsOpenSourceLicenseNotices": "إشعارات التراخيص المفتوحة المصدر",
     "settingsPrivacyPolicy": "سياسة الخصوصية",
-    "settingsPrivacyPolicySubtitle": "كيف يتعامل Moonfin مع بياناتك",
+    "settingsPrivacyPolicySubtitle": "كيف يتعامل Media M8 مع بياناتك",
     "settingsCheckForUpdates": "التحقق من التحديثات",
-    "settingsCheckForUpdatesSubtitle": "التحقق من أحدث إصدار لـ Moonfin",
+    "settingsCheckForUpdatesSubtitle": "التحقق من أحدث إصدار لـ Media M8",
     "settingsPoweredByFlutter": "مدعوم من رفرفة",
     "settingsLicenseNoticesCount": "{count, plural, zero{# إشعارات ترخيص} one{# إشعار ترخيص} two{# إشعارا ترخيص} few{# إشعارات ترخيص} many{# إشعار ترخيص} other{# إشعار ترخيص}}",
     "@settingsLicenseNoticesCount": {

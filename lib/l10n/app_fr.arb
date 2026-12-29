@@ -3253,7 +3253,7 @@
     "@saveToDownloadsFolder": {
         "description": "Setting for saving to downloads folder"
     },
-    "downloadsVisibleToOtherApps": "Téléchargements/Moonfin — visible pour les autres applications",
+    "downloadsVisibleToOtherApps": "Téléchargements/Media M8 — visible pour les autres applications",
     "@downloadsVisibleToOtherApps": {
         "description": "Description for downloads folder visibility"
     },
@@ -3289,7 +3289,7 @@
     "@saveToDownloadsFolderQuestion": {
         "description": "Dialog title for saving to downloads folder"
     },
-    "saveToDownloadsFolderDescription": "Les médias téléchargés seront enregistrés dans Téléchargements/Moonfin sur votre appareil. Ces fichiers seront visibles par d’autres applications, comme votre galerie ou votre lecteur de musique.\n\nLes téléchargements existants resteront à leur emplacement actuel.",
+    "saveToDownloadsFolderDescription": "Les médias téléchargés seront enregistrés dans Téléchargements/Media M8 sur votre appareil. Ces fichiers seront visibles par d’autres applications, comme votre galerie ou votre lecteur de musique.\n\nLes téléchargements existants resteront à leur emplacement actuel.",
     "@saveToDownloadsFolderDescription": {
         "description": "Description for saving to downloads folder"
     },
@@ -6535,9 +6535,9 @@
     "settingsLicenses": "Licences",
     "settingsOpenSourceLicenseNotices": "Avis de licence open source",
     "settingsPrivacyPolicy": "Politique de confidentialité",
-    "settingsPrivacyPolicySubtitle": "Comment Moonfin gère vos données",
+    "settingsPrivacyPolicySubtitle": "Comment Media M8 gère vos données",
     "settingsCheckForUpdates": "Vérifier les mises à jour",
-    "settingsCheckForUpdatesSubtitle": "Recherchez la dernière version de Moonfin",
+    "settingsCheckForUpdatesSubtitle": "Recherchez la dernière version de Media M8",
     "settingsPoweredByFlutter": "Propulsé par Flutter",
     "settingsLicenseNoticesCount": "{count, plural, one {# mention de licence} other {# mentions de licence}}",
     "@settingsLicenseNoticesCount": {
