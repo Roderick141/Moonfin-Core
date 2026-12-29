@@ -28,12 +28,16 @@ import '../../widgets/rating_display.dart';
 import 'library_browse_screen.dart' show GridGeometry;
 import 'movie_list_columns.dart';
 
-const _listTopPadding = 8.0;
+/// Above the list instead of in it, so it scrolls by whole rows. Rows take the
+/// room first.
+const _listPadding = 8.0;
 const _posterAspectRatio = 2 / 3;
 
 /// Narrower than this, the poster and the summary share a strip under the
 /// list instead of standing beside it.
 const _wideBreakpoint = 840.0;
+
+const _textSeparator = '  ·  ';
 
 /// What a row keeps clear on both sides of its content, borders included.
 const _rowInset = 12.0;
@@ -97,7 +101,6 @@ class MovieListView extends StatefulWidget {
     required this.bottomInset,
     required this.onLayout,
     required this.onSelected,
-    required this.onReveal,
     required this.onOpen,
     required this.onMenu,
     required this.onUpFromFirst,
@@ -119,10 +122,9 @@ class MovieListView extends StatefulWidget {
   /// What covers the bottom of the screen, which the summary stays clear of.
   final double bottomInset;
 
-  /// Reports where the rows sit, for the letter jump and [onReveal].
+  /// Reports where the rows sit, for the letter jump.
   final ValueChanged<GridGeometry> onLayout;
   final ValueChanged<AggregatedItem> onSelected;
-  final ValueChanged<int> onReveal;
   final ValueChanged<AggregatedItem> onOpen;
   final ValueChanged<AggregatedItem> onMenu;
   final VoidCallback onUpFromFirst;
@@ -138,6 +140,7 @@ class _MovieListViewState extends State<MovieListView> {
   late final MovieListDetails _details;
   late AggregatedItem _selected;
   double _rowExtent = 0;
+  Object? _shape;
 
   @override
   void initState() {
@@ -227,19 +230,65 @@ class _MovieListViewState extends State<MovieListView> {
     // A held key outruns the animated scroll. Jumping builds the row for the
     // next frame, and it takes the focus once it's there.
     if (node.context?.mounted != true) _jumpTo(index);
-    widget.onReveal(index);
+    _reveal(index);
     node.requestFocus();
   }
 
   void _jumpTo(int index) {
     final position = widget.scrollController.position;
-    final top = _listTopPadding + index * _rowExtent;
+    final top = index * _rowExtent;
     final target = top < position.pixels
         ? top
         : top + _rowExtent - position.viewportDimension;
     widget.scrollController.jumpTo(
       target.clamp(position.minScrollExtent, position.maxScrollExtent),
     );
+  }
+
+  /// Where the list has to be scrolled to for row [index] to show, with the row
+  /// before and after it where there's room for them.
+  double _offsetShowing(int index, double from, ScrollPosition position) {
+    final viewport = position.viewportDimension;
+    final margin = viewport >= 3 * _rowExtent ? _rowExtent : 0.0;
+    final top = index * _rowExtent - margin;
+    final bottom = (index + 1) * _rowExtent + margin;
+    final target = top < from
+        ? top
+        : bottom > from + viewport
+        ? bottom - viewport
+        : from;
+    return target.clamp(position.minScrollExtent, position.maxScrollExtent);
+  }
+
+  void _reveal(int index) {
+    final controller = widget.scrollController;
+    if (_rowExtent <= 0 || controller.positions.length != 1) return;
+    final position = controller.position;
+    final target = _offsetShowing(index, position.pixels, position);
+    if ((target - position.pixels).abs() < 1) return;
+    unawaited(
+      controller.animateTo(
+        target,
+        duration: const Duration(milliseconds: 160),
+        curve: Curves.easeOutCubic,
+      ),
+    );
+  }
+
+  /// Brings the selected row back once other rows or another layout moved it.
+  void _keepSelectedInView(Object shape) {
+    final changed = _shape != null && _shape != shape;
+    _shape = shape;
+    if (!changed) return;
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final controller = widget.scrollController;
+      if (!mounted || controller.positions.length != 1) return;
+      final index = widget.items.indexWhere(_isSelected);
+      if (index < 0) return;
+      final position = controller.position;
+      final wholeRows = (position.pixels / _rowExtent).round() * _rowExtent;
+      controller.jumpTo(_offsetShowing(index, wholeRows, position));
+    });
   }
 
   KeyEventResult _onRowKey(int index, KeyEvent event) {
@@ -280,7 +329,7 @@ class _MovieListViewState extends State<MovieListView> {
       ...?_secondLine,
     };
     if (!info.any((i) => i.needsLookup) || !_canLookUpRatings) return;
-    final top = position.pixels - _listTopPadding;
+    final top = position.pixels;
     final first = (top / _rowExtent).floor().clamp(0, widget.items.length);
     final last = ((top + position.viewportDimension) / _rowExtent).ceil().clamp(
       first,
@@ -583,42 +632,47 @@ class _MovieListViewState extends State<MovieListView> {
         perLine: 1,
         lineExtent: _rowExtent,
         lineSpacing: 0,
-        leadingPad: _listTopPadding,
+        leadingPad: 0,
       ));
-      return CustomScrollView(
+      _keepSelectedInView((
+        _layoutOf(widget.libraryId),
+        _prefs.get(MovieListPreferences.summary),
+        _rowExtent,
+      ));
+      // As many whole rows as fit, so none is cut off at the bottom.
+      final rows = math.max(1, constraints.maxHeight ~/ _rowExtent);
+      final height = math.min(constraints.maxHeight, rows * _rowExtent);
+      final list = CustomScrollView(
         controller: widget.scrollController,
         slivers: [
-          SliverPadding(
-            padding: const EdgeInsets.symmetric(vertical: _listTopPadding),
-            sliver: SliverFixedExtentList.builder(
-              itemExtent: _rowExtent,
-              itemCount: widget.items.length,
-              itemBuilder: (context, index) {
-                final item = widget.items[index];
-                return _MovieRow(
-                  key: ValueKey('movie-row-${item.serverId}-${item.id}'),
-                  item: item,
-                  title: widget.titleOf(item),
-                  stacked: stacked,
-                  startInset: startInset,
-                  endInset: endInset,
-                  edgeToEdge: endPadding != null,
-                  ratings: _details.ratingsOf(item),
-                  columns: columns,
-                  selected: _isSelected(item),
-                  hideWatchProgress: widget.hideWatchProgress,
-                  focusNode: widget.focusNodeFor(index),
-                  onFocused: () {
-                    _select(index);
-                    widget.onReveal(index);
-                  },
-                  onKey: (event) => _onRowKey(index, event),
-                  onTap: () => _onRowTap(index),
-                  onActivate: () => widget.onOpen(item),
-                  onMenu: () => widget.onMenu(item),
-                );
-              },
-            ),
+          SliverFixedExtentList.builder(
+            itemExtent: _rowExtent,
+            itemCount: widget.items.length,
+            itemBuilder: (context, index) {
+              final item = widget.items[index];
+              return _MovieRow(
+                key: ValueKey('movie-row-${item.serverId}-${item.id}'),
+                item: item,
+                title: widget.titleOf(item),
+                stacked: stacked,
+                startInset: startInset,
+                endInset: endInset,
+                edgeToEdge: endPadding != null,
+                ratings: _details.ratingsOf(item),
+                columns: columns,
+                selected: _isSelected(item),
+                hideWatchProgress: widget.hideWatchProgress,
+                focusNode: widget.focusNodeFor(index),
+                onFocused: () {
+                  _select(index);
+                  _reveal(index);
+                },
+                onKey: (event) => _onRowKey(index, event),
+                onTap: () => _onRowTap(index),
+                onActivate: () => widget.onOpen(item),
+                onMenu: () => widget.onMenu(item),
+              );
+            },
           ),
           if (widget.loadingMore)
             SliverToBoxAdapter(
@@ -632,6 +686,15 @@ class _MovieListViewState extends State<MovieListView> {
               ),
             ),
         ],
+      );
+      return Padding(
+        padding: EdgeInsets.only(
+          top: math.min(_listPadding, constraints.maxHeight - height),
+        ),
+        child: Align(
+          alignment: Alignment.topCenter,
+          child: SizedBox(height: height, child: list),
+        ),
       );
     },
   );
@@ -914,15 +977,44 @@ class _MovieRowState extends State<_MovieRow> with FocusStateMixin {
     );
   }
 
-  Widget _texts(MovieListColumns columns) => Text(
-    [
+  /// The genres give way when there isn't room for all, since the others mean
+  /// nothing when they're cut off.
+  Widget _texts(MovieListColumns columns) {
+    final style = _detailStyle.copyWith(fontSize: 13);
+    final genres = columns.secondStart.contains(MovieListInfo.genres)
+        ? _textOf(MovieListInfo.genres) ?? ''
+        : '';
+    final others = [
       for (final info in columns.secondStart)
-        if (_textOf(info) case final text? when text.isNotEmpty) text,
-    ].join('  ·  '),
-    maxLines: 1,
-    overflow: TextOverflow.ellipsis,
-    style: _detailStyle.copyWith(fontSize: 13),
-  );
+        if (info != MovieListInfo.genres)
+          if (_textOf(info) case final text? when text.isNotEmpty) text,
+    ].join(_textSeparator);
+    return Row(
+      children: [
+        Flexible(
+          child: Text(
+            genres,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: style,
+          ),
+        ),
+        if (others.isNotEmpty)
+          ConstrainedBox(
+            constraints: BoxConstraints(
+              maxWidth: MediaQuery.textScalerOf(context)
+                  .scale(movieListMinTextWidth),
+            ),
+            child: Text(
+              genres.isEmpty ? others : '$_textSeparator$others',
+              maxLines: 1,
+              overflow: TextOverflow.ellipsis,
+              style: style,
+            ),
+          ),
+      ],
+    );
+  }
 
   String? _textOf(MovieListInfo info) => switch (info) {
     MovieListInfo.year => widget.item.productionYear?.toString(),
@@ -1167,7 +1259,7 @@ class _MovieSummaryPane extends StatelessWidget {
           if (title != null)
             Text(
               title,
-              maxLines: 1,
+              maxLines: 2,
               overflow: TextOverflow.ellipsis,
               style: TextStyle(
                 fontSize: 18,

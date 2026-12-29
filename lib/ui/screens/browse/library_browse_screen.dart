@@ -1618,13 +1618,14 @@ class _LibraryBrowseScreenState extends State<LibraryBrowseScreen>
           : MediaQuery.paddingOf(context).bottom,
       onLayout: (geometry) => _gridGeometry = geometry,
       onSelected: _backdrop.show,
-      onReveal: _scrollToGridRow,
       onOpen: _onItemTap,
       onMenu: (item) =>
           showContextMenu(context, item, onChanged: () => setState(() {})),
       onUpFromFirst: _focusAboveGrid,
       onDownFromLast: _vm.hasMore ? _vm.loadMore : null,
-      onLeft: _usesDockedPanel ? _focusDockedPanel : null,
+      onLeft: _usesDockedPanel
+          ? _focusDockedPanel
+          : _homeButtonFocusNode.requestFocus,
     );
     if (!_vm.isGrouping) return list;
     return Column(children: [_categoryTabs(), Expanded(child: list)]);
